@@ -5,7 +5,18 @@ import { MedicationDispense } from './types';
 
 export const rawAugustDispenses: MedicationDispense[] = [
   {
-    "id": "DISP-AUG-1-OP003866-26",
+    "id": "DISP-AUG-1-patient-no",
+    "patientId": "patient_no",
+    "patientName": "initcap",
+    "medicationName": "initcap",
+    "dispensedBy": "doctor",
+    "quantity": 0,
+    "pricePerUnit": 0,
+    "totalCost": 0,
+    "dispenseDate": "date_prescribed"
+  },
+  {
+    "id": "DISP-AUG-2-OP003866-26",
     "patientId": "OP003866/26",
     "patientName": "Adrian Ruthuthi Mwangi",
     "medicationName": "Paracetamol( Paeds )Suppositories-125mg 1",
@@ -16,7 +27,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-2-OP003866-26",
+    "id": "DISP-AUG-3-OP003866-26",
     "patientId": "OP003866/26",
     "patientName": "Adrian Ruthuthi Mwangi",
     "medicationName": "Amoxycillin Suspension 250mg/5mls(100mls) 1",
@@ -27,7 +38,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-3-OP003866-26",
+    "id": "DISP-AUG-4-OP003866-26",
     "patientId": "OP003866/26",
     "patientName": "Adrian Ruthuthi Mwangi",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -38,7 +49,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-4-OP003866-26",
+    "id": "DISP-AUG-5-OP003866-26",
     "patientId": "OP003866/26",
     "patientName": "Adrian Ruthuthi Mwangi",
     "medicationName": "Paracetamol Syrup 100mls (Curamol -",
@@ -49,7 +60,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-5-OP003866-26",
+    "id": "DISP-AUG-6-OP003866-26",
     "patientId": "OP003866/26",
     "patientName": "Adrian Ruthuthi Mwangi",
     "medicationName": "Saline Nasal Drops 0.9%(10 Mls) -",
@@ -60,7 +71,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-6-OP002616-23",
+    "id": "DISP-AUG-7-OP002616-23",
     "patientId": "OP002616/23",
     "patientName": "Charity Wambui Kinyua",
     "medicationName": "Clotrimazole Virginal Pessaries 200mg (Pack Of 3) 1",
@@ -71,7 +82,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-7-OP002616-23",
+    "id": "DISP-AUG-8-OP002616-23",
     "patientId": "OP002616/23",
     "patientName": "Charity Wambui Kinyua",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -82,7 +93,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-8-OP002616-23",
+    "id": "DISP-AUG-9-OP002616-23",
     "patientId": "OP002616/23",
     "patientName": "Charity Wambui Kinyua",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -93,7 +104,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-9-OP002868-26",
+    "id": "DISP-AUG-10-OP002868-26",
     "patientId": "OP002868/26",
     "patientName": "Mary Gathoni Henry",
     "medicationName": "Crepe Bandage 4inch 1",
@@ -104,7 +115,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-10-OP002868-26",
+    "id": "DISP-AUG-11-OP002868-26",
     "patientId": "OP002868/26",
     "patientName": "Mary Gathoni Henry",
     "medicationName": "Flucloxacillin Injection 500 Mg -",
@@ -115,7 +126,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-11-OP002868-26",
+    "id": "DISP-AUG-12-OP002868-26",
     "patientId": "OP002868/26",
     "patientName": "Mary Gathoni Henry",
     "medicationName": "Gauze Roll 1.5 Grams Piece",
@@ -126,7 +137,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-12-OP002868-26",
+    "id": "DISP-AUG-13-OP002868-26",
     "patientId": "OP002868/26",
     "patientName": "Mary Gathoni Henry",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -137,7 +148,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-13-OP002868-26",
+    "id": "DISP-AUG-14-OP002868-26",
     "patientId": "OP002868/26",
     "patientName": "Mary Gathoni Henry",
     "medicationName": "Normalsaline 0.9%/500mls 1",
@@ -148,7 +159,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-14-OP002868-26",
+    "id": "DISP-AUG-15-OP002868-26",
     "patientId": "OP002868/26",
     "patientName": "Mary Gathoni Henry",
     "medicationName": "Syringe 10ml 1",
@@ -159,7 +170,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-15-OP002868-26",
+    "id": "DISP-AUG-16-OP002868-26",
     "patientId": "OP002868/26",
     "patientName": "Mary Gathoni Henry",
     "medicationName": "Vaseline Gauzes(Sterlile)Dressing Pad -",
@@ -170,7 +181,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-16-OP003870-26",
+    "id": "DISP-AUG-17-OP003870-26",
     "patientId": "OP003870/26",
     "patientName": "Haron Kiano Mwangi",
     "medicationName": "Track Mr (Diclo,Para,Chlozoxazone 500/50/250mg",
@@ -181,7 +192,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-17-OP017131-25",
+    "id": "DISP-AUG-18-OP017131-25",
     "patientId": "OP017131/25",
     "patientName": "Meghan Wanjiru Kirethi",
     "medicationName": "Amoxycillin Suspension 125mg/5ml(100mls) -",
@@ -192,7 +203,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-18-OP017131-25",
+    "id": "DISP-AUG-19-OP017131-25",
     "patientId": "OP017131/25",
     "patientName": "Meghan Wanjiru Kirethi",
     "medicationName": "Syringe 10ml 1",
@@ -203,7 +214,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-19-OP003453-26",
+    "id": "DISP-AUG-20-OP003453-26",
     "patientId": "OP003453/26",
     "patientName": "Kiplangat Kemei Frankline",
     "medicationName": "Albendazole 400mg -",
@@ -214,7 +225,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-20-OP003877-26",
+    "id": "DISP-AUG-21-OP003877-26",
     "patientId": "OP003877/26",
     "patientName": "Hezel Imani Wanjiru Gatonga",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -225,7 +236,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-21-OP003877-26",
+    "id": "DISP-AUG-22-OP003877-26",
     "patientId": "OP003877/26",
     "patientName": "Hezel Imani Wanjiru Gatonga",
     "medicationName": "Flucloxacilin Syrup 125mg/5mls(100mls) -",
@@ -236,7 +247,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-22-OP00168787",
+    "id": "DISP-AUG-23-OP00168787",
     "patientId": "OP00168787",
     "patientName": "Karobia Wanjiru Eunah",
     "medicationName": "Albendazole Olworm 1",
@@ -247,7 +258,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-23-OP00168787",
+    "id": "DISP-AUG-24-OP00168787",
     "patientId": "OP00168787",
     "patientName": "Karobia Wanjiru Eunah",
     "medicationName": "Chlorpheninamine Maleate Tabs 4mg -",
@@ -258,7 +269,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-24-OP00168787",
+    "id": "DISP-AUG-25-OP00168787",
     "patientId": "OP00168787",
     "patientName": "Karobia Wanjiru Eunah",
     "medicationName": "Domperidone 10mg -",
@@ -269,7 +280,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-25-OP00168787",
+    "id": "DISP-AUG-26-OP00168787",
     "patientId": "OP00168787",
     "patientName": "Karobia Wanjiru Eunah",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -280,7 +291,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-26-OP00168787",
+    "id": "DISP-AUG-27-OP00168787",
     "patientId": "OP00168787",
     "patientName": "Karobia Wanjiru Eunah",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -291,7 +302,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-27-OP00168787",
+    "id": "DISP-AUG-28-OP00168787",
     "patientId": "OP00168787",
     "patientName": "Karobia Wanjiru Eunah",
     "medicationName": "Saferon Capsules -",
@@ -302,7 +313,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-28-OP00239285",
+    "id": "DISP-AUG-29-OP00239285",
     "patientId": "OP00239285",
     "patientName": "Ndegwa Wanja Lydia",
     "medicationName": "Candid V Pess - 3 1",
@@ -313,7 +324,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-29-OP00239285",
+    "id": "DISP-AUG-30-OP00239285",
     "patientId": "OP00239285",
     "patientName": "Ndegwa Wanja Lydia",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -324,7 +335,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-30-OP00239285",
+    "id": "DISP-AUG-31-OP00239285",
     "patientId": "OP00239285",
     "patientName": "Ndegwa Wanja Lydia",
     "medicationName": "Fluconazole Caps 200 Mg 1",
@@ -335,7 +346,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-31-OP003881-26",
+    "id": "DISP-AUG-32-OP003881-26",
     "patientId": "OP003881/26",
     "patientName": "Nicholus Muema",
     "medicationName": "Fluconazole Caps 200 Mg 1",
@@ -346,7 +357,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-32-OP00248430",
+    "id": "DISP-AUG-33-OP00248430",
     "patientId": "OP00248430",
     "patientName": "Wangechi Wachira  Tiffany",
     "medicationName": "Cefuroxime Tabs 250mg -",
@@ -357,7 +368,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-33-OP00248430",
+    "id": "DISP-AUG-34-OP00248430",
     "patientId": "OP00248430",
     "patientName": "Wangechi Wachira  Tiffany",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -368,7 +379,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-34-OP00248430",
+    "id": "DISP-AUG-35-OP00248430",
     "patientId": "OP00248430",
     "patientName": "Wangechi Wachira  Tiffany",
     "medicationName": "Paracetamol Injection 150mg/Mi 1",
@@ -379,7 +390,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-35-OP00248430",
+    "id": "DISP-AUG-36-OP00248430",
     "patientId": "OP00248430",
     "patientName": "Wangechi Wachira  Tiffany",
     "medicationName": "Needles G21 Each 1",
@@ -390,7 +401,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-36-OP00248430",
+    "id": "DISP-AUG-37-OP00248430",
     "patientId": "OP00248430",
     "patientName": "Wangechi Wachira  Tiffany",
     "medicationName": "Syringe 5ml 1",
@@ -401,7 +412,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-37-OP003884-26",
+    "id": "DISP-AUG-38-OP003884-26",
     "patientId": "OP003884/26",
     "patientName": "Japheth Gitonga Wairimu",
     "medicationName": "Annusol Suppositories -",
@@ -412,7 +423,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-38-OP003884-26",
+    "id": "DISP-AUG-39-OP003884-26",
     "patientId": "OP003884/26",
     "patientName": "Japheth Gitonga Wairimu",
     "medicationName": "Bisacodyll Tabs 5mg -",
@@ -423,7 +434,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-39-OP003884-26",
+    "id": "DISP-AUG-40-OP003884-26",
     "patientId": "OP003884/26",
     "patientName": "Japheth Gitonga Wairimu",
     "medicationName": "Meloxicam  7.5mg 1",
@@ -434,7 +445,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-40-OP003894-26",
+    "id": "DISP-AUG-41-OP003894-26",
     "patientId": "OP003894/26",
     "patientName": "Robin Muriithi Mwangi",
     "medicationName": "Paracetamol( Paeds )Suppositories-125mg 1",
@@ -445,7 +456,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-41-OP003895-26",
+    "id": "DISP-AUG-42-OP003895-26",
     "patientId": "OP003895/26",
     "patientName": "Icon Muriuki Mwangi",
     "medicationName": "Paracetamol(Adult)Suppostories-250mg -",
@@ -456,7 +467,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-42-OP00149396",
+    "id": "DISP-AUG-43-OP00149396",
     "patientId": "OP00149396",
     "patientName": "Mwangi Waheti Anna",
     "medicationName": "Losartan Potassium  50mg Tabs 1",
@@ -467,7 +478,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-43-OP00149396",
+    "id": "DISP-AUG-44-OP00149396",
     "patientId": "OP00149396",
     "patientName": "Mwangi Waheti Anna",
     "medicationName": "Meloxicam  7.5mg 1",
@@ -478,7 +489,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-44-OP00149396",
+    "id": "DISP-AUG-45-OP00149396",
     "patientId": "OP00149396",
     "patientName": "Mwangi Waheti Anna",
     "medicationName": "Pregabalin Caps 75mg 1",
@@ -489,7 +500,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-45-OP003894-26",
+    "id": "DISP-AUG-46-OP003894-26",
     "patientId": "OP003894/26",
     "patientName": "Robin Muriithi Mwangi",
     "medicationName": "Amoxycillin Suspension 250mg/5mls(100mls) 1",
@@ -500,7 +511,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-46-OP003894-26",
+    "id": "DISP-AUG-47-OP003894-26",
     "patientId": "OP003894/26",
     "patientName": "Robin Muriithi Mwangi",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -511,7 +522,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-47-OP003895-26",
+    "id": "DISP-AUG-48-OP003895-26",
     "patientId": "OP003895/26",
     "patientName": "Icon Muriuki Mwangi",
     "medicationName": "Amoxycillin Dispersible Tablets 250mg 1",
@@ -522,7 +533,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-48-OP003895-26",
+    "id": "DISP-AUG-49-OP003895-26",
     "patientId": "OP003895/26",
     "patientName": "Icon Muriuki Mwangi",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -533,7 +544,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-49-OP003895-26",
+    "id": "DISP-AUG-50-OP003895-26",
     "patientId": "OP003895/26",
     "patientName": "Icon Muriuki Mwangi",
     "medicationName": "Montelucast 4mg(Myteka) Satchets 1",
@@ -544,7 +555,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-50-OP003901-26",
+    "id": "DISP-AUG-51-OP003901-26",
     "patientId": "OP003901/26",
     "patientName": "Margaret Wanjiku Njonjo",
     "medicationName": "Salbutamol Nebulizer 2.5mg/2.5ml(Vial) 1",
@@ -555,7 +566,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-51-OP003901-26",
+    "id": "DISP-AUG-52-OP003901-26",
     "patientId": "OP003901/26",
     "patientName": "Margaret Wanjiku Njonjo",
     "medicationName": "Combivent Respirator(Salbutamol+Ipratropium Bromide) 1",
@@ -566,7 +577,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-52-OP003901-26",
+    "id": "DISP-AUG-53-OP003901-26",
     "patientId": "OP003901/26",
     "patientName": "Margaret Wanjiku Njonjo",
     "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
@@ -577,7 +588,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-53-OP003901-26",
+    "id": "DISP-AUG-54-OP003901-26",
     "patientId": "OP003901/26",
     "patientName": "Margaret Wanjiku Njonjo",
     "medicationName": "Cetrizine Dihydrochloride Tabs 10mg -",
@@ -588,7 +599,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-54-OP003901-26",
+    "id": "DISP-AUG-55-OP003901-26",
     "patientId": "OP003901/26",
     "patientName": "Margaret Wanjiku Njonjo",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -599,7 +610,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-55-OP003901-26",
+    "id": "DISP-AUG-56-OP003901-26",
     "patientId": "OP003901/26",
     "patientName": "Margaret Wanjiku Njonjo",
     "medicationName": "Montelukast  (Myteka) 10mg  1",
@@ -610,7 +621,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-56-OP003901-26",
+    "id": "DISP-AUG-57-OP003901-26",
     "patientId": "OP003901/26",
     "patientName": "Margaret Wanjiku Njonjo",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -621,7 +632,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-57-OP003901-26",
+    "id": "DISP-AUG-58-OP003901-26",
     "patientId": "OP003901/26",
     "patientName": "Margaret Wanjiku Njonjo",
     "medicationName": "Prednisolone 5mg (Zain) White 100s 1",
@@ -632,7 +643,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-58-OP003901-26",
+    "id": "DISP-AUG-59-OP003901-26",
     "patientId": "OP003901/26",
     "patientName": "Margaret Wanjiku Njonjo",
     "medicationName": "Pregabalin Caps 75mg 1",
@@ -643,7 +654,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-59-OP018105-25",
+    "id": "DISP-AUG-60-OP018105-25",
     "patientId": "OP018105/25",
     "patientName": "Bruno Ray Wangai",
     "medicationName": "Oral Rehydration Salt(Sachet) 1",
@@ -654,7 +665,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-60-OP018105-25",
+    "id": "DISP-AUG-61-OP018105-25",
     "patientId": "OP018105/25",
     "patientName": "Bruno Ray Wangai",
     "medicationName": "Zinc Sulphate 20mg -",
@@ -665,7 +676,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-61-OP003903-26",
+    "id": "DISP-AUG-62-OP003903-26",
     "patientId": "OP003903/26",
     "patientName": "Erick Kiragu Gachau",
     "medicationName": "Doxycycline Hcl Caps 100 Mg 1",
@@ -676,7 +687,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-62-OP00016929",
+    "id": "DISP-AUG-63-OP00016929",
     "patientId": "OP00016929",
     "patientName": "Ndungu Wanjiku Gladys",
     "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
@@ -687,7 +698,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-63-OP00016929",
+    "id": "DISP-AUG-64-OP00016929",
     "patientId": "OP00016929",
     "patientName": "Ndungu Wanjiku Gladys",
     "medicationName": "Cough Exp (Tripacoff) -",
@@ -698,7 +709,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-64-OP00016929",
+    "id": "DISP-AUG-65-OP00016929",
     "patientId": "OP00016929",
     "patientName": "Ndungu Wanjiku Gladys",
     "medicationName": "Etorixocib 60mg And Paracetamol325mg Tabs -",
@@ -709,7 +720,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-65-OP00016929",
+    "id": "DISP-AUG-66-OP00016929",
     "patientId": "OP00016929",
     "patientName": "Ndungu Wanjiku Gladys",
     "medicationName": "Montebasto(Ebastine 2.5mg+Montelukast Sodium 4mg Tabs) -",
@@ -720,7 +731,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-66-OP00016929",
+    "id": "DISP-AUG-67-OP00016929",
     "patientId": "OP00016929",
     "patientName": "Ndungu Wanjiku Gladys",
     "medicationName": "Prednisolone 5mg (Zain) White 100s 1",
@@ -731,7 +742,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-67-OP002024-23",
+    "id": "DISP-AUG-68-OP002024-23",
     "patientId": "OP002024/23",
     "patientName": "Mwangi Gakaiga",
     "medicationName": "Aclosara-Mr -",
@@ -742,7 +753,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-68-OP00253227",
+    "id": "DISP-AUG-69-OP00253227",
     "patientId": "OP00253227",
     "patientName": "Macharia Mwai Antony",
     "medicationName": "I.V.Cannular Size 20 -",
@@ -753,7 +764,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-69-OP00253227",
+    "id": "DISP-AUG-70-OP00253227",
     "patientId": "OP00253227",
     "patientName": "Macharia Mwai Antony",
     "medicationName": "Syringe 10ml 1",
@@ -764,7 +775,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-70-OP003916-26",
+    "id": "DISP-AUG-71-OP003916-26",
     "patientId": "OP003916/26",
     "patientName": "Joseph Fednard Ndirangu",
     "medicationName": "Albendazole 400mg -",
@@ -775,7 +786,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-71-OP003916-26",
+    "id": "DISP-AUG-72-OP003916-26",
     "patientId": "OP003916/26",
     "patientName": "Joseph Fednard Ndirangu",
     "medicationName": "Aminosidine Tab 250mg Sachets",
@@ -786,7 +797,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-72-OP003916-26",
+    "id": "DISP-AUG-73-OP003916-26",
     "patientId": "OP003916/26",
     "patientName": "Joseph Fednard Ndirangu",
     "medicationName": "Clotrimazole Cream 1  20gms -",
@@ -797,7 +808,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-73-OP003917-26",
+    "id": "DISP-AUG-74-OP003917-26",
     "patientId": "OP003917/26",
     "patientName": "Nancy Wanjiru Kamenje",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -808,7 +819,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-74-OP003919-26",
+    "id": "DISP-AUG-75-OP003919-26",
     "patientId": "OP003919/26",
     "patientName": "Duncan Mwangi Ndegwa",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -819,7 +830,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-75-OP008360-24",
+    "id": "DISP-AUG-76-OP008360-24",
     "patientId": "OP008360/24",
     "patientName": "Mary Njeri Kariuki",
     "medicationName": "Glibenclamide Tabs 5mg 28",
@@ -830,7 +841,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-76-OP008360-24",
+    "id": "DISP-AUG-77-OP008360-24",
     "patientId": "OP008360/24",
     "patientName": "Mary Njeri Kariuki",
     "medicationName": "Metformin 1gm 1",
@@ -841,7 +852,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-77-OP00205305",
+    "id": "DISP-AUG-78-OP00205305",
     "patientId": "OP00205305",
     "patientName": "Ngatia Nyaguthii Emily",
     "medicationName": "Glibenclamide Tabs 5mg 28",
@@ -852,7 +863,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-78-OP00205305",
+    "id": "DISP-AUG-79-OP00205305",
     "patientId": "OP00205305",
     "patientName": "Ngatia Nyaguthii Emily",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -863,7 +874,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-79-OP00205305",
+    "id": "DISP-AUG-80-OP00205305",
     "patientId": "OP00205305",
     "patientName": "Ngatia Nyaguthii Emily",
     "medicationName": "Metformin 1gm 1",
@@ -874,7 +885,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-80-OP00205305",
+    "id": "DISP-AUG-81-OP00205305",
     "patientId": "OP00205305",
     "patientName": "Ngatia Nyaguthii Emily",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -885,7 +896,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-81-OP002548-26",
+    "id": "DISP-AUG-82-OP002548-26",
     "patientId": "OP002548/26",
     "patientName": "Rose Kabui Muriithi",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -896,7 +907,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-82-OP002548-26",
+    "id": "DISP-AUG-83-OP002548-26",
     "patientId": "OP002548/26",
     "patientName": "Rose Kabui Muriithi",
     "medicationName": "Ebastine 10mg Tabs -",
@@ -907,7 +918,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-83-OP003919-26",
+    "id": "DISP-AUG-84-OP003919-26",
     "patientId": "OP003919/26",
     "patientName": "Duncan Mwangi Ndegwa",
     "medicationName": "Carveddilol Tabs 6.25mg -",
@@ -918,7 +929,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-84-OP003919-26",
+    "id": "DISP-AUG-85-OP003919-26",
     "patientId": "OP003919/26",
     "patientName": "Duncan Mwangi Ndegwa",
     "medicationName": "Clob  B  Cream 1",
@@ -929,7 +940,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-85-OP00143383",
+    "id": "DISP-AUG-86-OP00143383",
     "patientId": "OP00143383",
     "patientName": "Muthee Munene Kenneth",
     "medicationName": "Aclosara-Mr -",
@@ -940,7 +951,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-86-OP00143383",
+    "id": "DISP-AUG-87-OP00143383",
     "patientId": "OP00143383",
     "patientName": "Muthee Munene Kenneth",
     "medicationName": "Cartimove Tabs -",
@@ -951,7 +962,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-87-OP00143383",
+    "id": "DISP-AUG-88-OP00143383",
     "patientId": "OP00143383",
     "patientName": "Muthee Munene Kenneth",
     "medicationName": "Pyridoxine Tabs 50mg 100",
@@ -962,7 +973,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-88-OP003917-26",
+    "id": "DISP-AUG-89-OP003917-26",
     "patientId": "OP003917/26",
     "patientName": "Nancy Wanjiru Kamenje",
     "medicationName": "Aclosara-Mr -",
@@ -973,7 +984,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-89-OP003917-26",
+    "id": "DISP-AUG-90-OP003917-26",
     "patientId": "OP003917/26",
     "patientName": "Nancy Wanjiru Kamenje",
     "medicationName": "Cartimove-D Tablets 1",
@@ -984,7 +995,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-90-OP001960-23",
+    "id": "DISP-AUG-91-OP001960-23",
     "patientId": "OP001960/23",
     "patientName": "David Mundia  Gachini",
     "medicationName": "Atovastatin 10mg -",
@@ -995,7 +1006,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-91-OP001960-23",
+    "id": "DISP-AUG-92-OP001960-23",
     "patientId": "OP001960/23",
     "patientName": "David Mundia  Gachini",
     "medicationName": "Clopidogrel  75 Mg -",
@@ -1006,7 +1017,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-92-OP001960-23",
+    "id": "DISP-AUG-93-OP001960-23",
     "patientId": "OP001960/23",
     "patientName": "David Mundia  Gachini",
     "medicationName": "Mixtard ( Human)/100units -",
@@ -1017,7 +1028,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-93-OP002492-23",
+    "id": "DISP-AUG-94-OP002492-23",
     "patientId": "OP002492/23",
     "patientName": "John Kigotho Theuri",
     "medicationName": "Amlodipine 10 Mg 28",
@@ -1028,7 +1039,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-94-OP002492-23",
+    "id": "DISP-AUG-95-OP002492-23",
     "patientId": "OP002492/23",
     "patientName": "John Kigotho Theuri",
     "medicationName": "Atovastatin 20mg -",
@@ -1039,7 +1050,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-95-OP015192-25",
+    "id": "DISP-AUG-96-OP015192-25",
     "patientId": "OP015192/25",
     "patientName": "Gachochori Joseph Githinji",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -1050,7 +1061,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-96-OP015192-25",
+    "id": "DISP-AUG-97-OP015192-25",
     "patientId": "OP015192/25",
     "patientName": "Gachochori Joseph Githinji",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -1061,7 +1072,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-97-OP015192-25",
+    "id": "DISP-AUG-98-OP015192-25",
     "patientId": "OP015192/25",
     "patientName": "Gachochori Joseph Githinji",
     "medicationName": "Sitagliptin 50  Metformin 1000 1",
@@ -1072,7 +1083,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-98-OP015192-25",
+    "id": "DISP-AUG-99-OP015192-25",
     "patientId": "OP015192/25",
     "patientName": "Gachochori Joseph Githinji",
     "medicationName": "Flucloxacilin 500mg -",
@@ -1083,7 +1094,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-99-OP015192-25",
+    "id": "DISP-AUG-100-OP015192-25",
     "patientId": "OP015192/25",
     "patientName": "Gachochori Joseph Githinji",
     "medicationName": "Ibuprofen Tablets 400mg -",
@@ -1094,7 +1105,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-100-OP00148065",
+    "id": "DISP-AUG-101-OP00148065",
     "patientId": "OP00148065",
     "patientName": "Jecinta Wangechi Ngirigacha",
     "medicationName": "Amlodipine 5 Mg Tabs 1",
@@ -1105,7 +1116,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-101-OP00148065",
+    "id": "DISP-AUG-102-OP00148065",
     "patientId": "OP00148065",
     "patientName": "Jecinta Wangechi Ngirigacha",
     "medicationName": "Clopidogrel  75 Mg -",
@@ -1116,7 +1127,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-102-OP00148065",
+    "id": "DISP-AUG-103-OP00148065",
     "patientId": "OP00148065",
     "patientName": "Jecinta Wangechi Ngirigacha",
     "medicationName": "Metformin 500mg+Glibenclamide Tabs 5mg -",
@@ -1127,7 +1138,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-103-OP003932-26",
+    "id": "DISP-AUG-104-OP003932-26",
     "patientId": "OP003932/26",
     "patientName": "Patrick Wangomce Mathenge",
     "medicationName": "Albendazole 400mg -",
@@ -1138,7 +1149,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-104-OP003932-26",
+    "id": "DISP-AUG-105-OP003932-26",
     "patientId": "OP003932/26",
     "patientName": "Patrick Wangomce Mathenge",
     "medicationName": "Aminosidine Tab 250mg Sachets",
@@ -1149,7 +1160,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-105-OP003932-26",
+    "id": "DISP-AUG-106-OP003932-26",
     "patientId": "OP003932/26",
     "patientName": "Patrick Wangomce Mathenge",
     "medicationName": "Annusol Cream 1",
@@ -1160,7 +1171,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-106-OP003932-26",
+    "id": "DISP-AUG-107-OP003932-26",
     "patientId": "OP003932/26",
     "patientName": "Patrick Wangomce Mathenge",
     "medicationName": "Bisacodyll Tabs 5mg -",
@@ -1171,7 +1182,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-107-OP009218-24",
+    "id": "DISP-AUG-108-OP009218-24",
     "patientId": "OP009218/24",
     "patientName": "Avisha Trevor Muchoki",
     "medicationName": "Diazepam Injection 5mg/Ml -",
@@ -1182,7 +1193,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-108-OP009218-24",
+    "id": "DISP-AUG-109-OP009218-24",
     "patientId": "OP009218/24",
     "patientName": "Avisha Trevor Muchoki",
     "medicationName": "I.V.Cannular Size 24 -",
@@ -1193,7 +1204,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-109-OP009218-24",
+    "id": "DISP-AUG-110-OP009218-24",
     "patientId": "OP009218/24",
     "patientName": "Avisha Trevor Muchoki",
     "medicationName": "Needles  G23 Each 1",
@@ -1204,7 +1215,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-110-OP009218-24",
+    "id": "DISP-AUG-111-OP009218-24",
     "patientId": "OP009218/24",
     "patientName": "Avisha Trevor Muchoki",
     "medicationName": "Oxygen Tubing Paeds 1",
@@ -1215,7 +1226,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-111-OP009218-24",
+    "id": "DISP-AUG-112-OP009218-24",
     "patientId": "OP009218/24",
     "patientName": "Avisha Trevor Muchoki",
     "medicationName": "Paracetamol( Paeds )Suppositories-125mg 1",
@@ -1226,7 +1237,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-112-OP009218-24",
+    "id": "DISP-AUG-113-OP009218-24",
     "patientId": "OP009218/24",
     "patientName": "Avisha Trevor Muchoki",
     "medicationName": "Syringe 2ml -",
@@ -1237,7 +1248,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-113-OP003934-26",
+    "id": "DISP-AUG-114-OP003934-26",
     "patientId": "OP003934/26",
     "patientName": "Brigid Nyokabi Macharia",
     "medicationName": "Saracal Syrup 1",
@@ -1248,7 +1259,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-114-OP006381-24",
+    "id": "DISP-AUG-115-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
@@ -1259,7 +1270,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-115-OP006381-24",
+    "id": "DISP-AUG-116-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Ibuprofen Tablets 400mg -",
@@ -1270,7 +1281,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-116-OP006381-24",
+    "id": "DISP-AUG-117-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Lignocaine Hcl 2% (Per 1 Ml) -",
@@ -1281,7 +1292,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-117-OP006381-24",
+    "id": "DISP-AUG-118-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Needles  G23 Each 1",
@@ -1292,7 +1303,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-118-OP006381-24",
+    "id": "DISP-AUG-119-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Surgical Blade Size 23 -",
@@ -1303,7 +1314,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-119-OP006381-24",
+    "id": "DISP-AUG-120-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Surgical Gloves Size 8.0 -",
@@ -1314,7 +1325,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-120-OP006381-24",
+    "id": "DISP-AUG-121-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Syringe 5ml 1",
@@ -1325,7 +1336,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-121-OP00237023",
+    "id": "DISP-AUG-122-OP00237023",
     "patientId": "OP00237023",
     "patientName": "Mwangi Wangui Cecilia",
     "medicationName": "Albendazole 400mg -",
@@ -1336,7 +1347,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-122-OP00237023",
+    "id": "DISP-AUG-123-OP00237023",
     "patientId": "OP00237023",
     "patientName": "Mwangi Wangui Cecilia",
     "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
@@ -1347,7 +1358,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-123-OP00237023",
+    "id": "DISP-AUG-124-OP00237023",
     "patientId": "OP00237023",
     "patientName": "Mwangi Wangui Cecilia",
     "medicationName": "Hyoscine N-Butylbromide Tabs10mg -",
@@ -1358,7 +1369,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-124-OP00237023",
+    "id": "DISP-AUG-125-OP00237023",
     "patientId": "OP00237023",
     "patientName": "Mwangi Wangui Cecilia",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -1369,7 +1380,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-125-OP003939-26",
+    "id": "DISP-AUG-126-OP003939-26",
     "patientId": "OP003939/26",
     "patientName": "Stephen Gitau Njenga",
     "medicationName": "Albendazole 400mg -",
@@ -1380,7 +1391,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-126-OP003939-26",
+    "id": "DISP-AUG-127-OP003939-26",
     "patientId": "OP003939/26",
     "patientName": "Stephen Gitau Njenga",
     "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
@@ -1391,7 +1402,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-127-OP003939-26",
+    "id": "DISP-AUG-128-OP003939-26",
     "patientId": "OP003939/26",
     "patientName": "Stephen Gitau Njenga",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -1402,7 +1413,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-128-OP003939-26",
+    "id": "DISP-AUG-129-OP003939-26",
     "patientId": "OP003939/26",
     "patientName": "Stephen Gitau Njenga",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -1413,7 +1424,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-129-OP003940-26",
+    "id": "DISP-AUG-130-OP003940-26",
     "patientId": "OP003940/26",
     "patientName": "Zipporah Muthoni Mwaniki",
     "medicationName": "Propranolol Hcl Tabs 40mg -",
@@ -1424,7 +1435,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-130-OP006381-24",
+    "id": "DISP-AUG-131-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Gauze Roll 1.5 Grams Piece",
@@ -1435,7 +1446,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-131-OP006381-24",
+    "id": "DISP-AUG-132-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Gauze Roll 19 X 15 Mesh(Per Piece) 90x50 1",
@@ -1446,7 +1457,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-132-OP006381-24",
+    "id": "DISP-AUG-133-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Needles G21 Each 1",
@@ -1457,7 +1468,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-133-OP006381-24",
+    "id": "DISP-AUG-134-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Syringe 10ml 1",
@@ -1468,7 +1479,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-134-OP003935-26",
+    "id": "DISP-AUG-135-OP003935-26",
     "patientId": "OP003935/26",
     "patientName": "James Maina Kabui",
     "medicationName": "Insulin Syringes -",
@@ -1479,7 +1490,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-135-OP003935-26",
+    "id": "DISP-AUG-136-OP003935-26",
     "patientId": "OP003935/26",
     "patientName": "James Maina Kabui",
     "medicationName": "I.V.Cannular Size 20 -",
@@ -1490,7 +1501,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-136-OP003935-26",
+    "id": "DISP-AUG-137-OP003935-26",
     "patientId": "OP003935/26",
     "patientName": "James Maina Kabui",
     "medicationName": "I.V.Giving Sets 10",
@@ -1501,7 +1512,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-137-OP003935-26",
+    "id": "DISP-AUG-138-OP003935-26",
     "patientId": "OP003935/26",
     "patientName": "James Maina Kabui",
     "medicationName": "Normalsaline 0.9%/500mls 1",
@@ -1512,7 +1523,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-138-OP003935-26",
+    "id": "DISP-AUG-139-OP003935-26",
     "patientId": "OP003935/26",
     "patientName": "James Maina Kabui",
     "medicationName": "Soluble Insuline Inject 10ml - Actrapid(100 Units) -",
@@ -1523,7 +1534,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-139-OP003943-26",
+    "id": "DISP-AUG-140-OP003943-26",
     "patientId": "OP003943/26",
     "patientName": "Lokinte Natasha",
     "medicationName": "Paracetamol( Paeds )Suppositories-125mg 1",
@@ -1534,7 +1545,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-140-OP00149207",
+    "id": "DISP-AUG-141-OP00149207",
     "patientId": "OP00149207",
     "patientName": "Kabui Mutahi Gyan",
     "medicationName": "Albendazole 400mg -",
@@ -1545,7 +1556,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-141-OP00149207",
+    "id": "DISP-AUG-142-OP00149207",
     "patientId": "OP00149207",
     "patientName": "Kabui Mutahi Gyan",
     "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
@@ -1556,7 +1567,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-142-OP00149207",
+    "id": "DISP-AUG-143-OP00149207",
     "patientId": "OP00149207",
     "patientName": "Kabui Mutahi Gyan",
     "medicationName": "Montelukast And Levocetrizine Tabs 10/5mg( Meftal Plus) Tablet",
@@ -1567,7 +1578,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-143-OP00149207",
+    "id": "DISP-AUG-144-OP00149207",
     "patientId": "OP00149207",
     "patientName": "Kabui Mutahi Gyan",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -1578,7 +1589,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-144-OP00149207",
+    "id": "DISP-AUG-145-OP00149207",
     "patientId": "OP00149207",
     "patientName": "Kabui Mutahi Gyan",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -1589,7 +1600,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-145-OP00144822",
+    "id": "DISP-AUG-146-OP00144822",
     "patientId": "OP00144822",
     "patientName": "Muthere Kabura Elizabeth",
     "medicationName": "Aceclofenac 200mg Tabs 1",
@@ -1600,7 +1611,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-146-OP00144822",
+    "id": "DISP-AUG-147-OP00144822",
     "patientId": "OP00144822",
     "patientName": "Muthere Kabura Elizabeth",
     "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
@@ -1611,7 +1622,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-147-OP00144822",
+    "id": "DISP-AUG-148-OP00144822",
     "patientId": "OP00144822",
     "patientName": "Muthere Kabura Elizabeth",
     "medicationName": "Cartimove Tabs -",
@@ -1622,7 +1633,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-148-OP00144822",
+    "id": "DISP-AUG-149-OP00144822",
     "patientId": "OP00144822",
     "patientName": "Muthere Kabura Elizabeth",
     "medicationName": "Clob  B  Cream 1",
@@ -1633,7 +1644,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-149-OP00144822",
+    "id": "DISP-AUG-150-OP00144822",
     "patientId": "OP00144822",
     "patientName": "Muthere Kabura Elizabeth",
     "medicationName": "Diclofenac Gel Ointment 1",
@@ -1644,7 +1655,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-150-OP00144822",
+    "id": "DISP-AUG-151-OP00144822",
     "patientId": "OP00144822",
     "patientName": "Muthere Kabura Elizabeth",
     "medicationName": "Domperidone 10mg -",
@@ -1655,7 +1666,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-151-OP00144822",
+    "id": "DISP-AUG-152-OP00144822",
     "patientId": "OP00144822",
     "patientName": "Muthere Kabura Elizabeth",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -1666,7 +1677,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-152-OP00144822",
+    "id": "DISP-AUG-153-OP00144822",
     "patientId": "OP00144822",
     "patientName": "Muthere Kabura Elizabeth",
     "medicationName": "Metronidazole Tabs 400 Mg 1",
@@ -1677,7 +1688,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-153-OP00144822",
+    "id": "DISP-AUG-154-OP00144822",
     "patientId": "OP00144822",
     "patientName": "Muthere Kabura Elizabeth",
     "medicationName": "Antacid (Relcer Gel) -",
@@ -1688,7 +1699,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-154-OP00237715",
+    "id": "DISP-AUG-155-OP00237715",
     "patientId": "OP00237715",
     "patientName": "Murage Phyliis Wanjugu",
     "medicationName": "Atovastatin 20mg -",
@@ -1699,7 +1710,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-155-OP00237715",
+    "id": "DISP-AUG-156-OP00237715",
     "patientId": "OP00237715",
     "patientName": "Murage Phyliis Wanjugu",
     "medicationName": "Enalapril Tabs 5mg -",
@@ -1710,7 +1721,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-156-OP00237715",
+    "id": "DISP-AUG-157-OP00237715",
     "patientId": "OP00237715",
     "patientName": "Murage Phyliis Wanjugu",
     "medicationName": "Spironolactone Tabs 25mg -",
@@ -1721,7 +1732,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-157-OP00144822",
+    "id": "DISP-AUG-158-OP00144822",
     "patientId": "OP00144822",
     "patientName": "Muthere Kabura Elizabeth",
     "medicationName": "Clob  B  Cream 1",
@@ -1732,7 +1743,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-158-OP00093143",
+    "id": "DISP-AUG-159-OP00093143",
     "patientId": "OP00093143",
     "patientName": "Mutahi Wamai John",
     "medicationName": "Amlodipine 10 Mg 28",
@@ -1743,7 +1754,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-159-OP00093143",
+    "id": "DISP-AUG-160-OP00093143",
     "patientId": "OP00093143",
     "patientName": "Mutahi Wamai John",
     "medicationName": "Atenolol Tabs 50mg 1",
@@ -1754,7 +1765,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-160-OP00093143",
+    "id": "DISP-AUG-161-OP00093143",
     "patientId": "OP00093143",
     "patientName": "Mutahi Wamai John",
     "medicationName": "Glibenclamide Tabs 5mg 28",
@@ -1765,7 +1776,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-161-OP00093143",
+    "id": "DISP-AUG-162-OP00093143",
     "patientId": "OP00093143",
     "patientName": "Mutahi Wamai John",
     "medicationName": "Metformin  850 Mg 1",
@@ -1776,7 +1787,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-162-OP00245442",
+    "id": "DISP-AUG-163-OP00245442",
     "patientId": "OP00245442",
     "patientName": "Mutunga Munene Simonpeter",
     "medicationName": "Cefuroxime Tabs 250mg -",
@@ -1787,7 +1798,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-163-OP00245442",
+    "id": "DISP-AUG-164-OP00245442",
     "patientId": "OP00245442",
     "patientName": "Mutunga Munene Simonpeter",
     "medicationName": "Cough Exp (Tripacoff) -",
@@ -1798,7 +1809,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-164-OP00245442",
+    "id": "DISP-AUG-165-OP00245442",
     "patientId": "OP00245442",
     "patientName": "Mutunga Munene Simonpeter",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -1809,7 +1820,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-165-OP00117614",
+    "id": "DISP-AUG-166-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "Esomeprazole 40mg Nexpro Injection 1",
@@ -1820,7 +1831,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-166-OP00117614",
+    "id": "DISP-AUG-167-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "Foley Catheter Size16 2way 10",
@@ -1831,7 +1842,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-167-OP00117614",
+    "id": "DISP-AUG-168-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "Insulin Syringes -",
@@ -1842,7 +1853,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-168-OP00117614",
+    "id": "DISP-AUG-169-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "I.V.Cannular Size 20 -",
@@ -1853,7 +1864,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-169-OP00117614",
+    "id": "DISP-AUG-170-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "I.V.Cannular Size 24 -",
@@ -1864,7 +1875,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-170-OP00117614",
+    "id": "DISP-AUG-171-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "I.V.Giving Sets 10",
@@ -1875,7 +1886,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-171-OP00117614",
+    "id": "DISP-AUG-172-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "Needles  G23 Each 1",
@@ -1886,7 +1897,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-172-OP00117614",
+    "id": "DISP-AUG-173-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "Normalsaline 0.9%/500mls 1",
@@ -1897,7 +1908,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-173-OP00117614",
+    "id": "DISP-AUG-174-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "Ondansentron 4mg/2ml Inj. 1",
@@ -1908,7 +1919,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-174-OP00117614",
+    "id": "DISP-AUG-175-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -1919,7 +1930,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-175-OP00117614",
+    "id": "DISP-AUG-176-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "Syringe 10ml 1",
@@ -1930,7 +1941,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-176-OP00117614",
+    "id": "DISP-AUG-177-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "Urine Bag Adult 1",
@@ -1941,7 +1952,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-177-OP00117614",
+    "id": "DISP-AUG-178-OP00117614",
     "patientId": "OP00117614",
     "patientName": "Mukungi Harrison Erec",
     "medicationName": "Water For Injection 1",
@@ -1952,7 +1963,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-178-OP00061453",
+    "id": "DISP-AUG-179-OP00061453",
     "patientId": "OP00061453",
     "patientName": "Macharia Wachuka Marion",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -1960,17 +1971,6 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "quantity": 7,
     "pricePerUnit": 3,
     "totalCost": 21,
-    "dispenseDate": "2026-08-06"
-  },
-  {
-    "id": "DISP-AUG-179-OP00117614",
-    "patientId": "OP00117614",
-    "patientName": "Mukungi Harrison Erec",
-    "medicationName": "Normalsaline 0.9%/500mls 1",
-    "dispensedBy": "ekabura",
-    "quantity": 1,
-    "pricePerUnit": 180,
-    "totalCost": 180,
     "dispenseDate": "2026-08-06"
   },
   {
@@ -1985,7 +1985,18 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-181-OP00248731",
+    "id": "DISP-AUG-181-OP00117614",
+    "patientId": "OP00117614",
+    "patientName": "Mukungi Harrison Erec",
+    "medicationName": "Normalsaline 0.9%/500mls 1",
+    "dispensedBy": "ekabura",
+    "quantity": 1,
+    "pricePerUnit": 180,
+    "totalCost": 180,
+    "dispenseDate": "2026-08-06"
+  },
+  {
+    "id": "DISP-AUG-182-OP00248731",
     "patientId": "OP00248731",
     "patientName": "Gathigia,  Sarah",
     "medicationName": "Aclosara-Mr -",
@@ -1996,7 +2007,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-182-OP00248731",
+    "id": "DISP-AUG-183-OP00248731",
     "patientId": "OP00248731",
     "patientName": "Gathigia,  Sarah",
     "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
@@ -2007,7 +2018,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-183-OP00248731",
+    "id": "DISP-AUG-184-OP00248731",
     "patientId": "OP00248731",
     "patientName": "Gathigia,  Sarah",
     "medicationName": "Cetrizine Dihydrochloride Tabs 10mg -",
@@ -2018,7 +2029,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-184-OP00248731",
+    "id": "DISP-AUG-185-OP00248731",
     "patientId": "OP00248731",
     "patientName": "Gathigia,  Sarah",
     "medicationName": "Cough Exp (Tripacoff) -",
@@ -2029,7 +2040,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-185-OP00248731",
+    "id": "DISP-AUG-186-OP00248731",
     "patientId": "OP00248731",
     "patientName": "Gathigia,  Sarah",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -2040,7 +2051,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-186-OP00248731",
+    "id": "DISP-AUG-187-OP00248731",
     "patientId": "OP00248731",
     "patientName": "Gathigia,  Sarah",
     "medicationName": "Prednisolone 5mg (Zain) White 100s 1",
@@ -2051,7 +2062,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-187-OP010278-24",
+    "id": "DISP-AUG-188-OP010278-24",
     "patientId": "OP010278/24",
     "patientName": "Pauline Wambui Gathara",
     "medicationName": "Esomeprazole 40mg Nexpro Injection 1",
@@ -2062,7 +2073,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-188-OP010278-24",
+    "id": "DISP-AUG-189-OP010278-24",
     "patientId": "OP010278/24",
     "patientName": "Pauline Wambui Gathara",
     "medicationName": "Hyoscine N-Butylbromide Injection 20mg/Ml 1",
@@ -2073,7 +2084,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-189-OP010278-24",
+    "id": "DISP-AUG-190-OP010278-24",
     "patientId": "OP010278/24",
     "patientName": "Pauline Wambui Gathara",
     "medicationName": "Hyoscine N-Butylbromide Tabs10mg -",
@@ -2084,7 +2095,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-190-OP010278-24",
+    "id": "DISP-AUG-191-OP010278-24",
     "patientId": "OP010278/24",
     "patientName": "Pauline Wambui Gathara",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -2095,7 +2106,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-191-OP010278-24",
+    "id": "DISP-AUG-192-OP010278-24",
     "patientId": "OP010278/24",
     "patientName": "Pauline Wambui Gathara",
     "medicationName": "Needles G21 Each 1",
@@ -2106,7 +2117,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-192-OP010278-24",
+    "id": "DISP-AUG-193-OP010278-24",
     "patientId": "OP010278/24",
     "patientName": "Pauline Wambui Gathara",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -2117,7 +2128,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-193-OP010278-24",
+    "id": "DISP-AUG-194-OP010278-24",
     "patientId": "OP010278/24",
     "patientName": "Pauline Wambui Gathara",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -2128,7 +2139,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-194-OP010278-24",
+    "id": "DISP-AUG-195-OP010278-24",
     "patientId": "OP010278/24",
     "patientName": "Pauline Wambui Gathara",
     "medicationName": "Syringe 10ml 1",
@@ -2139,7 +2150,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-195-OP000663-23",
+    "id": "DISP-AUG-196-OP000663-23",
     "patientId": "OP000663/23",
     "patientName": "Rose Mwihaki Kahome",
     "medicationName": "Atenolol Tabs 50mg 1",
@@ -2150,7 +2161,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-196-OP000663-23",
+    "id": "DISP-AUG-197-OP000663-23",
     "patientId": "OP000663/23",
     "patientName": "Rose Mwihaki Kahome",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -2161,7 +2172,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-197-OP000663-23",
+    "id": "DISP-AUG-198-OP000663-23",
     "patientId": "OP000663/23",
     "patientName": "Rose Mwihaki Kahome",
     "medicationName": "Losartan Potassium  50mg Tabs 1",
@@ -2172,7 +2183,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-198-OP000663-23",
+    "id": "DISP-AUG-199-OP000663-23",
     "patientId": "OP000663/23",
     "patientName": "Rose Mwihaki Kahome",
     "medicationName": "Spironolactone Tabs 25mg -",
@@ -2183,7 +2194,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-199-OP00074256",
+    "id": "DISP-AUG-200-OP00074256",
     "patientId": "OP00074256",
     "patientName": "Wanjohi(Kiamwangi) Nyaguthii Margaret",
     "medicationName": "Gauze Roll 19 X 15 Mesh(Per Piece) 90x50 1",
@@ -2194,7 +2205,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-200-OP00074256",
+    "id": "DISP-AUG-201-OP00074256",
     "patientId": "OP00074256",
     "patientName": "Wanjohi(Kiamwangi) Nyaguthii Margaret",
     "medicationName": "Primapore (Original) 10cm By 25cm -",
@@ -2205,7 +2216,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-201-OP00074256",
+    "id": "DISP-AUG-202-OP00074256",
     "patientId": "OP00074256",
     "patientName": "Wanjohi(Kiamwangi) Nyaguthii Margaret",
     "medicationName": "Vaseline Gauzes(Sterlile)Dressing Pad -",
@@ -2216,7 +2227,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-202-OP003950-26",
+    "id": "DISP-AUG-203-OP003950-26",
     "patientId": "OP003950/26",
     "patientName": "Lilian Kathure Nkunja",
     "medicationName": "Ebastine 10mg Tabs -",
@@ -2227,7 +2238,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-203-OP003950-26",
+    "id": "DISP-AUG-204-OP003950-26",
     "patientId": "OP003950/26",
     "patientName": "Lilian Kathure Nkunja",
     "medicationName": "Flucloxacilin 500mg -",
@@ -2238,7 +2249,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-204-OP003950-26",
+    "id": "DISP-AUG-205-OP003950-26",
     "patientId": "OP003950/26",
     "patientName": "Lilian Kathure Nkunja",
     "medicationName": "Ibuprofen Tablets 400mg -",
@@ -2249,7 +2260,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-205-OP00259178",
+    "id": "DISP-AUG-206-OP00259178",
     "patientId": "OP00259178",
     "patientName": "Wanjohi Njeri Jane",
     "medicationName": "Azithromycin 500mg 1",
@@ -2260,7 +2271,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-206-OP00259178",
+    "id": "DISP-AUG-207-OP00259178",
     "patientId": "OP00259178",
     "patientName": "Wanjohi Njeri Jane",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -2271,7 +2282,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-207-OP00259178",
+    "id": "DISP-AUG-208-OP00259178",
     "patientId": "OP00259178",
     "patientName": "Wanjohi Njeri Jane",
     "medicationName": "Prednisolone 5mg (Zain) White 100s 1",
@@ -2282,7 +2293,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-208-OP00259178",
+    "id": "DISP-AUG-209-OP00259178",
     "patientId": "OP00259178",
     "patientName": "Wanjohi Njeri Jane",
     "medicationName": "Symbicort9budesonide 160/4.5 Mcgs) -",
@@ -2293,7 +2304,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-209-OP00259178",
+    "id": "DISP-AUG-210-OP00259178",
     "patientId": "OP00259178",
     "patientName": "Wanjohi Njeri Jane",
     "medicationName": "Ebastine 10mg Tabs -",
@@ -2304,7 +2315,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-210-OP010751-24",
+    "id": "DISP-AUG-211-OP010751-24",
     "patientId": "OP010751/24",
     "patientName": "Halima Yunis Ali",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -2315,7 +2326,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-211-OP010751-24",
+    "id": "DISP-AUG-212-OP010751-24",
     "patientId": "OP010751/24",
     "patientName": "Halima Yunis Ali",
     "medicationName": "Secnid Ds 2s 1",
@@ -2326,7 +2337,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-212-OP003888-26",
+    "id": "DISP-AUG-213-OP003888-26",
     "patientId": "OP003888/26",
     "patientName": "George Kariuki Kinyua",
     "medicationName": "Esomeprazole 40mg Nexpro Injection 1",
@@ -2337,7 +2348,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-213-OP003888-26",
+    "id": "DISP-AUG-214-OP003888-26",
     "patientId": "OP003888/26",
     "patientName": "George Kariuki Kinyua",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -2348,7 +2359,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-214-OP003888-26",
+    "id": "DISP-AUG-215-OP003888-26",
     "patientId": "OP003888/26",
     "patientName": "George Kariuki Kinyua",
     "medicationName": "Needles  G23 Each 1",
@@ -2359,7 +2370,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-215-OP003888-26",
+    "id": "DISP-AUG-216-OP003888-26",
     "patientId": "OP003888/26",
     "patientName": "George Kariuki Kinyua",
     "medicationName": "Ondansentron 4mg/2ml Inj. 1",
@@ -2370,7 +2381,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-216-OP003888-26",
+    "id": "DISP-AUG-217-OP003888-26",
     "patientId": "OP003888/26",
     "patientName": "George Kariuki Kinyua",
     "medicationName": "Syringe 10ml 1",
@@ -2381,7 +2392,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-06"
   },
   {
-    "id": "DISP-AUG-217-OP000396-26",
+    "id": "DISP-AUG-218-OP000396-26",
     "patientId": "OP000396/26",
     "patientName": "Leah Muthoni Wachira",
     "medicationName": "Hemisamic Injection 500mg 1",
@@ -2392,7 +2403,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-218-OP000396-26",
+    "id": "DISP-AUG-219-OP000396-26",
     "patientId": "OP000396/26",
     "patientName": "Leah Muthoni Wachira",
     "medicationName": "Needles G21 Each 1",
@@ -2403,7 +2414,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-219-OP000396-26",
+    "id": "DISP-AUG-220-OP000396-26",
     "patientId": "OP000396/26",
     "patientName": "Leah Muthoni Wachira",
     "medicationName": "Syringe 10ml 1",
@@ -2414,7 +2425,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-220-OP000396-26",
+    "id": "DISP-AUG-221-OP000396-26",
     "patientId": "OP000396/26",
     "patientName": "Leah Muthoni Wachira",
     "medicationName": "Hemisamic Injection 500mg 1",
@@ -2425,7 +2436,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-221-OP000396-26",
+    "id": "DISP-AUG-222-OP000396-26",
     "patientId": "OP000396/26",
     "patientName": "Leah Muthoni Wachira",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -2436,7 +2447,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-222-OP003656-26",
+    "id": "DISP-AUG-223-OP003656-26",
     "patientId": "OP003656/26",
     "patientName": "Moreen Mumbua Njiru",
     "medicationName": "Cartimove Tabs -",
@@ -2447,7 +2458,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-223-OP003656-26",
+    "id": "DISP-AUG-224-OP003656-26",
     "patientId": "OP003656/26",
     "patientName": "Moreen Mumbua Njiru",
     "medicationName": "Thiozone (Paracetamol325mg/Thiocolchicoside2mg)Tabs -",
@@ -2458,7 +2469,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-224-OP004496-23",
+    "id": "DISP-AUG-225-OP004496-23",
     "patientId": "OP004496/23",
     "patientName": "Margaret Muthoni Hoseah",
     "medicationName": "Amlodipine 10 Mg 28",
@@ -2469,7 +2480,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-225-OP004496-23",
+    "id": "DISP-AUG-226-OP004496-23",
     "patientId": "OP004496/23",
     "patientName": "Margaret Muthoni Hoseah",
     "medicationName": "Atovastatin 20mg -",
@@ -2480,7 +2491,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-226-OP004496-23",
+    "id": "DISP-AUG-227-OP004496-23",
     "patientId": "OP004496/23",
     "patientName": "Margaret Muthoni Hoseah",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -2491,7 +2502,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-227-OP004496-23",
+    "id": "DISP-AUG-228-OP004496-23",
     "patientId": "OP004496/23",
     "patientName": "Margaret Muthoni Hoseah",
     "medicationName": "Meloxicam  7.5mg 1",
@@ -2502,21 +2513,10 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-228-OP012256-25",
-    "patientId": "OP012256/25",
-    "patientName": "Thaiga  Kimani",
-    "medicationName": "Atovastatin 10mg -",
-    "dispensedBy": "jimmwangi",
-    "quantity": 30,
-    "pricePerUnit": 5,
-    "totalCost": 150,
-    "dispenseDate": "2026-08-07"
-  },
-  {
     "id": "DISP-AUG-229-OP012256-25",
     "patientId": "OP012256/25",
     "patientName": "Thaiga  Kimani",
-    "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
+    "medicationName": "Atovastatin 10mg -",
     "dispensedBy": "jimmwangi",
     "quantity": 30,
     "pricePerUnit": 5,
@@ -2527,6 +2527,17 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "id": "DISP-AUG-230-OP012256-25",
     "patientId": "OP012256/25",
     "patientName": "Thaiga  Kimani",
+    "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
+    "dispensedBy": "jimmwangi",
+    "quantity": 30,
+    "pricePerUnit": 5,
+    "totalCost": 150,
+    "dispenseDate": "2026-08-07"
+  },
+  {
+    "id": "DISP-AUG-231-OP012256-25",
+    "patientId": "OP012256/25",
+    "patientName": "Thaiga  Kimani",
     "medicationName": "Nifedipine Tabs 20mg -",
     "dispensedBy": "jimmwangi",
     "quantity": 60,
@@ -2535,7 +2546,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-231-OP00076889",
+    "id": "DISP-AUG-232-OP00076889",
     "patientId": "OP00076889",
     "patientName": "Ndaiga Nyakinyua Margaret",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -2546,7 +2557,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-232-OP00076889",
+    "id": "DISP-AUG-233-OP00076889",
     "patientId": "OP00076889",
     "patientName": "Ndaiga Nyakinyua Margaret",
     "medicationName": "Atenolol Tabs 50mg 1",
@@ -2557,7 +2568,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-233-OP00076889",
+    "id": "DISP-AUG-234-OP00076889",
     "patientId": "OP00076889",
     "patientName": "Ndaiga Nyakinyua Margaret",
     "medicationName": "Atovastatin 10mg -",
@@ -2568,7 +2579,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-234-OP00076889",
+    "id": "DISP-AUG-235-OP00076889",
     "patientId": "OP00076889",
     "patientName": "Ndaiga Nyakinyua Margaret",
     "medicationName": "Clopidogrel  75 Mg -",
@@ -2579,7 +2590,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-235-OP00076889",
+    "id": "DISP-AUG-236-OP00076889",
     "patientId": "OP00076889",
     "patientName": "Ndaiga Nyakinyua Margaret",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -2590,7 +2601,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-236-OP002125-26",
+    "id": "DISP-AUG-237-OP002125-26",
     "patientId": "OP002125/26",
     "patientName": "Moses Wangai Gakuru",
     "medicationName": "Telmisartan 40mg/Amlodip 5mg(Telgood 40am) 1",
@@ -2601,7 +2612,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-237-OP00052839",
+    "id": "DISP-AUG-238-OP00052839",
     "patientId": "OP00052839",
     "patientName": "Njogu Muringo Alice",
     "medicationName": "Amlodipine 5 Mg Tabs 1",
@@ -2612,7 +2623,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-238-OP00052839",
+    "id": "DISP-AUG-239-OP00052839",
     "patientId": "OP00052839",
     "patientName": "Njogu Muringo Alice",
     "medicationName": "Atovastatin 10mg -",
@@ -2623,7 +2634,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-239-OP00052839",
+    "id": "DISP-AUG-240-OP00052839",
     "patientId": "OP00052839",
     "patientName": "Njogu Muringo Alice",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -2634,7 +2645,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-240-OP00052839",
+    "id": "DISP-AUG-241-OP00052839",
     "patientId": "OP00052839",
     "patientName": "Njogu Muringo Alice",
     "medicationName": "Losartan Tabs (Carditan ) 50mg",
@@ -2645,7 +2656,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-241-OP00045264",
+    "id": "DISP-AUG-242-OP00045264",
     "patientId": "OP00045264",
     "patientName": "Warui Felis Jane   Wakago",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -2656,7 +2667,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-242-OP00045264",
+    "id": "DISP-AUG-243-OP00045264",
     "patientId": "OP00045264",
     "patientName": "Warui Felis Jane   Wakago",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -2667,7 +2678,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-243-OP00045264",
+    "id": "DISP-AUG-244-OP00045264",
     "patientId": "OP00045264",
     "patientName": "Warui Felis Jane   Wakago",
     "medicationName": "Metformin 500mg+Glibenclamide Tabs 5mg -",
@@ -2678,7 +2689,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-244-OP00045264",
+    "id": "DISP-AUG-245-OP00045264",
     "patientId": "OP00045264",
     "patientName": "Warui Felis Jane   Wakago",
     "medicationName": "Montelukast  (Myteka) 10mg  1",
@@ -2689,7 +2700,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-245-OP000724-23",
+    "id": "DISP-AUG-246-OP000724-23",
     "patientId": "OP000724/23",
     "patientName": "Grace Wangu Joseph",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -2700,7 +2711,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-246-OP008319-24",
+    "id": "DISP-AUG-247-OP008319-24",
     "patientId": "OP008319/24",
     "patientName": "Munyagia Karangi",
     "medicationName": "Atovastatin 20mg -",
@@ -2711,7 +2722,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-247-OP008319-24",
+    "id": "DISP-AUG-248-OP008319-24",
     "patientId": "OP008319/24",
     "patientName": "Munyagia Karangi",
     "medicationName": "Carveddilol Tabs 6.25mg -",
@@ -2722,7 +2733,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-248-OP008319-24",
+    "id": "DISP-AUG-249-OP008319-24",
     "patientId": "OP008319/24",
     "patientName": "Munyagia Karangi",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -2733,7 +2744,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-249-OP008319-24",
+    "id": "DISP-AUG-250-OP008319-24",
     "patientId": "OP008319/24",
     "patientName": "Munyagia Karangi",
     "medicationName": "Spironolactone Tabs 25mg -",
@@ -2744,7 +2755,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-250-OP000724-23",
+    "id": "DISP-AUG-251-OP000724-23",
     "patientId": "OP000724/23",
     "patientName": "Grace Wangu Joseph",
     "medicationName": "Carvedilol 12.5mgs -",
@@ -2755,7 +2766,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-251-OP000724-23",
+    "id": "DISP-AUG-252-OP000724-23",
     "patientId": "OP000724/23",
     "patientName": "Grace Wangu Joseph",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -2766,7 +2777,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-252-OP000724-23",
+    "id": "DISP-AUG-253-OP000724-23",
     "patientId": "OP000724/23",
     "patientName": "Grace Wangu Joseph",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -2777,7 +2788,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-253-OP000724-23",
+    "id": "DISP-AUG-254-OP000724-23",
     "patientId": "OP000724/23",
     "patientName": "Grace Wangu Joseph",
     "medicationName": "Metoclopramide Hcl  Tabs 10mg 1",
@@ -2788,7 +2799,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-254-OP000724-23",
+    "id": "DISP-AUG-255-OP000724-23",
     "patientId": "OP000724/23",
     "patientName": "Grace Wangu Joseph",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -2799,7 +2810,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-255-OP017419-25",
+    "id": "DISP-AUG-256-OP017419-25",
     "patientId": "OP017419/25",
     "patientName": "Rollene Ngonjo Wambu",
     "medicationName": "Cefuroxime (My Dawa) 125mg 100ml 1",
@@ -2810,7 +2821,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-256-OP017419-25",
+    "id": "DISP-AUG-257-OP017419-25",
     "patientId": "OP017419/25",
     "patientName": "Rollene Ngonjo Wambu",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -2821,7 +2832,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-257-OP002980-23",
+    "id": "DISP-AUG-258-OP002980-23",
     "patientId": "OP002980/23",
     "patientName": "Rev Peterson Mwangi  Maina",
     "medicationName": "Frusemide Injection 20mg/Ml -",
@@ -2832,7 +2843,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-258-OP002980-23",
+    "id": "DISP-AUG-259-OP002980-23",
     "patientId": "OP002980/23",
     "patientName": "Rev Peterson Mwangi  Maina",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -2843,7 +2854,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-259-OP017419-25",
+    "id": "DISP-AUG-260-OP017419-25",
     "patientId": "OP017419/25",
     "patientName": "Rollene Ngonjo Wambu",
     "medicationName": "Calpol 1",
@@ -2854,7 +2865,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-260-OP017419-25",
+    "id": "DISP-AUG-261-OP017419-25",
     "patientId": "OP017419/25",
     "patientName": "Rollene Ngonjo Wambu",
     "medicationName": "Saline Nasal Drops 0.9%(10 Mls) -",
@@ -2862,17 +2873,6 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "quantity": 1,
     "pricePerUnit": 60,
     "totalCost": 60,
-    "dispenseDate": "2026-08-07"
-  },
-  {
-    "id": "DISP-AUG-261-OP003965-26",
-    "patientId": "OP003965/26",
-    "patientName": "Charles Wanjohi Wachira",
-    "medicationName": "Cerebroprotein  Hydrolysate 90mg Tabs -",
-    "dispensedBy": "jimmwangi",
-    "quantity": 14,
-    "pricePerUnit": 191,
-    "totalCost": 2674,
     "dispenseDate": "2026-08-07"
   },
   {
@@ -2887,7 +2887,18 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-263-OP00254851",
+    "id": "DISP-AUG-263-OP003965-26",
+    "patientId": "OP003965/26",
+    "patientName": "Charles Wanjohi Wachira",
+    "medicationName": "Cerebroprotein  Hydrolysate 90mg Tabs -",
+    "dispensedBy": "jimmwangi",
+    "quantity": 14,
+    "pricePerUnit": 191,
+    "totalCost": 2674,
+    "dispenseDate": "2026-08-07"
+  },
+  {
+    "id": "DISP-AUG-264-OP00254851",
     "patientId": "OP00254851",
     "patientName": "Njau Wambui Regina",
     "medicationName": "Antacid (Catoxymag)Susp -",
@@ -2898,7 +2909,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-264-OP00254851",
+    "id": "DISP-AUG-265-OP00254851",
     "patientId": "OP00254851",
     "patientName": "Njau Wambui Regina",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -2909,7 +2920,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-265-OP000396-26",
+    "id": "DISP-AUG-266-OP000396-26",
     "patientId": "OP000396/26",
     "patientName": "Leah Muthoni Wachira",
     "medicationName": "Meloxicam Tabs 15mg",
@@ -2920,7 +2931,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-266-OP000396-26",
+    "id": "DISP-AUG-267-OP000396-26",
     "patientId": "OP000396/26",
     "patientName": "Leah Muthoni Wachira",
     "medicationName": "Tranexamic Acid 500mg Caps -",
@@ -2931,7 +2942,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-267-OP002980-23",
+    "id": "DISP-AUG-268-OP002980-23",
     "patientId": "OP002980/23",
     "patientName": "Rev Peterson Mwangi  Maina",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -2942,7 +2953,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-268-OP002980-23",
+    "id": "DISP-AUG-269-OP002980-23",
     "patientId": "OP002980/23",
     "patientName": "Rev Peterson Mwangi  Maina",
     "medicationName": "Syringe 10ml 1",
@@ -2953,7 +2964,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-269-OP015569-25",
+    "id": "DISP-AUG-270-OP015569-25",
     "patientId": "OP015569/25",
     "patientName": "Paul Mburu Muroki",
     "medicationName": "Sitagliptin 50  Metformin 1000 1",
@@ -2964,7 +2975,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-270-OP003924-26",
+    "id": "DISP-AUG-271-OP003924-26",
     "patientId": "OP003924/26",
     "patientName": "Faith Wandia Wachira",
     "medicationName": "Etoricoxib 90mg -",
@@ -2975,7 +2986,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-271-OP003924-26",
+    "id": "DISP-AUG-272-OP003924-26",
     "patientId": "OP003924/26",
     "patientName": "Faith Wandia Wachira",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -2986,7 +2997,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-07"
   },
   {
-    "id": "DISP-AUG-272-OP005622-24",
+    "id": "DISP-AUG-273-OP005622-24",
     "patientId": "OP005622/24",
     "patientName": "Julia Wambui Muriuki",
     "medicationName": "Combivent Respirator(Salbutamol+Ipratropium Bromide) 1",
@@ -2997,7 +3008,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-08"
   },
   {
-    "id": "DISP-AUG-273-OP005622-24",
+    "id": "DISP-AUG-274-OP005622-24",
     "patientId": "OP005622/24",
     "patientName": "Julia Wambui Muriuki",
     "medicationName": "Hydrocortisone Sodium Succ. Inj 100mg 1",
@@ -3008,7 +3019,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-08"
   },
   {
-    "id": "DISP-AUG-274-OP005622-24",
+    "id": "DISP-AUG-275-OP005622-24",
     "patientId": "OP005622/24",
     "patientName": "Julia Wambui Muriuki",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -3019,7 +3030,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-08"
   },
   {
-    "id": "DISP-AUG-275-OP005622-24",
+    "id": "DISP-AUG-276-OP005622-24",
     "patientId": "OP005622/24",
     "patientName": "Julia Wambui Muriuki",
     "medicationName": "Needles G21 Each 1",
@@ -3030,7 +3041,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-08"
   },
   {
-    "id": "DISP-AUG-276-OP005622-24",
+    "id": "DISP-AUG-277-OP005622-24",
     "patientId": "OP005622/24",
     "patientName": "Julia Wambui Muriuki",
     "medicationName": "Syringe 5ml 1",
@@ -3041,7 +3052,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-08"
   },
   {
-    "id": "DISP-AUG-277-OP003980-26",
+    "id": "DISP-AUG-278-OP003980-26",
     "patientId": "OP003980/26",
     "patientName": "Chloe Blessing Mumbi",
     "medicationName": "Paracetamol(Adult)Suppostories-250mg -",
@@ -3052,7 +3063,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-08"
   },
   {
-    "id": "DISP-AUG-278-OP003980-26",
+    "id": "DISP-AUG-279-OP003980-26",
     "patientId": "OP003980/26",
     "patientName": "Chloe Blessing Mumbi",
     "medicationName": "Calpol 1",
@@ -3063,7 +3074,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-08"
   },
   {
-    "id": "DISP-AUG-279-OP003980-26",
+    "id": "DISP-AUG-280-OP003980-26",
     "patientId": "OP003980/26",
     "patientName": "Chloe Blessing Mumbi",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -3074,7 +3085,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-08"
   },
   {
-    "id": "DISP-AUG-280-OP016415-25",
+    "id": "DISP-AUG-281-OP016415-25",
     "patientId": "OP016415/25",
     "patientName": "Eric Maina Wangari",
     "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
@@ -3085,7 +3096,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-09"
   },
   {
-    "id": "DISP-AUG-281-OP016415-25",
+    "id": "DISP-AUG-282-OP016415-25",
     "patientId": "OP016415/25",
     "patientName": "Eric Maina Wangari",
     "medicationName": "Etoricoxib 90mg -",
@@ -3096,7 +3107,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-09"
   },
   {
-    "id": "DISP-AUG-282-OP00074256",
+    "id": "DISP-AUG-283-OP00074256",
     "patientId": "OP00074256",
     "patientName": "Wanjohi(Kiamwangi) Nyaguthii Margaret",
     "medicationName": "Tramadol Inj. 100mg -",
@@ -3104,17 +3115,6 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "quantity": 1,
     "pricePerUnit": 35,
     "totalCost": 35,
-    "dispenseDate": "2026-08-09"
-  },
-  {
-    "id": "DISP-AUG-283-OP000415-26",
-    "patientId": "OP000415/26",
-    "patientName": "Lauryn Mumbi Macharia",
-    "medicationName": "Nifedipine Tabs 20mg -",
-    "dispensedBy": "jimmwangi",
-    "quantity": 1,
-    "pricePerUnit": 5,
-    "totalCost": 5,
     "dispenseDate": "2026-08-09"
   },
   {
@@ -3129,7 +3129,18 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-09"
   },
   {
-    "id": "DISP-AUG-285-OP012532-25",
+    "id": "DISP-AUG-285-OP000415-26",
+    "patientId": "OP000415/26",
+    "patientName": "Lauryn Mumbi Macharia",
+    "medicationName": "Nifedipine Tabs 20mg -",
+    "dispensedBy": "jimmwangi",
+    "quantity": 1,
+    "pricePerUnit": 5,
+    "totalCost": 5,
+    "dispenseDate": "2026-08-09"
+  },
+  {
+    "id": "DISP-AUG-286-OP012532-25",
     "patientId": "OP012532/25",
     "patientName": "Jeremiah Githaiga Kagiri",
     "medicationName": "Clotrimazole Cream 1  20gms -",
@@ -3140,7 +3151,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-286-OP012532-25",
+    "id": "DISP-AUG-287-OP012532-25",
     "patientId": "OP012532/25",
     "patientName": "Jeremiah Githaiga Kagiri",
     "medicationName": "Griseofulvin  500mg Tablets -",
@@ -3151,7 +3162,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-287-OP012532-25",
+    "id": "DISP-AUG-288-OP012532-25",
     "patientId": "OP012532/25",
     "patientName": "Jeremiah Githaiga Kagiri",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -3162,7 +3173,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-288-OP000416-26",
+    "id": "DISP-AUG-289-OP000416-26",
     "patientId": "OP000416/26",
     "patientName": "Charles Ndirangu Mwaniki",
     "medicationName": "Aclosara-Mr -",
@@ -3173,7 +3184,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-289-OP000416-26",
+    "id": "DISP-AUG-290-OP000416-26",
     "patientId": "OP000416/26",
     "patientName": "Charles Ndirangu Mwaniki",
     "medicationName": "Bisacodyll Tabs 5mg -",
@@ -3184,7 +3195,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-290-OP000416-26",
+    "id": "DISP-AUG-291-OP000416-26",
     "patientId": "OP000416/26",
     "patientName": "Charles Ndirangu Mwaniki",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -3195,7 +3206,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-291-OP000416-26",
+    "id": "DISP-AUG-292-OP000416-26",
     "patientId": "OP000416/26",
     "patientName": "Charles Ndirangu Mwaniki",
     "medicationName": "Gabacare Tabs 300/500mg -",
@@ -3206,7 +3217,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-292-OP000416-26",
+    "id": "DISP-AUG-293-OP000416-26",
     "patientId": "OP000416/26",
     "patientName": "Charles Ndirangu Mwaniki",
     "medicationName": "Saracal-M  Caps 1",
@@ -3217,7 +3228,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-293-OP00070532",
+    "id": "DISP-AUG-294-OP00070532",
     "patientId": "OP00070532",
     "patientName": "Wachira Wanjiku Cecily",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -3228,7 +3239,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-294-OP004026-26",
+    "id": "DISP-AUG-295-OP004026-26",
     "patientId": "OP004026/26",
     "patientName": "Monicah Wanjiru Maina",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -3239,7 +3250,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-295-OP004026-26",
+    "id": "DISP-AUG-296-OP004026-26",
     "patientId": "OP004026/26",
     "patientName": "Monicah Wanjiru Maina",
     "medicationName": "Clotrimazole Virginal Pessaries 200mg (Pack Of 3) 1",
@@ -3250,7 +3261,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-296-OP004026-26",
+    "id": "DISP-AUG-297-OP004026-26",
     "patientId": "OP004026/26",
     "patientName": "Monicah Wanjiru Maina",
     "medicationName": "Fluconazole Caps 200 Mg 1",
@@ -3261,7 +3272,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-297-OP00106343",
+    "id": "DISP-AUG-298-OP00106343",
     "patientId": "OP00106343",
     "patientName": "Nyawira Wangui Joyce",
     "medicationName": "Amoxicilin  500mg -",
@@ -3272,7 +3283,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-298-OP00106343",
+    "id": "DISP-AUG-299-OP00106343",
     "patientId": "OP00106343",
     "patientName": "Nyawira Wangui Joyce",
     "medicationName": "Metronidazole Tabs 400 Mg 1",
@@ -3283,7 +3294,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-299-OP00106343",
+    "id": "DISP-AUG-300-OP00106343",
     "patientId": "OP00106343",
     "patientName": "Nyawira Wangui Joyce",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -3294,7 +3305,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-300-OP00106343",
+    "id": "DISP-AUG-301-OP00106343",
     "patientId": "OP00106343",
     "patientName": "Nyawira Wangui Joyce",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -3305,7 +3316,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-301-OP000992-23",
+    "id": "DISP-AUG-302-OP000992-23",
     "patientId": "OP000992/23",
     "patientName": "Cecilia Wanjiru Kunyiha",
     "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
@@ -3316,7 +3327,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-302-OP000992-23",
+    "id": "DISP-AUG-303-OP000992-23",
     "patientId": "OP000992/23",
     "patientName": "Cecilia Wanjiru Kunyiha",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -3327,7 +3338,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-303-OP000992-23",
+    "id": "DISP-AUG-304-OP000992-23",
     "patientId": "OP000992/23",
     "patientName": "Cecilia Wanjiru Kunyiha",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -3338,7 +3349,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-304-OP000992-23",
+    "id": "DISP-AUG-305-OP000992-23",
     "patientId": "OP000992/23",
     "patientName": "Cecilia Wanjiru Kunyiha",
     "medicationName": "Metoclopramide Hcl  Tabs 10mg 1",
@@ -3349,7 +3360,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-305-OP000992-23",
+    "id": "DISP-AUG-306-OP000992-23",
     "patientId": "OP000992/23",
     "patientName": "Cecilia Wanjiru Kunyiha",
     "medicationName": "Montelukast And Levocetrizine Tabs 10/5mg( Meftal Plus) Tablet",
@@ -3360,7 +3371,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-306-OP000992-23",
+    "id": "DISP-AUG-307-OP000992-23",
     "patientId": "OP000992/23",
     "patientName": "Cecilia Wanjiru Kunyiha",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -3371,7 +3382,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-307-OP002097-23",
+    "id": "DISP-AUG-308-OP002097-23",
     "patientId": "OP002097/23",
     "patientName": "Marion Wairimu Muchemi",
     "medicationName": "Albendazole 400mg -",
@@ -3382,7 +3393,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-308-OP002097-23",
+    "id": "DISP-AUG-309-OP002097-23",
     "patientId": "OP002097/23",
     "patientName": "Marion Wairimu Muchemi",
     "medicationName": "Atovastatin 10mg -",
@@ -3393,7 +3404,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-309-OP002097-23",
+    "id": "DISP-AUG-310-OP002097-23",
     "patientId": "OP002097/23",
     "patientName": "Marion Wairimu Muchemi",
     "medicationName": "Enalapril Tabs 5mg -",
@@ -3404,7 +3415,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-310-OP002097-23",
+    "id": "DISP-AUG-311-OP002097-23",
     "patientId": "OP002097/23",
     "patientName": "Marion Wairimu Muchemi",
     "medicationName": "Hydrochlorothiazide 25 Mg Tablet",
@@ -3415,7 +3426,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-311-OP000303-26",
+    "id": "DISP-AUG-312-OP000303-26",
     "patientId": "OP000303/26",
     "patientName": "Jedidah Wangui Muiga",
     "medicationName": "Aclosara-Mr -",
@@ -3426,7 +3437,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-312-OP000303-26",
+    "id": "DISP-AUG-313-OP000303-26",
     "patientId": "OP000303/26",
     "patientName": "Jedidah Wangui Muiga",
     "medicationName": "Amlodipine 10 Mg 28",
@@ -3437,7 +3448,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-313-OP000303-26",
+    "id": "DISP-AUG-314-OP000303-26",
     "patientId": "OP000303/26",
     "patientName": "Jedidah Wangui Muiga",
     "medicationName": "Cartimove Tabs -",
@@ -3448,7 +3459,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-314-OP000303-26",
+    "id": "DISP-AUG-315-OP000303-26",
     "patientId": "OP000303/26",
     "patientName": "Jedidah Wangui Muiga",
     "medicationName": "Etoflam Gel(Etoricoxib Linsed Oil Methylsacylate &Menthol 50mg) -",
@@ -3459,7 +3470,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-315-OP000303-26",
+    "id": "DISP-AUG-316-OP000303-26",
     "patientId": "OP000303/26",
     "patientName": "Jedidah Wangui Muiga",
     "medicationName": "Hydrochlorothiazide 50mg Sachets",
@@ -3470,7 +3481,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-316-OP000303-26",
+    "id": "DISP-AUG-317-OP000303-26",
     "patientId": "OP000303/26",
     "patientName": "Jedidah Wangui Muiga",
     "medicationName": "Pregabalin Caps 75mg 1",
@@ -3481,7 +3492,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-317-OP000303-26",
+    "id": "DISP-AUG-318-OP000303-26",
     "patientId": "OP000303/26",
     "patientName": "Jedidah Wangui Muiga",
     "medicationName": "Saracal-M  Caps 1",
@@ -3492,7 +3503,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-318-OP004049-26",
+    "id": "DISP-AUG-319-OP004049-26",
     "patientId": "OP004049/26",
     "patientName": "Martin Kahuro Kirugumu",
     "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
@@ -3503,7 +3514,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-319-OP004049-26",
+    "id": "DISP-AUG-320-OP004049-26",
     "patientId": "OP004049/26",
     "patientName": "Martin Kahuro Kirugumu",
     "medicationName": "Beecox Plus Caps(Celecocib +Pcm Tabs 325mg) -",
@@ -3514,7 +3525,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-320-OP004051-26",
+    "id": "DISP-AUG-321-OP004051-26",
     "patientId": "OP004051/26",
     "patientName": "Claire Njoki Kabeni",
     "medicationName": "Meloxicam  7.5mg 1",
@@ -3525,7 +3536,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-321-OP004051-26",
+    "id": "DISP-AUG-322-OP004051-26",
     "patientId": "OP004051/26",
     "patientName": "Claire Njoki Kabeni",
     "medicationName": "Flucloxacilin 500mg -",
@@ -3536,7 +3547,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-322-OP013222-25",
+    "id": "DISP-AUG-323-OP013222-25",
     "patientId": "OP013222/25",
     "patientName": "Pauline Nyachomba Kinyua",
     "medicationName": "Metformin 500mg 28",
@@ -3547,7 +3558,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-323-OP000452-23",
+    "id": "DISP-AUG-324-OP000452-23",
     "patientId": "OP000452/23",
     "patientName": "Geoffrey Kiragu Ngacha",
     "medicationName": "Albendazole 400mg -",
@@ -3558,7 +3569,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-324-OP000452-23",
+    "id": "DISP-AUG-325-OP000452-23",
     "patientId": "OP000452/23",
     "patientName": "Geoffrey Kiragu Ngacha",
     "medicationName": "I.V.Cannular Size 18 -",
@@ -3569,7 +3580,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-325-OP000452-23",
+    "id": "DISP-AUG-326-OP000452-23",
     "patientId": "OP000452/23",
     "patientName": "Geoffrey Kiragu Ngacha",
     "medicationName": "Syringe 10ml 1",
@@ -3580,7 +3591,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-326-OP000832-26",
+    "id": "DISP-AUG-327-OP000832-26",
     "patientId": "OP000832/26",
     "patientName": "Skyler Nyiva Wakaba",
     "medicationName": "Calamine Lotion/L (100mls) -",
@@ -3591,7 +3602,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-327-OP000832-26",
+    "id": "DISP-AUG-328-OP000832-26",
     "patientId": "OP000832/26",
     "patientName": "Skyler Nyiva Wakaba",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -3602,7 +3613,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-328-OP00009176",
+    "id": "DISP-AUG-329-OP00009176",
     "patientId": "OP00009176",
     "patientName": "Wahome Nyaguthii Serah",
     "medicationName": "Beecox Plus Caps(Celecocib +Pcm Tabs 325mg) -",
@@ -3613,7 +3624,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-329-OP00009176",
+    "id": "DISP-AUG-330-OP00009176",
     "patientId": "OP00009176",
     "patientName": "Wahome Nyaguthii Serah",
     "medicationName": "Clopidogrel  75 Mg -",
@@ -3624,7 +3635,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-330-OP016598-25",
+    "id": "DISP-AUG-331-OP016598-25",
     "patientId": "OP016598/25",
     "patientName": "Robert Wachira Weru",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -3635,7 +3646,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-331-OP004054-26",
+    "id": "DISP-AUG-332-OP004054-26",
     "patientId": "OP004054/26",
     "patientName": "Grace Wanjira Gathii",
     "medicationName": "Albendazole 400mg -",
@@ -3646,7 +3657,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-332-OP004054-26",
+    "id": "DISP-AUG-333-OP004054-26",
     "patientId": "OP004054/26",
     "patientName": "Grace Wanjira Gathii",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -3657,7 +3668,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-333-OP004054-26",
+    "id": "DISP-AUG-334-OP004054-26",
     "patientId": "OP004054/26",
     "patientName": "Grace Wanjira Gathii",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -3668,7 +3679,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-334-OP004054-26",
+    "id": "DISP-AUG-335-OP004054-26",
     "patientId": "OP004054/26",
     "patientName": "Grace Wanjira Gathii",
     "medicationName": "Secnid Ds 2s 1",
@@ -3679,7 +3690,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-335-OP00205242",
+    "id": "DISP-AUG-336-OP00205242",
     "patientId": "OP00205242",
     "patientName": "Muriithi Wangui Rachael",
     "medicationName": "Cartimove Tabs -",
@@ -3690,7 +3701,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-336-OP00205242",
+    "id": "DISP-AUG-337-OP00205242",
     "patientId": "OP00205242",
     "patientName": "Muriithi Wangui Rachael",
     "medicationName": "Etorixocib 60mg And Paracetamol325mg Tabs -",
@@ -3701,7 +3712,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-337-OP001735-23",
+    "id": "DISP-AUG-338-OP001735-23",
     "patientId": "OP001735/23",
     "patientName": "Paul  Muriuki",
     "medicationName": "Amlodipine 10 Mg 28",
@@ -3712,7 +3723,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-338-OP001735-23",
+    "id": "DISP-AUG-339-OP001735-23",
     "patientId": "OP001735/23",
     "patientName": "Paul  Muriuki",
     "medicationName": "Atenolol Tabs 50mg 1",
@@ -3723,7 +3734,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-339-OP001735-23",
+    "id": "DISP-AUG-340-OP001735-23",
     "patientId": "OP001735/23",
     "patientName": "Paul  Muriuki",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -3734,7 +3745,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-340-OP00033110",
+    "id": "DISP-AUG-341-OP00033110",
     "patientId": "OP00033110",
     "patientName": "Muraguri Gathigia Jemimah",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -3745,7 +3756,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-341-OP00033110",
+    "id": "DISP-AUG-342-OP00033110",
     "patientId": "OP00033110",
     "patientName": "Muraguri Gathigia Jemimah",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -3756,7 +3767,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-342-OP00247525",
+    "id": "DISP-AUG-343-OP00247525",
     "patientId": "OP00247525",
     "patientName": "Mwangi Mwago Alvin",
     "medicationName": "Metronidazole Suspension 100ml -",
@@ -3767,7 +3778,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-343-OP00247525",
+    "id": "DISP-AUG-344-OP00247525",
     "patientId": "OP00247525",
     "patientName": "Mwangi Mwago Alvin",
     "medicationName": "Oral Rehydration Salt(Sachet) 1",
@@ -3778,7 +3789,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-344-OP00247525",
+    "id": "DISP-AUG-345-OP00247525",
     "patientId": "OP00247525",
     "patientName": "Mwangi Mwago Alvin",
     "medicationName": "Paracetamol  Susp (Panadol Baby Original -",
@@ -3789,7 +3800,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-345-OP00247525",
+    "id": "DISP-AUG-346-OP00247525",
     "patientId": "OP00247525",
     "patientName": "Mwangi Mwago Alvin",
     "medicationName": "Zinc Sulphate 20mg -",
@@ -3800,7 +3811,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-346-OP004074-26",
+    "id": "DISP-AUG-347-OP004074-26",
     "patientId": "OP004074/26",
     "patientName": "Caroline Wangari Thuo",
     "medicationName": "Albendazole 400mg -",
@@ -3811,7 +3822,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-347-OP004074-26",
+    "id": "DISP-AUG-348-OP004074-26",
     "patientId": "OP004074/26",
     "patientName": "Caroline Wangari Thuo",
     "medicationName": "Montebasto(Ebastine 2.5mg+Montelukast Sodium 4mg Tabs) -",
@@ -3822,7 +3833,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-348-OP004074-26",
+    "id": "DISP-AUG-349-OP004074-26",
     "patientId": "OP004074/26",
     "patientName": "Caroline Wangari Thuo",
     "medicationName": "Philcolin Dm -",
@@ -3833,7 +3844,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-349-OP004074-26",
+    "id": "DISP-AUG-350-OP004074-26",
     "patientId": "OP004074/26",
     "patientName": "Caroline Wangari Thuo",
     "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
@@ -3844,7 +3855,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-350-OP010486-24",
+    "id": "DISP-AUG-351-OP010486-24",
     "patientId": "OP010486/24",
     "patientName": "Gerald Maina Muchiri",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -3855,7 +3866,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-351-OP010486-24",
+    "id": "DISP-AUG-352-OP010486-24",
     "patientId": "OP010486/24",
     "patientName": "Gerald Maina Muchiri",
     "medicationName": "I.V.Giving Sets 10",
@@ -3866,7 +3877,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-352-OP010486-24",
+    "id": "DISP-AUG-353-OP010486-24",
     "patientId": "OP010486/24",
     "patientName": "Gerald Maina Muchiri",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -3877,7 +3888,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-353-OP010486-24",
+    "id": "DISP-AUG-354-OP010486-24",
     "patientId": "OP010486/24",
     "patientName": "Gerald Maina Muchiri",
     "medicationName": "Aclosara-Sp(Paracetamol 325mgs Serratiopeptidase 15mgs Tabs) -",
@@ -3888,7 +3899,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-354-OP010486-24",
+    "id": "DISP-AUG-355-OP010486-24",
     "patientId": "OP010486/24",
     "patientName": "Gerald Maina Muchiri",
     "medicationName": "Tramadol Caps  50 Mg 1",
@@ -3899,7 +3910,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-355-OP014460-25",
+    "id": "DISP-AUG-356-OP014460-25",
     "patientId": "OP014460/25",
     "patientName": "Averett Michael Weru",
     "medicationName": "Amoxycillin Dispersible Tablets 250mg 1",
@@ -3910,7 +3921,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-356-OP014460-25",
+    "id": "DISP-AUG-357-OP014460-25",
     "patientId": "OP014460/25",
     "patientName": "Averett Michael Weru",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -3921,7 +3932,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-357-OP014460-25",
+    "id": "DISP-AUG-358-OP014460-25",
     "patientId": "OP014460/25",
     "patientName": "Averett Michael Weru",
     "medicationName": "Paracetamol Syrup 100mls (Curamol -",
@@ -3932,7 +3943,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-358-OP004098-26",
+    "id": "DISP-AUG-359-OP004098-26",
     "patientId": "OP004098/26",
     "patientName": "Cynthia Nyakio Njeru",
     "medicationName": "Aclosara-Mr -",
@@ -3943,7 +3954,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-359-OP004098-26",
+    "id": "DISP-AUG-360-OP004098-26",
     "patientId": "OP004098/26",
     "patientName": "Cynthia Nyakio Njeru",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -3954,7 +3965,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-360-OP004098-26",
+    "id": "DISP-AUG-361-OP004098-26",
     "patientId": "OP004098/26",
     "patientName": "Cynthia Nyakio Njeru",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -3965,7 +3976,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-361-OP004099-26",
+    "id": "DISP-AUG-362-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "Hyoscine N-Butylbromide Injection 20mg/Ml 1",
@@ -3976,7 +3987,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-362-OP004099-26",
+    "id": "DISP-AUG-363-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -3987,7 +3998,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-363-OP004099-26",
+    "id": "DISP-AUG-364-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "Needles  G23 Each 1",
@@ -3998,7 +4009,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-364-OP004099-26",
+    "id": "DISP-AUG-365-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "Ondansentron 4mg/2ml Inj. 1",
@@ -4009,7 +4020,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-365-OP004099-26",
+    "id": "DISP-AUG-366-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "Syringe 10ml 1",
@@ -4020,7 +4031,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-366-OP00239078",
+    "id": "DISP-AUG-367-OP00239078",
     "patientId": "OP00239078",
     "patientName": "Gathaka Gathoni Gladys",
     "medicationName": "Cough Exp (Tripacoff) -",
@@ -4031,7 +4042,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-367-OP00239078",
+    "id": "DISP-AUG-368-OP00239078",
     "patientId": "OP00239078",
     "patientName": "Gathaka Gathoni Gladys",
     "medicationName": "Metronidazole Tabs 400 Mg 1",
@@ -4042,7 +4053,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-368-OP00239078",
+    "id": "DISP-AUG-369-OP00239078",
     "patientId": "OP00239078",
     "patientName": "Gathaka Gathoni Gladys",
     "medicationName": "Montelukast And Levocetrizine Tabs 10/5mg( Meftal Plus) Tablet",
@@ -4053,7 +4064,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-369-OP00239078",
+    "id": "DISP-AUG-370-OP00239078",
     "patientId": "OP00239078",
     "patientName": "Gathaka Gathoni Gladys",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -4064,7 +4075,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-370-OP00239078",
+    "id": "DISP-AUG-371-OP00239078",
     "patientId": "OP00239078",
     "patientName": "Gathaka Gathoni Gladys",
     "medicationName": "Sabezole It(Rabeprazole 20mg+Itopride 150mg) -",
@@ -4075,7 +4086,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-371-OP004099-26",
+    "id": "DISP-AUG-372-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "Ceftriaxone Injection 1gm 1",
@@ -4086,7 +4097,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-372-OP004099-26",
+    "id": "DISP-AUG-373-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "I.V.Giving Sets 10",
@@ -4097,7 +4108,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-373-OP004099-26",
+    "id": "DISP-AUG-374-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "Needles  G23 Each 1",
@@ -4108,7 +4119,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-374-OP004099-26",
+    "id": "DISP-AUG-375-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "Syringe 10ml 1",
@@ -4119,7 +4130,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-375-OP004099-26",
+    "id": "DISP-AUG-376-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "Augmentin Injetion(1.2 Gram) 1",
@@ -4130,7 +4141,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-376-OP004099-26",
+    "id": "DISP-AUG-377-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "Hemisamic Injection 500mg 1",
@@ -4141,7 +4152,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-377-OP004103-26",
+    "id": "DISP-AUG-378-OP004103-26",
     "patientId": "OP004103/26",
     "patientName": "Prisca Kamathi  Kamathi",
     "medicationName": "Aclosara-Mr -",
@@ -4152,7 +4163,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-378-OP004103-26",
+    "id": "DISP-AUG-379-OP004103-26",
     "patientId": "OP004103/26",
     "patientName": "Prisca Kamathi  Kamathi",
     "medicationName": "Tranexamic Acid 500mg Caps -",
@@ -4163,7 +4174,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-379-OP010488-24",
+    "id": "DISP-AUG-380-OP010488-24",
     "patientId": "OP010488/24",
     "patientName": "James Kamau Kiriiri",
     "medicationName": "Albendazole 400mg -",
@@ -4174,7 +4185,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-380-OP010488-24",
+    "id": "DISP-AUG-381-OP010488-24",
     "patientId": "OP010488/24",
     "patientName": "James Kamau Kiriiri",
     "medicationName": "Clotrimazole Cream 1  20gms -",
@@ -4185,7 +4196,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-381-OP00239008",
+    "id": "DISP-AUG-382-OP00239008",
     "patientId": "OP00239008",
     "patientName": "Macharia Gaitho Alex",
     "medicationName": "Aclosara-Mr -",
@@ -4196,7 +4207,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-382-OP00239008",
+    "id": "DISP-AUG-383-OP00239008",
     "patientId": "OP00239008",
     "patientName": "Macharia Gaitho Alex",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -4207,7 +4218,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-383-OP00239008",
+    "id": "DISP-AUG-384-OP00239008",
     "patientId": "OP00239008",
     "patientName": "Macharia Gaitho Alex",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -4218,7 +4229,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-384-OP010488-24",
+    "id": "DISP-AUG-385-OP010488-24",
     "patientId": "OP010488/24",
     "patientName": "James Kamau Kiriiri",
     "medicationName": "H.Pylori Kit  (Surekit) Pack 1",
@@ -4229,7 +4240,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-13"
   },
   {
-    "id": "DISP-AUG-385-OP00262034",
+    "id": "DISP-AUG-386-OP00262034",
     "patientId": "OP00262034",
     "patientName": "Gachohi Theuri Charles",
     "medicationName": "Amlodipine 10 Mg 28",
@@ -4240,7 +4251,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-386-OP00262034",
+    "id": "DISP-AUG-387-OP00262034",
     "patientId": "OP00262034",
     "patientName": "Gachohi Theuri Charles",
     "medicationName": "Atovastatin 20mg -",
@@ -4251,7 +4262,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-387-OP00262034",
+    "id": "DISP-AUG-388-OP00262034",
     "patientId": "OP00262034",
     "patientName": "Gachohi Theuri Charles",
     "medicationName": "Azithromycin 500mg 1",
@@ -4262,7 +4273,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-388-OP00262034",
+    "id": "DISP-AUG-389-OP00262034",
     "patientId": "OP00262034",
     "patientName": "Gachohi Theuri Charles",
     "medicationName": "Clopidogrel  75 Mg -",
@@ -4273,7 +4284,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-389-OP00262034",
+    "id": "DISP-AUG-390-OP00262034",
     "patientId": "OP00262034",
     "patientName": "Gachohi Theuri Charles",
     "medicationName": "Cough Exp (Chesty) -",
@@ -4284,7 +4295,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-390-OP00262034",
+    "id": "DISP-AUG-391-OP00262034",
     "patientId": "OP00262034",
     "patientName": "Gachohi Theuri Charles",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -4295,7 +4306,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-391-OP00262034",
+    "id": "DISP-AUG-392-OP00262034",
     "patientId": "OP00262034",
     "patientName": "Gachohi Theuri Charles",
     "medicationName": "Metformin 500mg 28",
@@ -4306,7 +4317,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-392-OP005277-24",
+    "id": "DISP-AUG-393-OP005277-24",
     "patientId": "OP005277/24",
     "patientName": "Bridgit Wangui Mwangi",
     "medicationName": "Paracetamol( Paeds )Suppositories-125mg 1",
@@ -4317,7 +4328,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-393-OP004104-26",
+    "id": "DISP-AUG-394-OP004104-26",
     "patientId": "OP004104/26",
     "patientName": "Michael Kihwaga",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -4328,7 +4339,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-394-OP002452-26",
+    "id": "DISP-AUG-395-OP002452-26",
     "patientId": "OP002452/26",
     "patientName": "Jemmah Mumbi Nderitu",
     "medicationName": "H.Pylori Kit  (Surekit) Pack 1",
@@ -4339,7 +4350,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-395-OP002452-26",
+    "id": "DISP-AUG-396-OP002452-26",
     "patientId": "OP002452/26",
     "patientName": "Jemmah Mumbi Nderitu",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -4350,7 +4361,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-396-OP006381-24",
+    "id": "DISP-AUG-397-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Amlodipine 10 Mg 28",
@@ -4361,7 +4372,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-397-OP006381-24",
+    "id": "DISP-AUG-398-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Atovastatin 20mg -",
@@ -4372,7 +4383,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-398-OP006381-24",
+    "id": "DISP-AUG-399-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Carveddilol Tabs 6.25mg -",
@@ -4383,7 +4394,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-399-OP006381-24",
+    "id": "DISP-AUG-400-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Clopidogrel  75 Mg -",
@@ -4394,7 +4405,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-400-OP006381-24",
+    "id": "DISP-AUG-401-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Metformin 500mg 28",
@@ -4405,7 +4416,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-401-OP006381-24",
+    "id": "DISP-AUG-402-OP006381-24",
     "patientId": "OP006381/24",
     "patientName": "Patrick Waweru Nyamu",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -4416,7 +4427,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-402-OP004099-26",
+    "id": "DISP-AUG-403-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
@@ -4427,7 +4438,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-403-OP004099-26",
+    "id": "DISP-AUG-404-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -4438,7 +4449,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-404-OP004099-26",
+    "id": "DISP-AUG-405-OP004099-26",
     "patientId": "OP004099/26",
     "patientName": "Nancy Nyagathii Maina",
     "medicationName": "Surgical Gloves Size 8.0 -",
@@ -4449,7 +4460,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-405-OP005277-24",
+    "id": "DISP-AUG-406-OP005277-24",
     "patientId": "OP005277/24",
     "patientName": "Bridgit Wangui Mwangi",
     "medicationName": "Augmentin Suspension 457 Mg-70mls 1",
@@ -4460,7 +4471,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-406-OP005277-24",
+    "id": "DISP-AUG-407-OP005277-24",
     "patientId": "OP005277/24",
     "patientName": "Bridgit Wangui Mwangi",
     "medicationName": "Saline Nasal Drops 0.9%(10 Mls) -",
@@ -4471,7 +4482,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-407-OP00199815",
+    "id": "DISP-AUG-408-OP00199815",
     "patientId": "OP00199815",
     "patientName": "Mwangi Wanjiru Lucy",
     "medicationName": "Amlodipine 10 Mg 28",
@@ -4482,7 +4493,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-408-OP00199815",
+    "id": "DISP-AUG-409-OP00199815",
     "patientId": "OP00199815",
     "patientName": "Mwangi Wanjiru Lucy",
     "medicationName": "Esomeprazole 20mg -",
@@ -4493,7 +4504,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-409-OP00199815",
+    "id": "DISP-AUG-410-OP00199815",
     "patientId": "OP00199815",
     "patientName": "Mwangi Wanjiru Lucy",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -4504,7 +4515,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-410-OP003484-26",
+    "id": "DISP-AUG-411-OP003484-26",
     "patientId": "OP003484/26",
     "patientName": "Norah Muringo Muriithi",
     "medicationName": "Augmentin 228mg/5mls 1",
@@ -4515,7 +4526,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-411-OP003484-26",
+    "id": "DISP-AUG-412-OP003484-26",
     "patientId": "OP003484/26",
     "patientName": "Norah Muringo Muriithi",
     "medicationName": "Betamethasone Cream 1",
@@ -4526,7 +4537,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-412-OP003484-26",
+    "id": "DISP-AUG-413-OP003484-26",
     "patientId": "OP003484/26",
     "patientName": "Norah Muringo Muriithi",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -4537,7 +4548,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-413-OP003484-26",
+    "id": "DISP-AUG-414-OP003484-26",
     "patientId": "OP003484/26",
     "patientName": "Norah Muringo Muriithi",
     "medicationName": "Ibuprofen Syrup 100mg/5ml -",
@@ -4548,7 +4559,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-414-OP00052375",
+    "id": "DISP-AUG-415-OP00052375",
     "patientId": "OP00052375",
     "patientName": "Gathungu Wangui Veronicah",
     "medicationName": "Candid B 1",
@@ -4559,7 +4570,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-415-OP00052375",
+    "id": "DISP-AUG-416-OP00052375",
     "patientId": "OP00052375",
     "patientName": "Gathungu Wangui Veronicah",
     "medicationName": "Enalapril Tabs 5mg -",
@@ -4570,7 +4581,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-416-OP004115-26",
+    "id": "DISP-AUG-417-OP004115-26",
     "patientId": "OP004115/26",
     "patientName": "Fidelis Kanana Wachira",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -4581,7 +4592,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-417-OP004115-26",
+    "id": "DISP-AUG-418-OP004115-26",
     "patientId": "OP004115/26",
     "patientName": "Fidelis Kanana Wachira",
     "medicationName": "Ibuprofen Syrup 100mg/5ml -",
@@ -4592,7 +4603,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-418-OP00234701",
+    "id": "DISP-AUG-419-OP00234701",
     "patientId": "OP00234701",
     "patientName": "Njeru Wanjohi Nicholas",
     "medicationName": "Amlodipine 10 Mg 28",
@@ -4603,7 +4614,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-419-OP00234701",
+    "id": "DISP-AUG-420-OP00234701",
     "patientId": "OP00234701",
     "patientName": "Njeru Wanjohi Nicholas",
     "medicationName": "Losartan Tabs (Carditan ) 50mg",
@@ -4614,7 +4625,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-420-OP00234701",
+    "id": "DISP-AUG-421-OP00234701",
     "patientId": "OP00234701",
     "patientName": "Njeru Wanjohi Nicholas",
     "medicationName": "Metformin 500mg+Glibenclamide Tabs 5mg -",
@@ -4625,7 +4636,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-421-OP00234701",
+    "id": "DISP-AUG-422-OP00234701",
     "patientId": "OP00234701",
     "patientName": "Njeru Wanjohi Nicholas",
     "medicationName": "Pyridoxine Tabs 50mg 100",
@@ -4636,7 +4647,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-422-OP004104-26",
+    "id": "DISP-AUG-423-OP004104-26",
     "patientId": "OP004104/26",
     "patientName": "Michael Kihwaga",
     "medicationName": "Atovastatin 20mg -",
@@ -4647,7 +4658,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-423-OP004104-26",
+    "id": "DISP-AUG-424-OP004104-26",
     "patientId": "OP004104/26",
     "patientName": "Michael Kihwaga",
     "medicationName": "Enalapril Tabs 5mg -",
@@ -4658,7 +4669,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-424-OP00245265",
+    "id": "DISP-AUG-425-OP00245265",
     "patientId": "OP00245265",
     "patientName": "Matu Njoki Doris",
     "medicationName": "Antacid (Alugel) 1",
@@ -4669,7 +4680,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-425-OP00245265",
+    "id": "DISP-AUG-426-OP00245265",
     "patientId": "OP00245265",
     "patientName": "Matu Njoki Doris",
     "medicationName": "Domperidone 10mg -",
@@ -4680,7 +4691,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-426-OP00245265",
+    "id": "DISP-AUG-427-OP00245265",
     "patientId": "OP00245265",
     "patientName": "Matu Njoki Doris",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -4691,7 +4702,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-427-OP00067809",
+    "id": "DISP-AUG-428-OP00067809",
     "patientId": "OP00067809",
     "patientName": "Wachira Matu Michael",
     "medicationName": "H.Pylori Kit  (Surekit) Pack 1",
@@ -4702,7 +4713,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-428-OP00067809",
+    "id": "DISP-AUG-429-OP00067809",
     "patientId": "OP00067809",
     "patientName": "Wachira Matu Michael",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -4713,7 +4724,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-429-OP008738-24",
+    "id": "DISP-AUG-430-OP008738-24",
     "patientId": "OP008738/24",
     "patientName": "Polly Kathure Rugendo",
     "medicationName": "Zuru Mr  (Aceclo+Para=Chlorzoxazole) -",
@@ -4724,7 +4735,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-430-OP008738-24",
+    "id": "DISP-AUG-431-OP008738-24",
     "patientId": "OP008738/24",
     "patientName": "Polly Kathure Rugendo",
     "medicationName": "Chlorhexidine 0.2% Mouth Wash -100mls -",
@@ -4735,7 +4746,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-431-OP00245208",
+    "id": "DISP-AUG-432-OP00245208",
     "patientId": "OP00245208",
     "patientName": "Kiragu Githenya Jayden",
     "medicationName": "Paracetamol( Paeds )Suppositories-125mg 1",
@@ -4746,7 +4757,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-432-OP00245208",
+    "id": "DISP-AUG-433-OP00245208",
     "patientId": "OP00245208",
     "patientName": "Kiragu Githenya Jayden",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -4757,7 +4768,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-433-OP00245208",
+    "id": "DISP-AUG-434-OP00245208",
     "patientId": "OP00245208",
     "patientName": "Kiragu Githenya Jayden",
     "medicationName": "Ibuprofen Syrup 100mg/5ml -",
@@ -4768,7 +4779,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-434-OP004126-26",
+    "id": "DISP-AUG-435-OP004126-26",
     "patientId": "OP004126/26",
     "patientName": "Edwin Moses Kariuki Kaaru",
     "medicationName": "Augmentin 228mg/5mls 1",
@@ -4779,7 +4790,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-14"
   },
   {
-    "id": "DISP-AUG-435-OP016120-25",
+    "id": "DISP-AUG-436-OP016120-25",
     "patientId": "OP016120/25",
     "patientName": "Agatha Wothaya  Wachira",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -4790,7 +4801,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-436-OP016120-25",
+    "id": "DISP-AUG-437-OP016120-25",
     "patientId": "OP016120/25",
     "patientName": "Agatha Wothaya  Wachira",
     "medicationName": "Clotrimazole Virginal Pessaries 200mg (Pack Of 3) 1",
@@ -4801,7 +4812,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-437-OP016120-25",
+    "id": "DISP-AUG-438-OP016120-25",
     "patientId": "OP016120/25",
     "patientName": "Agatha Wothaya  Wachira",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -4812,7 +4823,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-438-OP014086-25",
+    "id": "DISP-AUG-439-OP014086-25",
     "patientId": "OP014086/25",
     "patientName": "Mwangi Francis Ngacha",
     "medicationName": "Gabapentin Capsules 300mg  20s- Kmc -",
@@ -4823,7 +4834,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-439-OP014086-25",
+    "id": "DISP-AUG-440-OP014086-25",
     "patientId": "OP014086/25",
     "patientName": "Mwangi Francis Ngacha",
     "medicationName": "Nervoplex Tabs -",
@@ -4834,7 +4845,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-440-OP00252550",
+    "id": "DISP-AUG-441-OP00252550",
     "patientId": "OP00252550",
     "patientName": "Kiama Wambui Monica",
     "medicationName": "Hyoscine N-Butylbromide Injection 20mg/Ml 1",
@@ -4845,7 +4856,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-441-OP00252550",
+    "id": "DISP-AUG-442-OP00252550",
     "patientId": "OP00252550",
     "patientName": "Kiama Wambui Monica",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -4856,7 +4867,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-442-OP00252550",
+    "id": "DISP-AUG-443-OP00252550",
     "patientId": "OP00252550",
     "patientName": "Kiama Wambui Monica",
     "medicationName": "I.V.Giving Sets 10",
@@ -4867,7 +4878,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-443-OP00252550",
+    "id": "DISP-AUG-444-OP00252550",
     "patientId": "OP00252550",
     "patientName": "Kiama Wambui Monica",
     "medicationName": "Needles G21 Each 1",
@@ -4878,7 +4889,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-444-OP00252550",
+    "id": "DISP-AUG-445-OP00252550",
     "patientId": "OP00252550",
     "patientName": "Kiama Wambui Monica",
     "medicationName": "Ondansentron 4mg/2ml Inj. 1",
@@ -4889,7 +4900,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-445-OP00252550",
+    "id": "DISP-AUG-446-OP00252550",
     "patientId": "OP00252550",
     "patientName": "Kiama Wambui Monica",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -4900,7 +4911,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-446-OP00252550",
+    "id": "DISP-AUG-447-OP00252550",
     "patientId": "OP00252550",
     "patientName": "Kiama Wambui Monica",
     "medicationName": "Syringe 5ml 1",
@@ -4911,7 +4922,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-447-OP00230657",
+    "id": "DISP-AUG-448-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "Hydrocortisone Sodium Succ. Inj 100mg 1",
@@ -4922,7 +4933,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-448-OP00230657",
+    "id": "DISP-AUG-449-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -4933,7 +4944,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-449-OP00230657",
+    "id": "DISP-AUG-450-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "I.V.Giving Sets 10",
@@ -4944,7 +4955,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-450-OP00230657",
+    "id": "DISP-AUG-451-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "Needles G21 Each 1",
@@ -4955,7 +4966,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-451-OP00230657",
+    "id": "DISP-AUG-452-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -4966,7 +4977,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-452-OP00230657",
+    "id": "DISP-AUG-453-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "Syringe 10ml 1",
@@ -4977,7 +4988,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-453-OP00230657",
+    "id": "DISP-AUG-454-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "Combivent Respirator(Salbutamol+Ipratropium Bromide) 1",
@@ -4988,7 +4999,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-454-OP00072430",
+    "id": "DISP-AUG-455-OP00072430",
     "patientId": "OP00072430",
     "patientName": "Gachagua Wanjiku Eunice",
     "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
@@ -4999,7 +5010,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-455-OP00072430",
+    "id": "DISP-AUG-456-OP00072430",
     "patientId": "OP00072430",
     "patientName": "Gachagua Wanjiku Eunice",
     "medicationName": "Montelukast And Levocetrizine Tabs 10/5mg( Meftal Plus) Tablet",
@@ -5010,7 +5021,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-456-OP00072430",
+    "id": "DISP-AUG-457-OP00072430",
     "patientId": "OP00072430",
     "patientName": "Gachagua Wanjiku Eunice",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -5021,7 +5032,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-457-OP00230657",
+    "id": "DISP-AUG-458-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -5032,7 +5043,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-458-OP00230657",
+    "id": "DISP-AUG-459-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -5043,7 +5054,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-459-OP00230657",
+    "id": "DISP-AUG-460-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "Montebasto(Ebastine 2.5mg+Montelukast Sodium 4mg Tabs) -",
@@ -5054,7 +5065,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-460-OP00230657",
+    "id": "DISP-AUG-461-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -5065,7 +5076,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-461-OP00230657",
+    "id": "DISP-AUG-462-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -5076,7 +5087,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-462-OP00017796",
+    "id": "DISP-AUG-463-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Combivent Respirator(Salbutamol+Ipratropium Bromide) 1",
@@ -5087,7 +5098,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-463-OP00252550",
+    "id": "DISP-AUG-464-OP00252550",
     "patientId": "OP00252550",
     "patientName": "Kiama Wambui Monica",
     "medicationName": "Hartmanns Solution 500mls -",
@@ -5098,7 +5109,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-464-OP00252550",
+    "id": "DISP-AUG-465-OP00252550",
     "patientId": "OP00252550",
     "patientName": "Kiama Wambui Monica",
     "medicationName": "Normalsaline 0.9%/500mls 1",
@@ -5109,7 +5120,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-465-OP00017796",
+    "id": "DISP-AUG-466-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
@@ -5120,7 +5131,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-466-OP00017796",
+    "id": "DISP-AUG-467-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -5131,7 +5142,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-467-OP00017796",
+    "id": "DISP-AUG-468-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Montelukast And Levocetrizine Tabs 10/5mg( Meftal Plus) Tablet",
@@ -5142,7 +5153,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-468-OP00017796",
+    "id": "DISP-AUG-469-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -5153,7 +5164,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-469-OP00017796",
+    "id": "DISP-AUG-470-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Salbutamol Inhaler 0.1mg/Dose -",
@@ -5164,7 +5175,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-470-OP016224-25",
+    "id": "DISP-AUG-471-OP016224-25",
     "patientId": "OP016224/25",
     "patientName": "John Kinyua Mbogo",
     "medicationName": "Dextrose Injection 10% W/V 500 Mls 1",
@@ -5175,7 +5186,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-471-OP016224-25",
+    "id": "DISP-AUG-472-OP016224-25",
     "patientId": "OP016224/25",
     "patientName": "John Kinyua Mbogo",
     "medicationName": "Dextrose Injection 50% W/V(100mls) 1",
@@ -5186,7 +5197,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-472-OP016224-25",
+    "id": "DISP-AUG-473-OP016224-25",
     "patientId": "OP016224/25",
     "patientName": "John Kinyua Mbogo",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -5197,7 +5208,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-473-OP016224-25",
+    "id": "DISP-AUG-474-OP016224-25",
     "patientId": "OP016224/25",
     "patientName": "John Kinyua Mbogo",
     "medicationName": "I.V.Giving Sets 10",
@@ -5208,7 +5219,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-474-OP016224-25",
+    "id": "DISP-AUG-475-OP016224-25",
     "patientId": "OP016224/25",
     "patientName": "John Kinyua Mbogo",
     "medicationName": "Syringe 10ml 1",
@@ -5219,7 +5230,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-475-OP002548-26",
+    "id": "DISP-AUG-476-OP002548-26",
     "patientId": "OP002548/26",
     "patientName": "Rose Kabui Muriithi",
     "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
@@ -5230,7 +5241,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-476-OP002548-26",
+    "id": "DISP-AUG-477-OP002548-26",
     "patientId": "OP002548/26",
     "patientName": "Rose Kabui Muriithi",
     "medicationName": "Etoricoxib 90mg -",
@@ -5241,7 +5252,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-477-OP002548-26",
+    "id": "DISP-AUG-478-OP002548-26",
     "patientId": "OP002548/26",
     "patientName": "Rose Kabui Muriithi",
     "medicationName": "Montelukast And Levocetrizine Tabs 10/5mg( Meftal Plus) Tablet",
@@ -5252,7 +5263,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-478-OP002548-26",
+    "id": "DISP-AUG-479-OP002548-26",
     "patientId": "OP002548/26",
     "patientName": "Rose Kabui Muriithi",
     "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
@@ -5263,7 +5274,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-15"
   },
   {
-    "id": "DISP-AUG-479-OP004151-26",
+    "id": "DISP-AUG-480-OP004151-26",
     "patientId": "OP004151/26",
     "patientName": "Monica Wanjiku Maina",
     "medicationName": "Ifaas(Ferrous Sulphate 200mg&Folic Acid 400mg) -",
@@ -5274,7 +5285,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-16"
   },
   {
-    "id": "DISP-AUG-480-OP001825-23",
+    "id": "DISP-AUG-481-OP001825-23",
     "patientId": "OP001825/23",
     "patientName": "Anne Wanjiku Muita",
     "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
@@ -5285,7 +5296,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-481-OP001825-23",
+    "id": "DISP-AUG-482-OP001825-23",
     "patientId": "OP001825/23",
     "patientName": "Anne Wanjiku Muita",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -5296,7 +5307,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-482-OP001825-23",
+    "id": "DISP-AUG-483-OP001825-23",
     "patientId": "OP001825/23",
     "patientName": "Anne Wanjiku Muita",
     "medicationName": "Montebasto(Ebastine 2.5mg+Montelukast Sodium 4mg Tabs) -",
@@ -5307,7 +5318,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-483-OP001825-23",
+    "id": "DISP-AUG-484-OP001825-23",
     "patientId": "OP001825/23",
     "patientName": "Anne Wanjiku Muita",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -5318,7 +5329,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-484-OP00250159",
+    "id": "DISP-AUG-485-OP00250159",
     "patientId": "OP00250159",
     "patientName": "Githui Kagema Aesop",
     "medicationName": "Crepe Bandage 4inch 1",
@@ -5329,7 +5340,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-485-OP00250159",
+    "id": "DISP-AUG-486-OP00250159",
     "patientId": "OP00250159",
     "patientName": "Githui Kagema Aesop",
     "medicationName": "Gauze Roll 1.5 Grams Piece",
@@ -5340,7 +5351,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-486-OP00250159",
+    "id": "DISP-AUG-487-OP00250159",
     "patientId": "OP00250159",
     "patientName": "Githui Kagema Aesop",
     "medicationName": "Vaseline Gauzes(Sterlile)Dressing Pad -",
@@ -5351,7 +5362,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-487-OP004170-26",
+    "id": "DISP-AUG-488-OP004170-26",
     "patientId": "OP004170/26",
     "patientName": "Andrian Wairegi Mwangi",
     "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
@@ -5362,7 +5373,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-488-OP004170-26",
+    "id": "DISP-AUG-489-OP004170-26",
     "patientId": "OP004170/26",
     "patientName": "Andrian Wairegi Mwangi",
     "medicationName": "Ebastine Syrup(Histy) 5mg/5ml",
@@ -5373,7 +5384,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-489-OP004170-26",
+    "id": "DISP-AUG-490-OP004170-26",
     "patientId": "OP004170/26",
     "patientName": "Andrian Wairegi Mwangi",
     "medicationName": "Montelucast 4mg(Myteka) Satchets 1",
@@ -5384,7 +5395,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-490-OP004170-26",
+    "id": "DISP-AUG-491-OP004170-26",
     "patientId": "OP004170/26",
     "patientName": "Andrian Wairegi Mwangi",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -5395,7 +5406,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-491-OP003376-26",
+    "id": "DISP-AUG-492-OP003376-26",
     "patientId": "OP003376/26",
     "patientName": "David Mwangi Wairegi",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -5406,7 +5417,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-492-OP003376-26",
+    "id": "DISP-AUG-493-OP003376-26",
     "patientId": "OP003376/26",
     "patientName": "David Mwangi Wairegi",
     "medicationName": "Cough Exp (Tripacoff) -",
@@ -5417,7 +5428,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-493-OP003376-26",
+    "id": "DISP-AUG-494-OP003376-26",
     "patientId": "OP003376/26",
     "patientName": "David Mwangi Wairegi",
     "medicationName": "Ebastine 10mg Tabs -",
@@ -5428,7 +5439,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-494-OP003376-26",
+    "id": "DISP-AUG-495-OP003376-26",
     "patientId": "OP003376/26",
     "patientName": "David Mwangi Wairegi",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -5439,7 +5450,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-495-OP00216030",
+    "id": "DISP-AUG-496-OP00216030",
     "patientId": "OP00216030",
     "patientName": "Kinyua Mahenge Cyrus",
     "medicationName": "Combivent Respirator(Salbutamol+Ipratropium Bromide) 1",
@@ -5450,7 +5461,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-496-OP00216030",
+    "id": "DISP-AUG-497-OP00216030",
     "patientId": "OP00216030",
     "patientName": "Kinyua Mahenge Cyrus",
     "medicationName": "Hydrocortisone Sodium Succ. Inj 100mg 1",
@@ -5461,7 +5472,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-497-OP00216030",
+    "id": "DISP-AUG-498-OP00216030",
     "patientId": "OP00216030",
     "patientName": "Kinyua Mahenge Cyrus",
     "medicationName": "Needles G21 Each 1",
@@ -5472,7 +5483,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-498-OP00216030",
+    "id": "DISP-AUG-499-OP00216030",
     "patientId": "OP00216030",
     "patientName": "Kinyua Mahenge Cyrus",
     "medicationName": "Syringe 10ml 1",
@@ -5483,7 +5494,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-499-OP00216030",
+    "id": "DISP-AUG-500-OP00216030",
     "patientId": "OP00216030",
     "patientName": "Kinyua Mahenge Cyrus",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -5494,7 +5505,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-500-OP00216030",
+    "id": "DISP-AUG-501-OP00216030",
     "patientId": "OP00216030",
     "patientName": "Kinyua Mahenge Cyrus",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -5505,7 +5516,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-501-OP00216030",
+    "id": "DISP-AUG-502-OP00216030",
     "patientId": "OP00216030",
     "patientName": "Kinyua Mahenge Cyrus",
     "medicationName": "Montebasto(Ebastine 2.5mg+Montelukast Sodium 4mg Tabs) -",
@@ -5516,7 +5527,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-502-OP00216030",
+    "id": "DISP-AUG-503-OP00216030",
     "patientId": "OP00216030",
     "patientName": "Kinyua Mahenge Cyrus",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -5527,7 +5538,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-503-OP00216030",
+    "id": "DISP-AUG-504-OP00216030",
     "patientId": "OP00216030",
     "patientName": "Kinyua Mahenge Cyrus",
     "medicationName": "Salbutamol Nebulizer 2.5mg/2.5ml(Vial) 1",
@@ -5538,7 +5549,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-504-OP00216030",
+    "id": "DISP-AUG-505-OP00216030",
     "patientId": "OP00216030",
     "patientName": "Kinyua Mahenge Cyrus",
     "medicationName": "Fluconazole Caps 200 Mg 1",
@@ -5549,7 +5560,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-17"
   },
   {
-    "id": "DISP-AUG-505-OP004191-26",
+    "id": "DISP-AUG-506-OP004191-26",
     "patientId": "OP004191/26",
     "patientName": "Susan Wairimu Maina",
     "medicationName": "Augmentin Injetion(1.2 Gram) 1",
@@ -5560,7 +5571,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-18"
   },
   {
-    "id": "DISP-AUG-506-OP004191-26",
+    "id": "DISP-AUG-507-OP004191-26",
     "patientId": "OP004191/26",
     "patientName": "Susan Wairimu Maina",
     "medicationName": "Combivent Respirator(Salbutamol+Ipratropium Bromide) 1",
@@ -5571,7 +5582,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-18"
   },
   {
-    "id": "DISP-AUG-507-OP004191-26",
+    "id": "DISP-AUG-508-OP004191-26",
     "patientId": "OP004191/26",
     "patientName": "Susan Wairimu Maina",
     "medicationName": "Hydrocortisone Sodium Succ. Inj 100mg 1",
@@ -5582,7 +5593,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-18"
   },
   {
-    "id": "DISP-AUG-508-OP004191-26",
+    "id": "DISP-AUG-509-OP004191-26",
     "patientId": "OP004191/26",
     "patientName": "Susan Wairimu Maina",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -5593,7 +5604,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-18"
   },
   {
-    "id": "DISP-AUG-509-OP004191-26",
+    "id": "DISP-AUG-510-OP004191-26",
     "patientId": "OP004191/26",
     "patientName": "Susan Wairimu Maina",
     "medicationName": "Needles  G23 Each 1",
@@ -5604,7 +5615,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-18"
   },
   {
-    "id": "DISP-AUG-510-OP004191-26",
+    "id": "DISP-AUG-511-OP004191-26",
     "patientId": "OP004191/26",
     "patientName": "Susan Wairimu Maina",
     "medicationName": "Syringe 10ml 1",
@@ -5615,7 +5626,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-18"
   },
   {
-    "id": "DISP-AUG-511-OP004191-26",
+    "id": "DISP-AUG-512-OP004191-26",
     "patientId": "OP004191/26",
     "patientName": "Susan Wairimu Maina",
     "medicationName": "Syringe 5ml 1",
@@ -5626,7 +5637,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-18"
   },
   {
-    "id": "DISP-AUG-512-OP007339-24",
+    "id": "DISP-AUG-513-OP007339-24",
     "patientId": "OP007339/24",
     "patientName": "Jim Mwangi  Gakumba",
     "medicationName": "Aclosara-Sp(Paracetamol 325mgs Serratiopeptidase 15mgs Tabs) -",
@@ -5637,21 +5648,10 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-18"
   },
   {
-    "id": "DISP-AUG-513-OP007339-24",
-    "patientId": "OP007339/24",
-    "patientName": "Jim Mwangi  Gakumba",
-    "medicationName": "Albendazole 400mg -",
-    "dispensedBy": "ekabura",
-    "quantity": 1,
-    "pricePerUnit": 50,
-    "totalCost": 50,
-    "dispenseDate": "2026-08-18"
-  },
-  {
     "id": "DISP-AUG-514-OP007339-24",
     "patientId": "OP007339/24",
     "patientName": "Jim Mwangi  Gakumba",
-    "medicationName": "Diclofenac Gel Ointment 1",
+    "medicationName": "Albendazole 400mg -",
     "dispensedBy": "ekabura",
     "quantity": 1,
     "pricePerUnit": 50,
@@ -5662,6 +5662,17 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "id": "DISP-AUG-515-OP007339-24",
     "patientId": "OP007339/24",
     "patientName": "Jim Mwangi  Gakumba",
+    "medicationName": "Diclofenac Gel Ointment 1",
+    "dispensedBy": "ekabura",
+    "quantity": 1,
+    "pricePerUnit": 50,
+    "totalCost": 50,
+    "dispenseDate": "2026-08-18"
+  },
+  {
+    "id": "DISP-AUG-516-OP007339-24",
+    "patientId": "OP007339/24",
+    "patientName": "Jim Mwangi  Gakumba",
     "medicationName": "Montebasto(Ebastine 2.5mg+Montelukast Sodium 4mg Tabs) -",
     "dispensedBy": "ekabura",
     "quantity": 10,
@@ -5670,7 +5681,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-18"
   },
   {
-    "id": "DISP-AUG-516-OP009043-24",
+    "id": "DISP-AUG-517-OP009043-24",
     "patientId": "OP009043/24",
     "patientName": "James Mwangi Njuguna",
     "medicationName": "Cetrizine Dihydrochloride Tabs 10mg -",
@@ -5681,7 +5692,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-18"
   },
   {
-    "id": "DISP-AUG-517-OP009043-24",
+    "id": "DISP-AUG-518-OP009043-24",
     "patientId": "OP009043/24",
     "patientName": "James Mwangi Njuguna",
     "medicationName": "H.Pyroli Kit (Pylotrip) -",
@@ -5692,7 +5703,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-18"
   },
   {
-    "id": "DISP-AUG-518-OP012593-25",
+    "id": "DISP-AUG-519-OP012593-25",
     "patientId": "OP012593/25",
     "patientName": "Benson Njora Maina",
     "medicationName": "Antacid (Alugel) 1",
@@ -5703,7 +5714,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-519-OP012593-25",
+    "id": "DISP-AUG-520-OP012593-25",
     "patientId": "OP012593/25",
     "patientName": "Benson Njora Maina",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -5714,7 +5725,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-520-OP004198-26",
+    "id": "DISP-AUG-521-OP004198-26",
     "patientId": "OP004198/26",
     "patientName": "Travis Waigwa Wanjiru",
     "medicationName": "Ceftriaxone Injection 1gm 1",
@@ -5725,7 +5736,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-521-OP004198-26",
+    "id": "DISP-AUG-522-OP004198-26",
     "patientId": "OP004198/26",
     "patientName": "Travis Waigwa Wanjiru",
     "medicationName": "I.V.Cannular Size 24 -",
@@ -5736,7 +5747,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-522-OP004198-26",
+    "id": "DISP-AUG-523-OP004198-26",
     "patientId": "OP004198/26",
     "patientName": "Travis Waigwa Wanjiru",
     "medicationName": "Metronidazole Injection 500mg/100mls -",
@@ -5747,7 +5758,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-523-OP004198-26",
+    "id": "DISP-AUG-524-OP004198-26",
     "patientId": "OP004198/26",
     "patientName": "Travis Waigwa Wanjiru",
     "medicationName": "Microfilter (Soluset-Paediatric) Piece",
@@ -5758,7 +5769,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-524-OP004198-26",
+    "id": "DISP-AUG-525-OP004198-26",
     "patientId": "OP004198/26",
     "patientName": "Travis Waigwa Wanjiru",
     "medicationName": "Needles  G23 Each 1",
@@ -5769,7 +5780,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-525-OP004198-26",
+    "id": "DISP-AUG-526-OP004198-26",
     "patientId": "OP004198/26",
     "patientName": "Travis Waigwa Wanjiru",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -5780,7 +5791,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-526-OP004198-26",
+    "id": "DISP-AUG-527-OP004198-26",
     "patientId": "OP004198/26",
     "patientName": "Travis Waigwa Wanjiru",
     "medicationName": "Syringe 10ml 1",
@@ -5791,7 +5802,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-527-OP00248015",
+    "id": "DISP-AUG-528-OP00248015",
     "patientId": "OP00248015",
     "patientName": "Ruhiu Wanjiru Agnes",
     "medicationName": "H.Pyroli Kit (Pylotrip) -",
@@ -5802,7 +5813,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-528-OP00248015",
+    "id": "DISP-AUG-529-OP00248015",
     "patientId": "OP00248015",
     "patientName": "Ruhiu Wanjiru Agnes",
     "medicationName": "Ondasentron 4 Mg Tab(Emadon) 1",
@@ -5813,7 +5824,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-529-OP017577-25",
+    "id": "DISP-AUG-530-OP017577-25",
     "patientId": "OP017577/25",
     "patientName": "Grace Wambura Kibuthu",
     "medicationName": "Amlodipine 5 Mg Tabs 1",
@@ -5824,7 +5835,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-530-OP017577-25",
+    "id": "DISP-AUG-531-OP017577-25",
     "patientId": "OP017577/25",
     "patientName": "Grace Wambura Kibuthu",
     "medicationName": "Carvedilol 12.5mgs -",
@@ -5835,7 +5846,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-531-OP017577-25",
+    "id": "DISP-AUG-532-OP017577-25",
     "patientId": "OP017577/25",
     "patientName": "Grace Wambura Kibuthu",
     "medicationName": "Clotrimazole Cream 1  20gms -",
@@ -5846,7 +5857,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-532-OP017577-25",
+    "id": "DISP-AUG-533-OP017577-25",
     "patientId": "OP017577/25",
     "patientName": "Grace Wambura Kibuthu",
     "medicationName": "Dapagliflozin 10mg Sachets",
@@ -5857,7 +5868,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-533-OP017577-25",
+    "id": "DISP-AUG-534-OP017577-25",
     "patientId": "OP017577/25",
     "patientName": "Grace Wambura Kibuthu",
     "medicationName": "Diclofenac Gel Ointment 1",
@@ -5868,7 +5879,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-534-OP017577-25",
+    "id": "DISP-AUG-535-OP017577-25",
     "patientId": "OP017577/25",
     "patientName": "Grace Wambura Kibuthu",
     "medicationName": "Gliclazide 80mg  Sachets",
@@ -5879,7 +5890,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-535-OP017577-25",
+    "id": "DISP-AUG-536-OP017577-25",
     "patientId": "OP017577/25",
     "patientName": "Grace Wambura Kibuthu",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -5890,7 +5901,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-536-OP017577-25",
+    "id": "DISP-AUG-537-OP017577-25",
     "patientId": "OP017577/25",
     "patientName": "Grace Wambura Kibuthu",
     "medicationName": "Metformin  850 Mg 1",
@@ -5901,7 +5912,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-537-OP018697-25",
+    "id": "DISP-AUG-538-OP018697-25",
     "patientId": "OP018697/25",
     "patientName": "Joseph Kibe Kabugi",
     "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
@@ -5912,7 +5923,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-538-OP018697-25",
+    "id": "DISP-AUG-539-OP018697-25",
     "patientId": "OP018697/25",
     "patientName": "Joseph Kibe Kabugi",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -5923,7 +5934,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-539-OP018697-25",
+    "id": "DISP-AUG-540-OP018697-25",
     "patientId": "OP018697/25",
     "patientName": "Joseph Kibe Kabugi",
     "medicationName": "Ebastine 10mg Tabs -",
@@ -5934,7 +5945,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-540-OP018697-25",
+    "id": "DISP-AUG-541-OP018697-25",
     "patientId": "OP018697/25",
     "patientName": "Joseph Kibe Kabugi",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -5945,7 +5956,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-541-OP004212-26",
+    "id": "DISP-AUG-542-OP004212-26",
     "patientId": "OP004212/26",
     "patientName": "Maria Natasha Wanjiku Otieno",
     "medicationName": "Ebastine 10mg Tabs -",
@@ -5956,7 +5967,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-542-OP00140266",
+    "id": "DISP-AUG-543-OP00140266",
     "patientId": "OP00140266",
     "patientName": "Warui Wanjiru Rosemary",
     "medicationName": "Flucloxacilin 500mg -",
@@ -5967,7 +5978,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-543-OP00140266",
+    "id": "DISP-AUG-544-OP00140266",
     "patientId": "OP00140266",
     "patientName": "Warui Wanjiru Rosemary",
     "medicationName": "Ibuprofen Tablets 400mg -",
@@ -5978,7 +5989,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-544-OP00140266",
+    "id": "DISP-AUG-545-OP00140266",
     "patientId": "OP00140266",
     "patientName": "Warui Wanjiru Rosemary",
     "medicationName": "Metronidazole Tabs 400 Mg 1",
@@ -5989,7 +6000,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-545-OP004211-26",
+    "id": "DISP-AUG-546-OP004211-26",
     "patientId": "OP004211/26",
     "patientName": "Margaret Muthoni Wachiuri",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -6000,7 +6011,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-546-OP004211-26",
+    "id": "DISP-AUG-547-OP004211-26",
     "patientId": "OP004211/26",
     "patientName": "Margaret Muthoni Wachiuri",
     "medicationName": "Fluconazole Caps 200 Mg 1",
@@ -6011,7 +6022,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-547-OP001814-23",
+    "id": "DISP-AUG-548-OP001814-23",
     "patientId": "OP001814/23",
     "patientName": "Simon Mwangi Warui",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -6022,7 +6033,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-548-OP00245653",
+    "id": "DISP-AUG-549-OP00245653",
     "patientId": "OP00245653",
     "patientName": "Muchira Murimi Myles",
     "medicationName": "Albendazole 400mg -",
@@ -6033,7 +6044,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-549-OP00245653",
+    "id": "DISP-AUG-550-OP00245653",
     "patientId": "OP00245653",
     "patientName": "Muchira Murimi Myles",
     "medicationName": "Clob  B  Cream 1",
@@ -6044,7 +6055,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-550-OP00245653",
+    "id": "DISP-AUG-551-OP00245653",
     "patientId": "OP00245653",
     "patientName": "Muchira Murimi Myles",
     "medicationName": "Griseofulvin 250 Mg -",
@@ -6055,7 +6066,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-19"
   },
   {
-    "id": "DISP-AUG-551-OP014087-25",
+    "id": "DISP-AUG-552-OP014087-25",
     "patientId": "OP014087/25",
     "patientName": "Grace Gathigia Kahiga",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -6066,7 +6077,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-552-OP00246081",
+    "id": "DISP-AUG-553-OP00246081",
     "patientId": "OP00246081",
     "patientName": "Maina Wathiha Ruth",
     "medicationName": "Ciprofloxacin Tabs 500mg -",
@@ -6077,7 +6088,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-553-OP00246081",
+    "id": "DISP-AUG-554-OP00246081",
     "patientId": "OP00246081",
     "patientName": "Maina Wathiha Ruth",
     "medicationName": "Clotrimazole Virginal Pessaries 200mg (Pack Of 3) 1",
@@ -6088,7 +6099,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-554-OP00246081",
+    "id": "DISP-AUG-555-OP00246081",
     "patientId": "OP00246081",
     "patientName": "Maina Wathiha Ruth",
     "medicationName": "Fluconazole Caps 200 Mg 1",
@@ -6099,7 +6110,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-555-OP004230-26",
+    "id": "DISP-AUG-556-OP004230-26",
     "patientId": "OP004230/26",
     "patientName": "Doreen Nkatha Kibara",
     "medicationName": "Nosic Tabs(Doxylamine+Pyridoxine 10/10mg) -",
@@ -6110,7 +6121,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-556-OP004230-26",
+    "id": "DISP-AUG-557-OP004230-26",
     "patientId": "OP004230/26",
     "patientName": "Doreen Nkatha Kibara",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -6121,7 +6132,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-557-OP004230-26",
+    "id": "DISP-AUG-558-OP004230-26",
     "patientId": "OP004230/26",
     "patientName": "Doreen Nkatha Kibara",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -6132,7 +6143,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-558-OP004230-26",
+    "id": "DISP-AUG-559-OP004230-26",
     "patientId": "OP004230/26",
     "patientName": "Doreen Nkatha Kibara",
     "medicationName": "Ifaas(Ferrous Sulphate 200mg&Folic Acid 400mg) -",
@@ -6143,7 +6154,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-559-OP00250465",
+    "id": "DISP-AUG-560-OP00250465",
     "patientId": "OP00250465",
     "patientName": "Miano Muriu Shadrack",
     "medicationName": "Gauze Roll 1.5 Grams Piece",
@@ -6154,7 +6165,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-560-OP00250465",
+    "id": "DISP-AUG-561-OP00250465",
     "patientId": "OP00250465",
     "patientName": "Miano Muriu Shadrack",
     "medicationName": "Vaseline Gauzes(Sterlile)Dressing Pad -",
@@ -6165,7 +6176,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-561-OP003603-26",
+    "id": "DISP-AUG-562-OP003603-26",
     "patientId": "OP003603/26",
     "patientName": "Eshter Wanjiru Gathimba",
     "medicationName": "Gauze Roll 1.5 Grams Piece",
@@ -6176,7 +6187,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-562-OP003603-26",
+    "id": "DISP-AUG-563-OP003603-26",
     "patientId": "OP003603/26",
     "patientName": "Eshter Wanjiru Gathimba",
     "medicationName": "Primapore (Original) 10cm By 25cm -",
@@ -6187,7 +6198,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-563-OP003603-26",
+    "id": "DISP-AUG-564-OP003603-26",
     "patientId": "OP003603/26",
     "patientName": "Eshter Wanjiru Gathimba",
     "medicationName": "Vaseline Gauzes(Sterlile)Dressing Pad -",
@@ -6198,7 +6209,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-564-OP001605-26",
+    "id": "DISP-AUG-565-OP001605-26",
     "patientId": "OP001605/26",
     "patientName": "Arsene Maina Wamae",
     "medicationName": "Amoxycillin Suspension 250mg/5mls(100mls) 1",
@@ -6209,7 +6220,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-565-OP001605-26",
+    "id": "DISP-AUG-566-OP001605-26",
     "patientId": "OP001605/26",
     "patientName": "Arsene Maina Wamae",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -6220,7 +6231,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-566-OP003606-26",
+    "id": "DISP-AUG-567-OP003606-26",
     "patientId": "OP003606/26",
     "patientName": "Naomi Wambui  Kamau",
     "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
@@ -6231,7 +6242,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-567-OP003606-26",
+    "id": "DISP-AUG-568-OP003606-26",
     "patientId": "OP003606/26",
     "patientName": "Naomi Wambui  Kamau",
     "medicationName": "Antacid (Catoxymag)Susp -",
@@ -6242,7 +6253,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-568-OP003606-26",
+    "id": "DISP-AUG-569-OP003606-26",
     "patientId": "OP003606/26",
     "patientName": "Naomi Wambui  Kamau",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -6253,7 +6264,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-569-OP003606-26",
+    "id": "DISP-AUG-570-OP003606-26",
     "patientId": "OP003606/26",
     "patientName": "Naomi Wambui  Kamau",
     "medicationName": "Rabeprazole  Sodium  Tabs 20mg+Domperidone 30mg 1",
@@ -6264,7 +6275,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-570-OP004257-26",
+    "id": "DISP-AUG-571-OP004257-26",
     "patientId": "OP004257/26",
     "patientName": "Tabitha Wamuyu Maina",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -6275,7 +6286,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-571-OP004257-26",
+    "id": "DISP-AUG-572-OP004257-26",
     "patientId": "OP004257/26",
     "patientName": "Tabitha Wamuyu Maina",
     "medicationName": "I.V.Giving Sets 10",
@@ -6286,7 +6297,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-572-OP004257-26",
+    "id": "DISP-AUG-573-OP004257-26",
     "patientId": "OP004257/26",
     "patientName": "Tabitha Wamuyu Maina",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -6297,7 +6308,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-573-OP019291-25",
+    "id": "DISP-AUG-574-OP019291-25",
     "patientId": "OP019291/25",
     "patientName": "Rachael Nungari Titus",
     "medicationName": "Diclofenac Gel Ointment 1",
@@ -6308,21 +6319,10 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-574-OP019291-25",
+    "id": "DISP-AUG-575-OP019291-25",
     "patientId": "OP019291/25",
     "patientName": "Rachael Nungari Titus",
     "medicationName": "Myospaz (Paracetamol 500/Chlorzo250mg) Tabs -",
-    "dispensedBy": "jimmwangi",
-    "quantity": 10,
-    "pricePerUnit": 30,
-    "totalCost": 300,
-    "dispenseDate": "2026-08-20"
-  },
-  {
-    "id": "DISP-AUG-575-OP004257-26",
-    "patientId": "OP004257/26",
-    "patientName": "Tabitha Wamuyu Maina",
-    "medicationName": "Esomeprazole 40mg Tablets Tablet",
     "dispensedBy": "jimmwangi",
     "quantity": 10,
     "pricePerUnit": 30,
@@ -6333,6 +6333,17 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "id": "DISP-AUG-576-OP004257-26",
     "patientId": "OP004257/26",
     "patientName": "Tabitha Wamuyu Maina",
+    "medicationName": "Esomeprazole 40mg Tablets Tablet",
+    "dispensedBy": "jimmwangi",
+    "quantity": 10,
+    "pricePerUnit": 30,
+    "totalCost": 300,
+    "dispenseDate": "2026-08-20"
+  },
+  {
+    "id": "DISP-AUG-577-OP004257-26",
+    "patientId": "OP004257/26",
+    "patientName": "Tabitha Wamuyu Maina",
     "medicationName": "Meloxicam  7.5mg 1",
     "dispensedBy": "jimmwangi",
     "quantity": 10,
@@ -6341,7 +6352,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-577-OP004257-26",
+    "id": "DISP-AUG-578-OP004257-26",
     "patientId": "OP004257/26",
     "patientName": "Tabitha Wamuyu Maina",
     "medicationName": "Metoclopramide Hcl  Tabs 10mg 1",
@@ -6352,7 +6363,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-578-OP004257-26",
+    "id": "DISP-AUG-579-OP004257-26",
     "patientId": "OP004257/26",
     "patientName": "Tabitha Wamuyu Maina",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -6363,7 +6374,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-579-OP004268-26",
+    "id": "DISP-AUG-580-OP004268-26",
     "patientId": "OP004268/26",
     "patientName": "Leah Nyawira Muriuki",
     "medicationName": "Etoricoxib 90mg -",
@@ -6374,7 +6385,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-580-OP004268-26",
+    "id": "DISP-AUG-581-OP004268-26",
     "patientId": "OP004268/26",
     "patientName": "Leah Nyawira Muriuki",
     "medicationName": "Pregabalin Caps 75mg 1",
@@ -6385,7 +6396,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-20"
   },
   {
-    "id": "DISP-AUG-581-OP012521-25",
+    "id": "DISP-AUG-582-OP012521-25",
     "patientId": "OP012521/25",
     "patientName": "Purity Wanjira Tungani",
     "medicationName": "Flucloxacillin Injection 500 Mg -",
@@ -6396,7 +6407,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-582-OP012521-25",
+    "id": "DISP-AUG-583-OP012521-25",
     "patientId": "OP012521/25",
     "patientName": "Purity Wanjira Tungani",
     "medicationName": "Gauze Roll 1.5 Grams Piece",
@@ -6407,7 +6418,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-583-OP012521-25",
+    "id": "DISP-AUG-584-OP012521-25",
     "patientId": "OP012521/25",
     "patientName": "Purity Wanjira Tungani",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -6418,7 +6429,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-584-OP012521-25",
+    "id": "DISP-AUG-585-OP012521-25",
     "patientId": "OP012521/25",
     "patientName": "Purity Wanjira Tungani",
     "medicationName": "I.V.Giving Sets 10",
@@ -6429,7 +6440,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-585-OP012521-25",
+    "id": "DISP-AUG-586-OP012521-25",
     "patientId": "OP012521/25",
     "patientName": "Purity Wanjira Tungani",
     "medicationName": "Metronidazole Injection 500mg/100mls -",
@@ -6440,7 +6451,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-586-OP012521-25",
+    "id": "DISP-AUG-587-OP012521-25",
     "patientId": "OP012521/25",
     "patientName": "Purity Wanjira Tungani",
     "medicationName": "Needles  G23 Each 1",
@@ -6451,7 +6462,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-587-OP012521-25",
+    "id": "DISP-AUG-588-OP012521-25",
     "patientId": "OP012521/25",
     "patientName": "Purity Wanjira Tungani",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -6462,7 +6473,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-588-OP012521-25",
+    "id": "DISP-AUG-589-OP012521-25",
     "patientId": "OP012521/25",
     "patientName": "Purity Wanjira Tungani",
     "medicationName": "Syringe 10ml 1",
@@ -6473,7 +6484,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-589-OP00039616",
+    "id": "DISP-AUG-590-OP00039616",
     "patientId": "OP00039616",
     "patientName": "Njine Mukumbu Ephraim",
     "medicationName": "Atovastatin 20mg -",
@@ -6484,7 +6495,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-590-OP00039616",
+    "id": "DISP-AUG-591-OP00039616",
     "patientId": "OP00039616",
     "patientName": "Njine Mukumbu Ephraim",
     "medicationName": "Clopidogrel  75 Mg -",
@@ -6495,7 +6506,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-591-OP00039616",
+    "id": "DISP-AUG-592-OP00039616",
     "patientId": "OP00039616",
     "patientName": "Njine Mukumbu Ephraim",
     "medicationName": "Dapagliflozin 10mg Sachets",
@@ -6506,7 +6517,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-592-OP00039616",
+    "id": "DISP-AUG-593-OP00039616",
     "patientId": "OP00039616",
     "patientName": "Njine Mukumbu Ephraim",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -6517,7 +6528,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-593-OP00039616",
+    "id": "DISP-AUG-594-OP00039616",
     "patientId": "OP00039616",
     "patientName": "Njine Mukumbu Ephraim",
     "medicationName": "Spironolactone Tabs 25mg -",
@@ -6528,7 +6539,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-594-OP00138813",
+    "id": "DISP-AUG-595-OP00138813",
     "patientId": "OP00138813",
     "patientName": "Nyaga Kaigongi Doreen",
     "medicationName": "Cefixime  400mg - Krt -",
@@ -6539,7 +6550,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-595-OP00138813",
+    "id": "DISP-AUG-596-OP00138813",
     "patientId": "OP00138813",
     "patientName": "Nyaga Kaigongi Doreen",
     "medicationName": "Ceftriaxone Injection 1gm 1",
@@ -6550,7 +6561,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-596-OP00138813",
+    "id": "DISP-AUG-597-OP00138813",
     "patientId": "OP00138813",
     "patientName": "Nyaga Kaigongi Doreen",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -6561,7 +6572,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-597-OP00138813",
+    "id": "DISP-AUG-598-OP00138813",
     "patientId": "OP00138813",
     "patientName": "Nyaga Kaigongi Doreen",
     "medicationName": "Ebastine 10mg Tabs -",
@@ -6572,7 +6583,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-598-OP00138813",
+    "id": "DISP-AUG-599-OP00138813",
     "patientId": "OP00138813",
     "patientName": "Nyaga Kaigongi Doreen",
     "medicationName": "Etoricoxib 90mg -",
@@ -6583,7 +6594,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-599-OP00138813",
+    "id": "DISP-AUG-600-OP00138813",
     "patientId": "OP00138813",
     "patientName": "Nyaga Kaigongi Doreen",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -6594,7 +6605,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-600-OP00138813",
+    "id": "DISP-AUG-601-OP00138813",
     "patientId": "OP00138813",
     "patientName": "Nyaga Kaigongi Doreen",
     "medicationName": "I.V.Giving Sets 10",
@@ -6605,7 +6616,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-601-OP00138813",
+    "id": "DISP-AUG-602-OP00138813",
     "patientId": "OP00138813",
     "patientName": "Nyaga Kaigongi Doreen",
     "medicationName": "Needles  G23 Each 1",
@@ -6616,7 +6627,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-602-OP00138813",
+    "id": "DISP-AUG-603-OP00138813",
     "patientId": "OP00138813",
     "patientName": "Nyaga Kaigongi Doreen",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -6627,7 +6638,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-603-OP00138813",
+    "id": "DISP-AUG-604-OP00138813",
     "patientId": "OP00138813",
     "patientName": "Nyaga Kaigongi Doreen",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -6638,7 +6649,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-604-OP00138813",
+    "id": "DISP-AUG-605-OP00138813",
     "patientId": "OP00138813",
     "patientName": "Nyaga Kaigongi Doreen",
     "medicationName": "Prednisolone 5mg (Zain) Blue 100s 1",
@@ -6649,7 +6660,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-605-OP00138813",
+    "id": "DISP-AUG-606-OP00138813",
     "patientId": "OP00138813",
     "patientName": "Nyaga Kaigongi Doreen",
     "medicationName": "Syringe 10ml 1",
@@ -6660,7 +6671,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-606-OP00258035",
+    "id": "DISP-AUG-607-OP00258035",
     "patientId": "OP00258035",
     "patientName": "Wambui Blessing Tasha",
     "medicationName": "Amoxycillin Dispersible Tablets 250mg 1",
@@ -6671,7 +6682,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-607-OP00258035",
+    "id": "DISP-AUG-608-OP00258035",
     "patientId": "OP00258035",
     "patientName": "Wambui Blessing Tasha",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -6682,7 +6693,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-608-OP00258035",
+    "id": "DISP-AUG-609-OP00258035",
     "patientId": "OP00258035",
     "patientName": "Wambui Blessing Tasha",
     "medicationName": "Ibuprofen Syrup 100mg/5ml -",
@@ -6693,7 +6704,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-609-OP004257-26",
+    "id": "DISP-AUG-610-OP004257-26",
     "patientId": "OP004257/26",
     "patientName": "Tabitha Wamuyu Maina",
     "medicationName": "Hydrochlorothiazide 25 Mg Tablet",
@@ -6704,7 +6715,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-610-OP004290-26",
+    "id": "DISP-AUG-611-OP004290-26",
     "patientId": "OP004290/26",
     "patientName": "Susan Wanbui Mwangi",
     "medicationName": "I.V.Cannular Size 20 -",
@@ -6715,7 +6726,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-611-OP004290-26",
+    "id": "DISP-AUG-612-OP004290-26",
     "patientId": "OP004290/26",
     "patientName": "Susan Wanbui Mwangi",
     "medicationName": "I.V.Giving Sets 10",
@@ -6726,7 +6737,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-612-OP004290-26",
+    "id": "DISP-AUG-613-OP004290-26",
     "patientId": "OP004290/26",
     "patientName": "Susan Wanbui Mwangi",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -6737,7 +6748,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-613-OP004289-26",
+    "id": "DISP-AUG-614-OP004289-26",
     "patientId": "OP004289/26",
     "patientName": "Mark Kipkirui Kipruto",
     "medicationName": "Dextrose Injection 50% W/V(100mls) 1",
@@ -6748,7 +6759,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-614-OP004289-26",
+    "id": "DISP-AUG-615-OP004289-26",
     "patientId": "OP004289/26",
     "patientName": "Mark Kipkirui Kipruto",
     "medicationName": "Hartmanns Solution 500mls -",
@@ -6759,7 +6770,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-615-OP004289-26",
+    "id": "DISP-AUG-616-OP004289-26",
     "patientId": "OP004289/26",
     "patientName": "Mark Kipkirui Kipruto",
     "medicationName": "I.V.Cannular Size 24 -",
@@ -6770,7 +6781,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-616-OP004289-26",
+    "id": "DISP-AUG-617-OP004289-26",
     "patientId": "OP004289/26",
     "patientName": "Mark Kipkirui Kipruto",
     "medicationName": "Microfilter (Soluset-Paediatric) Piece",
@@ -6781,7 +6792,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-21"
   },
   {
-    "id": "DISP-AUG-617-OP007100-24",
+    "id": "DISP-AUG-618-OP007100-24",
     "patientId": "OP007100/24",
     "patientName": "Liam Maina Macharia",
     "medicationName": "Co-Trimaxazole Suspension 240mg/5ml(100mls) -",
@@ -6792,7 +6803,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-618-OP007100-24",
+    "id": "DISP-AUG-619-OP007100-24",
     "patientId": "OP007100/24",
     "patientName": "Liam Maina Macharia",
     "medicationName": "Metronidazole Suspension 100ml -",
@@ -6803,18 +6814,18 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-619-OP007100-24",
+    "id": "DISP-AUG-620-OP007100-24",
     "patientId": "OP007100/24",
     "patientName": "Liam Maina Macharia",
     "medicationName": "Oral Rehydration Salt(Sachet) 4.00",
-    "dispensedBy": "ekabura",
-    "quantity": 4,
-    "pricePerUnit": 12,
-    "totalCost": 48,
+    "dispensedBy": "12.00",
+    "quantity": 0,
+    "pricePerUnit": 48,
+    "totalCost": 0,
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-620-OP007100-24",
+    "id": "DISP-AUG-621-OP007100-24",
     "patientId": "OP007100/24",
     "patientName": "Liam Maina Macharia",
     "medicationName": "Paracetamol Syrup 100mls (Curamol -",
@@ -6825,7 +6836,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-621-OP007100-24",
+    "id": "DISP-AUG-622-OP007100-24",
     "patientId": "OP007100/24",
     "patientName": "Liam Maina Macharia",
     "medicationName": "Zinc Sulphate 20mg -",
@@ -6836,7 +6847,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-622-OP004297-26",
+    "id": "DISP-AUG-623-OP004297-26",
     "patientId": "OP004297/26",
     "patientName": "Dorcas Gatugi Mureithi",
     "medicationName": "Diclofenac Inj 75mg 1",
@@ -6847,7 +6858,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-623-OP004297-26",
+    "id": "DISP-AUG-624-OP004297-26",
     "patientId": "OP004297/26",
     "patientName": "Dorcas Gatugi Mureithi",
     "medicationName": "Hyoscine N-Butylbromide Injection 20mg/Ml 1",
@@ -6858,7 +6869,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-624-OP004297-26",
+    "id": "DISP-AUG-625-OP004297-26",
     "patientId": "OP004297/26",
     "patientName": "Dorcas Gatugi Mureithi",
     "medicationName": "Needles  G23 Each 1",
@@ -6869,7 +6880,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-625-OP004297-26",
+    "id": "DISP-AUG-626-OP004297-26",
     "patientId": "OP004297/26",
     "patientName": "Dorcas Gatugi Mureithi",
     "medicationName": "Syringe 5ml 1",
@@ -6880,7 +6891,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-626-OP004296-26",
+    "id": "DISP-AUG-627-OP004296-26",
     "patientId": "OP004296/26",
     "patientName": "Irene Wangu Mwangi",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -6891,7 +6902,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-627-OP004296-26",
+    "id": "DISP-AUG-628-OP004296-26",
     "patientId": "OP004296/26",
     "patientName": "Irene Wangu Mwangi",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -6902,7 +6913,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-628-OP00078287",
+    "id": "DISP-AUG-629-OP00078287",
     "patientId": "OP00078287",
     "patientName": "Mwangi Wachera Jane",
     "medicationName": "Amitriptylline Tabs 25mg 100",
@@ -6913,7 +6924,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-629-OP00078287",
+    "id": "DISP-AUG-630-OP00078287",
     "patientId": "OP00078287",
     "patientName": "Mwangi Wachera Jane",
     "medicationName": "Beecox Mr (Celecoxib 200,Pcm325,Chlorzo250) 1",
@@ -6924,7 +6935,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-630-OP00078287",
+    "id": "DISP-AUG-631-OP00078287",
     "patientId": "OP00078287",
     "patientName": "Mwangi Wachera Jane",
     "medicationName": "Cartimove Tabs -",
@@ -6935,7 +6946,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-631-OP00078287",
+    "id": "DISP-AUG-632-OP00078287",
     "patientId": "OP00078287",
     "patientName": "Mwangi Wachera Jane",
     "medicationName": "Diclofenac Gel Ointment 1",
@@ -6946,7 +6957,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-632-OP004299-26",
+    "id": "DISP-AUG-633-OP004299-26",
     "patientId": "OP004299/26",
     "patientName": "Maureen Wangui Muthoni",
     "medicationName": "Beecox Mr (Celecoxib 200,Pcm325,Chlorzo250) 1",
@@ -6957,7 +6968,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-633-OP004299-26",
+    "id": "DISP-AUG-634-OP004299-26",
     "patientId": "OP004299/26",
     "patientName": "Maureen Wangui Muthoni",
     "medicationName": "Ciprofloxacin Tabs 500mg -",
@@ -6968,21 +6979,10 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-634-OP004299-26",
-    "patientId": "OP004299/26",
-    "patientName": "Maureen Wangui Muthoni",
-    "medicationName": "Domperidone 10mg -",
-    "dispensedBy": "ekabura",
-    "quantity": 15,
-    "pricePerUnit": 5,
-    "totalCost": 75,
-    "dispenseDate": "2026-08-22"
-  },
-  {
     "id": "DISP-AUG-635-OP004299-26",
     "patientId": "OP004299/26",
     "patientName": "Maureen Wangui Muthoni",
-    "medicationName": "Metronidazole Tabs 400 Mg 1",
+    "medicationName": "Domperidone 10mg -",
     "dispensedBy": "ekabura",
     "quantity": 15,
     "pricePerUnit": 5,
@@ -6993,6 +6993,17 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "id": "DISP-AUG-636-OP004299-26",
     "patientId": "OP004299/26",
     "patientName": "Maureen Wangui Muthoni",
+    "medicationName": "Metronidazole Tabs 400 Mg 1",
+    "dispensedBy": "ekabura",
+    "quantity": 15,
+    "pricePerUnit": 5,
+    "totalCost": 75,
+    "dispenseDate": "2026-08-22"
+  },
+  {
+    "id": "DISP-AUG-637-OP004299-26",
+    "patientId": "OP004299/26",
+    "patientName": "Maureen Wangui Muthoni",
     "medicationName": "Omeprazole  Caps 20mg 1",
     "dispensedBy": "ekabura",
     "quantity": 10,
@@ -7001,7 +7012,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-637-OP004299-26",
+    "id": "DISP-AUG-638-OP004299-26",
     "patientId": "OP004299/26",
     "patientName": "Maureen Wangui Muthoni",
     "medicationName": "Zinc Sulphate 20mg -",
@@ -7012,7 +7023,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-638-OP004301-26",
+    "id": "DISP-AUG-639-OP004301-26",
     "patientId": "OP004301/26",
     "patientName": "Lucy Wakonyu Wahome",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -7023,7 +7034,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-639-OP004301-26",
+    "id": "DISP-AUG-640-OP004301-26",
     "patientId": "OP004301/26",
     "patientName": "Lucy Wakonyu Wahome",
     "medicationName": "Cough  Suppresant(Dextromethaphan) Dacof 100ml 1",
@@ -7034,7 +7045,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-640-OP014018-25",
+    "id": "DISP-AUG-641-OP014018-25",
     "patientId": "OP014018/25",
     "patientName": "Gianna Wangu Mwangi",
     "medicationName": "Benzyl Penicilline Injection 1.0mu -",
@@ -7045,7 +7056,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-641-OP014018-25",
+    "id": "DISP-AUG-642-OP014018-25",
     "patientId": "OP014018/25",
     "patientName": "Gianna Wangu Mwangi",
     "medicationName": "Gentamycin Injection 80mg/2ml 10",
@@ -7056,7 +7067,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-642-OP014018-25",
+    "id": "DISP-AUG-643-OP014018-25",
     "patientId": "OP014018/25",
     "patientName": "Gianna Wangu Mwangi",
     "medicationName": "I.V.Cannular Size 24 -",
@@ -7067,7 +7078,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-643-OP014018-25",
+    "id": "DISP-AUG-644-OP014018-25",
     "patientId": "OP014018/25",
     "patientName": "Gianna Wangu Mwangi",
     "medicationName": "Needles G21 Each 1",
@@ -7078,7 +7089,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-644-OP014018-25",
+    "id": "DISP-AUG-645-OP014018-25",
     "patientId": "OP014018/25",
     "patientName": "Gianna Wangu Mwangi",
     "medicationName": "Paracetamol( Paeds )Suppositories-125mg 1",
@@ -7089,7 +7100,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-645-OP014018-25",
+    "id": "DISP-AUG-646-OP014018-25",
     "patientId": "OP014018/25",
     "patientName": "Gianna Wangu Mwangi",
     "medicationName": "Syringe 5ml 1",
@@ -7100,7 +7111,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-22"
   },
   {
-    "id": "DISP-AUG-646-OP00252550",
+    "id": "DISP-AUG-647-OP00252550",
     "patientId": "OP00252550",
     "patientName": "Kiama Wambui Monica",
     "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
@@ -7111,7 +7122,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-23"
   },
   {
-    "id": "DISP-AUG-647-OP00252550",
+    "id": "DISP-AUG-648-OP00252550",
     "patientId": "OP00252550",
     "patientName": "Kiama Wambui Monica",
     "medicationName": "Celecoxib 200mg -",
@@ -7122,7 +7133,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-23"
   },
   {
-    "id": "DISP-AUG-648-OP00149207",
+    "id": "DISP-AUG-649-OP00149207",
     "patientId": "OP00149207",
     "patientName": "Kabui Mutahi Gyan",
     "medicationName": "Esomeprazole 20mg -",
@@ -7133,7 +7144,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-23"
   },
   {
-    "id": "DISP-AUG-649-OP00149207",
+    "id": "DISP-AUG-650-OP00149207",
     "patientId": "OP00149207",
     "patientName": "Kabui Mutahi Gyan",
     "medicationName": "Montebasto(Ebastine 2.5mg+Montelukast Sodium 4mg Tabs) -",
@@ -7144,7 +7155,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-23"
   },
   {
-    "id": "DISP-AUG-650-OP00149207",
+    "id": "DISP-AUG-651-OP00149207",
     "patientId": "OP00149207",
     "patientName": "Kabui Mutahi Gyan",
     "medicationName": "Oral Rehydration Salt(Sachet) 1",
@@ -7155,7 +7166,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-23"
   },
   {
-    "id": "DISP-AUG-651-OP00149207",
+    "id": "DISP-AUG-652-OP00149207",
     "patientId": "OP00149207",
     "patientName": "Kabui Mutahi Gyan",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -7166,7 +7177,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-23"
   },
   {
-    "id": "DISP-AUG-652-OP00149207",
+    "id": "DISP-AUG-653-OP00149207",
     "patientId": "OP00149207",
     "patientName": "Kabui Mutahi Gyan",
     "medicationName": "Zinc Sulphate 20mg -",
@@ -7177,7 +7188,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-23"
   },
   {
-    "id": "DISP-AUG-653-OP00202579",
+    "id": "DISP-AUG-654-OP00202579",
     "patientId": "OP00202579",
     "patientName": "Mbute Wanja Purity",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -7188,7 +7199,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-23"
   },
   {
-    "id": "DISP-AUG-654-OP00202579",
+    "id": "DISP-AUG-655-OP00202579",
     "patientId": "OP00202579",
     "patientName": "Mbute Wanja Purity",
     "medicationName": "Rabeprazole  Sodium  Tabs 20mg+Domperidone 30mg 1",
@@ -7199,7 +7210,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-23"
   },
   {
-    "id": "DISP-AUG-655-OP00202579",
+    "id": "DISP-AUG-656-OP00202579",
     "patientId": "OP00202579",
     "patientName": "Mbute Wanja Purity",
     "medicationName": "Saferon Capsules -",
@@ -7210,7 +7221,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-23"
   },
   {
-    "id": "DISP-AUG-656-OP00161951",
+    "id": "DISP-AUG-657-OP00161951",
     "patientId": "OP00161951",
     "patientName": "Kiara Wangechi Winfred",
     "medicationName": "Antacid (Nilacid) -",
@@ -7221,7 +7232,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-657-OP00161951",
+    "id": "DISP-AUG-658-OP00161951",
     "patientId": "OP00161951",
     "patientName": "Kiara Wangechi Winfred",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -7232,7 +7243,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-658-OP00161951",
+    "id": "DISP-AUG-659-OP00161951",
     "patientId": "OP00161951",
     "patientName": "Kiara Wangechi Winfred",
     "medicationName": "Metoclopramide Hcl  Tabs 10mg 1",
@@ -7243,7 +7254,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-659-OP00161951",
+    "id": "DISP-AUG-660-OP00161951",
     "patientId": "OP00161951",
     "patientName": "Kiara Wangechi Winfred",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -7254,7 +7265,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-660-OP00163073",
+    "id": "DISP-AUG-661-OP00163073",
     "patientId": "OP00163073",
     "patientName": "- Ciuma Wanjugu",
     "medicationName": "Aclosara-Mr -",
@@ -7265,7 +7276,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-661-OP00163073",
+    "id": "DISP-AUG-662-OP00163073",
     "patientId": "OP00163073",
     "patientName": "- Ciuma Wanjugu",
     "medicationName": "Amlodipine 10 Mg 28",
@@ -7276,7 +7287,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-662-OP00163073",
+    "id": "DISP-AUG-663-OP00163073",
     "patientId": "OP00163073",
     "patientName": "- Ciuma Wanjugu",
     "medicationName": "Atovastatin 20mg -",
@@ -7287,7 +7298,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-663-OP00163073",
+    "id": "DISP-AUG-664-OP00163073",
     "patientId": "OP00163073",
     "patientName": "- Ciuma Wanjugu",
     "medicationName": "Cartimove Tabs -",
@@ -7298,7 +7309,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-664-OP00163073",
+    "id": "DISP-AUG-665-OP00163073",
     "patientId": "OP00163073",
     "patientName": "- Ciuma Wanjugu",
     "medicationName": "Diclofenac Gel Ointment 1",
@@ -7309,7 +7320,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-665-OP00163073",
+    "id": "DISP-AUG-666-OP00163073",
     "patientId": "OP00163073",
     "patientName": "- Ciuma Wanjugu",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -7320,21 +7331,10 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-666-OP004320-26",
-    "patientId": "OP004320/26",
-    "patientName": "Magdaline Wanjiru Thuku",
-    "medicationName": "Calamine Lotion/L (100mls) -",
-    "dispensedBy": "jimmwangi",
-    "quantity": 1,
-    "pricePerUnit": 50,
-    "totalCost": 50,
-    "dispenseDate": "2026-08-24"
-  },
-  {
     "id": "DISP-AUG-667-OP004320-26",
     "patientId": "OP004320/26",
     "patientName": "Magdaline Wanjiru Thuku",
-    "medicationName": "Cetrizine 5mg Syrup 60ml -",
+    "medicationName": "Calamine Lotion/L (100mls) -",
     "dispensedBy": "jimmwangi",
     "quantity": 1,
     "pricePerUnit": 50,
@@ -7345,6 +7345,17 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "id": "DISP-AUG-668-OP004320-26",
     "patientId": "OP004320/26",
     "patientName": "Magdaline Wanjiru Thuku",
+    "medicationName": "Cetrizine 5mg Syrup 60ml -",
+    "dispensedBy": "jimmwangi",
+    "quantity": 1,
+    "pricePerUnit": 50,
+    "totalCost": 50,
+    "dispenseDate": "2026-08-24"
+  },
+  {
+    "id": "DISP-AUG-669-OP004320-26",
+    "patientId": "OP004320/26",
+    "patientName": "Magdaline Wanjiru Thuku",
     "medicationName": "Flucloxacilin Syrup 125mg/5mls(100mls) -",
     "dispensedBy": "jimmwangi",
     "quantity": 1,
@@ -7353,7 +7364,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-669-OP004320-26",
+    "id": "DISP-AUG-670-OP004320-26",
     "patientId": "OP004320/26",
     "patientName": "Magdaline Wanjiru Thuku",
     "medicationName": "Paracetamol  Susp (Panadol Baby Original -",
@@ -7364,7 +7375,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-670-OP002131-23",
+    "id": "DISP-AUG-671-OP002131-23",
     "patientId": "OP002131/23",
     "patientName": "Ryon Ngugi Maina",
     "medicationName": "Amoxycillin Suspension 250mg/5mls(100mls) 1",
@@ -7375,7 +7386,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-671-OP002131-23",
+    "id": "DISP-AUG-672-OP002131-23",
     "patientId": "OP002131/23",
     "patientName": "Ryon Ngugi Maina",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -7386,7 +7397,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-672-OP002131-23",
+    "id": "DISP-AUG-673-OP002131-23",
     "patientId": "OP002131/23",
     "patientName": "Ryon Ngugi Maina",
     "medicationName": "Paracetamol  Susp (Panadol Baby Original -",
@@ -7397,7 +7408,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-673-OP004324-26",
+    "id": "DISP-AUG-674-OP004324-26",
     "patientId": "OP004324/26",
     "patientName": "Abubakari Home Kirienye",
     "medicationName": "Flucloxacillin 250mg Capsules -",
@@ -7408,7 +7419,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-674-OP004324-26",
+    "id": "DISP-AUG-675-OP004324-26",
     "patientId": "OP004324/26",
     "patientName": "Abubakari Home Kirienye",
     "medicationName": "Ibuprofen Tabs 200mg 1",
@@ -7419,7 +7430,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-675-OP004324-26",
+    "id": "DISP-AUG-676-OP004324-26",
     "patientId": "OP004324/26",
     "patientName": "Abubakari Home Kirienye",
     "medicationName": "Cetrizine Dihydrochloride Tabs 10mg -",
@@ -7430,7 +7441,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-676-OP004324-26",
+    "id": "DISP-AUG-677-OP004324-26",
     "patientId": "OP004324/26",
     "patientName": "Abubakari Home Kirienye",
     "medicationName": "Calamine Lotion/L (100mls) -",
@@ -7441,7 +7452,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-677-OP004323-26",
+    "id": "DISP-AUG-678-OP004323-26",
     "patientId": "OP004323/26",
     "patientName": "Dorotea Ikaji Walowe",
     "medicationName": "Ifaas(Ferrous Sulphate 200mg&Folic Acid 400mg) -",
@@ -7452,7 +7463,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-678-OP004323-26",
+    "id": "DISP-AUG-679-OP004323-26",
     "patientId": "OP004323/26",
     "patientName": "Dorotea Ikaji Walowe",
     "medicationName": "Nosic Tabs(Doxylamine+Pyridoxine 10/10mg) -",
@@ -7463,7 +7474,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-679-OP004326-26",
+    "id": "DISP-AUG-680-OP004326-26",
     "patientId": "OP004326/26",
     "patientName": "Eliud Samayu Ngilah",
     "medicationName": "Paracetamol( Paeds )Suppositories-125mg 1",
@@ -7474,7 +7485,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-680-OP004326-26",
+    "id": "DISP-AUG-681-OP004326-26",
     "patientId": "OP004326/26",
     "patientName": "Eliud Samayu Ngilah",
     "medicationName": "Amoxycillin Dispersible Tablets 250mg 1",
@@ -7485,7 +7496,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-681-OP004326-26",
+    "id": "DISP-AUG-682-OP004326-26",
     "patientId": "OP004326/26",
     "patientName": "Eliud Samayu Ngilah",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
@@ -7496,7 +7507,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-682-OP004326-26",
+    "id": "DISP-AUG-683-OP004326-26",
     "patientId": "OP004326/26",
     "patientName": "Eliud Samayu Ngilah",
     "medicationName": "Paracetamol  Susp (Panadol Baby Original -",
@@ -7507,7 +7518,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-683-OP00243049",
+    "id": "DISP-AUG-684-OP00243049",
     "patientId": "OP00243049",
     "patientName": "Kibiru Wangui Nancy",
     "medicationName": "Montebasto(Ebastine 2.5mg+Montelukast Sodium 4mg Tabs) -",
@@ -7518,7 +7529,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-684-OP00243049",
+    "id": "DISP-AUG-685-OP00243049",
     "patientId": "OP00243049",
     "patientName": "Kibiru Wangui Nancy",
     "medicationName": "Philcolin Dm -",
@@ -7529,7 +7540,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-685-OP00243049",
+    "id": "DISP-AUG-686-OP00243049",
     "patientId": "OP00243049",
     "patientName": "Kibiru Wangui Nancy",
     "medicationName": "Etoricoxib 90mg -",
@@ -7540,7 +7551,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-686-OP004332-26",
+    "id": "DISP-AUG-687-OP004332-26",
     "patientId": "OP004332/26",
     "patientName": "Stella Wambui Wachira",
     "medicationName": "Esomeprazole 40mg Nexpro Injection 1",
@@ -7548,23 +7559,23 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "quantity": 1,
     "pricePerUnit": 366,
     "totalCost": 366,
-    "dispenseDate": "2026-08-24"
-  },
-  {
-    "id": "DISP-AUG-687-OP004332-26",
-    "patientId": "OP004332/26",
-    "patientName": "Stella Wambui Wachira",
-    "medicationName": "I.V.Cannular Size 22 1",
-    "dispensedBy": "jimmwangi",
-    "quantity": 1,
-    "pricePerUnit": 17,
-    "totalCost": 17,
     "dispenseDate": "2026-08-24"
   },
   {
     "id": "DISP-AUG-688-OP004332-26",
     "patientId": "OP004332/26",
     "patientName": "Stella Wambui Wachira",
+    "medicationName": "I.V.Cannular Size 22 1",
+    "dispensedBy": "jimmwangi",
+    "quantity": 1,
+    "pricePerUnit": 17,
+    "totalCost": 17,
+    "dispenseDate": "2026-08-24"
+  },
+  {
+    "id": "DISP-AUG-689-OP004332-26",
+    "patientId": "OP004332/26",
+    "patientName": "Stella Wambui Wachira",
     "medicationName": "I.V.Giving Sets 10",
     "dispensedBy": "jimmwangi",
     "quantity": 1,
@@ -7573,7 +7584,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-689-OP004332-26",
+    "id": "DISP-AUG-690-OP004332-26",
     "patientId": "OP004332/26",
     "patientName": "Stella Wambui Wachira",
     "medicationName": "Needles G21 Each 1",
@@ -7584,7 +7595,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-690-OP004332-26",
+    "id": "DISP-AUG-691-OP004332-26",
     "patientId": "OP004332/26",
     "patientName": "Stella Wambui Wachira",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -7595,7 +7606,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-691-OP004332-26",
+    "id": "DISP-AUG-692-OP004332-26",
     "patientId": "OP004332/26",
     "patientName": "Stella Wambui Wachira",
     "medicationName": "Syringe 10ml 1",
@@ -7606,7 +7617,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-692-OP004331-26",
+    "id": "DISP-AUG-693-OP004331-26",
     "patientId": "OP004331/26",
     "patientName": "Christine  Njeri Wachira",
     "medicationName": "Esomeprazole 40mg Nexpro Injection 1",
@@ -7617,7 +7628,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-693-OP004331-26",
+    "id": "DISP-AUG-694-OP004331-26",
     "patientId": "OP004331/26",
     "patientName": "Christine  Njeri Wachira",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -7628,7 +7639,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-694-OP004331-26",
+    "id": "DISP-AUG-695-OP004331-26",
     "patientId": "OP004331/26",
     "patientName": "Christine  Njeri Wachira",
     "medicationName": "I.V.Giving Sets 10",
@@ -7639,7 +7650,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-695-OP004331-26",
+    "id": "DISP-AUG-696-OP004331-26",
     "patientId": "OP004331/26",
     "patientName": "Christine  Njeri Wachira",
     "medicationName": "Needles G21 Each 1",
@@ -7650,7 +7661,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-696-OP004331-26",
+    "id": "DISP-AUG-697-OP004331-26",
     "patientId": "OP004331/26",
     "patientName": "Christine  Njeri Wachira",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -7661,7 +7672,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-697-OP004331-26",
+    "id": "DISP-AUG-698-OP004331-26",
     "patientId": "OP004331/26",
     "patientName": "Christine  Njeri Wachira",
     "medicationName": "Syringe 10ml 1",
@@ -7672,7 +7683,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-698-OP004331-26",
+    "id": "DISP-AUG-699-OP004331-26",
     "patientId": "OP004331/26",
     "patientName": "Christine  Njeri Wachira",
     "medicationName": "Ciprofloxacin Tabs 500mg -",
@@ -7680,23 +7691,23 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "quantity": 10,
     "pricePerUnit": 6,
     "totalCost": 60,
-    "dispenseDate": "2026-08-24"
-  },
-  {
-    "id": "DISP-AUG-699-OP004331-26",
-    "patientId": "OP004331/26",
-    "patientName": "Christine  Njeri Wachira",
-    "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
-    "dispensedBy": "jimmwangi",
-    "quantity": 30,
-    "pricePerUnit": 6,
-    "totalCost": 180,
     "dispenseDate": "2026-08-24"
   },
   {
     "id": "DISP-AUG-700-OP004331-26",
     "patientId": "OP004331/26",
     "patientName": "Christine  Njeri Wachira",
+    "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
+    "dispensedBy": "jimmwangi",
+    "quantity": 30,
+    "pricePerUnit": 6,
+    "totalCost": 180,
+    "dispenseDate": "2026-08-24"
+  },
+  {
+    "id": "DISP-AUG-701-OP004331-26",
+    "patientId": "OP004331/26",
+    "patientName": "Christine  Njeri Wachira",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
     "dispensedBy": "jimmwangi",
     "quantity": 5,
@@ -7705,7 +7716,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-701-OP004331-26",
+    "id": "DISP-AUG-702-OP004331-26",
     "patientId": "OP004331/26",
     "patientName": "Christine  Njeri Wachira",
     "medicationName": "Metoclopramide Hcl  Tabs 10mg 1",
@@ -7716,7 +7727,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-702-OP004331-26",
+    "id": "DISP-AUG-703-OP004331-26",
     "patientId": "OP004331/26",
     "patientName": "Christine  Njeri Wachira",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -7727,7 +7738,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-703-OP004332-26",
+    "id": "DISP-AUG-704-OP004332-26",
     "patientId": "OP004332/26",
     "patientName": "Stella Wambui Wachira",
     "medicationName": "Ciprofloxacin Tabs 500mg -",
@@ -7738,7 +7749,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-704-OP004332-26",
+    "id": "DISP-AUG-705-OP004332-26",
     "patientId": "OP004332/26",
     "patientName": "Stella Wambui Wachira",
     "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
@@ -7749,7 +7760,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-705-OP004332-26",
+    "id": "DISP-AUG-706-OP004332-26",
     "patientId": "OP004332/26",
     "patientName": "Stella Wambui Wachira",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -7760,7 +7771,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-706-OP004332-26",
+    "id": "DISP-AUG-707-OP004332-26",
     "patientId": "OP004332/26",
     "patientName": "Stella Wambui Wachira",
     "medicationName": "Metoclopramide Hcl  Tabs 10mg 1",
@@ -7771,7 +7782,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-707-OP004332-26",
+    "id": "DISP-AUG-708-OP004332-26",
     "patientId": "OP004332/26",
     "patientName": "Stella Wambui Wachira",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -7782,7 +7793,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-24"
   },
   {
-    "id": "DISP-AUG-708-OP00204119",
+    "id": "DISP-AUG-709-OP00204119",
     "patientId": "OP00204119",
     "patientName": "Kararo Mwangi Samuel",
     "medicationName": "H.Pyroli Kit (Pylotrip) -",
@@ -7793,7 +7804,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-709-OP003617-26",
+    "id": "DISP-AUG-710-OP003617-26",
     "patientId": "OP003617/26",
     "patientName": "Caroline Mwende Nyaga",
     "medicationName": "Cefuroxime 500mgtablets 1",
@@ -7804,7 +7815,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-710-OP000135-23",
+    "id": "DISP-AUG-711-OP000135-23",
     "patientId": "OP000135/23",
     "patientName": "Ann Njeri Maina",
     "medicationName": "Albendazole 400mg -",
@@ -7815,7 +7826,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-711-OP000135-23",
+    "id": "DISP-AUG-712-OP000135-23",
     "patientId": "OP000135/23",
     "patientName": "Ann Njeri Maina",
     "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
@@ -7826,7 +7837,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-712-OP000135-23",
+    "id": "DISP-AUG-713-OP000135-23",
     "patientId": "OP000135/23",
     "patientName": "Ann Njeri Maina",
     "medicationName": "Hyoscine N-Butylbromide Tabs10mg -",
@@ -7837,7 +7848,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-713-OP000135-23",
+    "id": "DISP-AUG-714-OP000135-23",
     "patientId": "OP000135/23",
     "patientName": "Ann Njeri Maina",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -7848,7 +7859,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-714-OP00017796",
+    "id": "DISP-AUG-715-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Azithromycin 500mg 1",
@@ -7859,7 +7870,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-715-OP00017796",
+    "id": "DISP-AUG-716-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Cefixime  400mg - Krt -",
@@ -7870,7 +7881,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-716-OP00017796",
+    "id": "DISP-AUG-717-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Ceftriaxone Injection 1gm 1",
@@ -7881,7 +7892,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-717-OP00017796",
+    "id": "DISP-AUG-718-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -7892,7 +7903,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-718-OP00017796",
+    "id": "DISP-AUG-719-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Dexamethasone Tabs .0.5mg -",
@@ -7903,7 +7914,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-719-OP00017796",
+    "id": "DISP-AUG-720-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Ebastine 10mg Tabs -",
@@ -7914,7 +7925,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-720-OP00017796",
+    "id": "DISP-AUG-721-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Hydrocortisone Sodium Succ. Inj 100mg 1",
@@ -7925,7 +7936,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-721-OP00017796",
+    "id": "DISP-AUG-722-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -7936,7 +7947,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-722-OP00017796",
+    "id": "DISP-AUG-723-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Needles  G23 Each 1",
@@ -7947,7 +7958,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-723-OP00017796",
+    "id": "DISP-AUG-724-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -7958,7 +7969,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-724-OP00017796",
+    "id": "DISP-AUG-725-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Salbutamol Nebulizer 2.5mg/2.5ml(Vial) 1",
@@ -7969,7 +7980,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-725-OP00017796",
+    "id": "DISP-AUG-726-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Syringe 10ml 1",
@@ -7980,7 +7991,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-726-OP00017796",
+    "id": "DISP-AUG-727-OP00017796",
     "patientId": "OP00017796",
     "patientName": "Gaituri Wanjiku Eunice",
     "medicationName": "Syringe 5ml 1",
@@ -7991,7 +8002,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-727-OP016753-25",
+    "id": "DISP-AUG-728-OP016753-25",
     "patientId": "OP016753/25",
     "patientName": "Euticus Githinji Njogu",
     "medicationName": "Ceftriaxone Injection 1gm 1",
@@ -8002,7 +8013,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-728-OP016753-25",
+    "id": "DISP-AUG-729-OP016753-25",
     "patientId": "OP016753/25",
     "patientName": "Euticus Githinji Njogu",
     "medicationName": "Esomeprazole 40mg Nexpro Injection 1",
@@ -8013,7 +8024,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-729-OP016753-25",
+    "id": "DISP-AUG-730-OP016753-25",
     "patientId": "OP016753/25",
     "patientName": "Euticus Githinji Njogu",
     "medicationName": "Frusemide Injection 20mg/Ml -",
@@ -8024,7 +8035,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-730-OP016753-25",
+    "id": "DISP-AUG-731-OP016753-25",
     "patientId": "OP016753/25",
     "patientName": "Euticus Githinji Njogu",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -8035,7 +8046,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-731-OP016753-25",
+    "id": "DISP-AUG-732-OP016753-25",
     "patientId": "OP016753/25",
     "patientName": "Euticus Githinji Njogu",
     "medicationName": "Needles  G23 Each 1",
@@ -8046,7 +8057,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-732-OP016753-25",
+    "id": "DISP-AUG-733-OP016753-25",
     "patientId": "OP016753/25",
     "patientName": "Euticus Githinji Njogu",
     "medicationName": "Syringe 10ml 1",
@@ -8057,7 +8068,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-733-OP00230657",
+    "id": "DISP-AUG-734-OP00230657",
     "patientId": "OP00230657",
     "patientName": "Gikingo Wanjiru Catherine",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -8068,7 +8079,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-25"
   },
   {
-    "id": "DISP-AUG-734-OP00070098",
+    "id": "DISP-AUG-735-OP00070098",
     "patientId": "OP00070098",
     "patientName": "Kigamba Muya Muriuki",
     "medicationName": "Carveddilol Tabs 6.25mg -",
@@ -8079,7 +8090,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-26"
   },
   {
-    "id": "DISP-AUG-735-OP00070098",
+    "id": "DISP-AUG-736-OP00070098",
     "patientId": "OP00070098",
     "patientName": "Kigamba Muya Muriuki",
     "medicationName": "Dapagliflozin 10mg Sachets",
@@ -8090,7 +8101,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-26"
   },
   {
-    "id": "DISP-AUG-736-OP00070098",
+    "id": "DISP-AUG-737-OP00070098",
     "patientId": "OP00070098",
     "patientName": "Kigamba Muya Muriuki",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -8101,7 +8112,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-26"
   },
   {
-    "id": "DISP-AUG-737-OP00069698",
+    "id": "DISP-AUG-738-OP00069698",
     "patientId": "OP00069698",
     "patientName": "Muriuki Mbeere Mary",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -8112,7 +8123,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-26"
   },
   {
-    "id": "DISP-AUG-738-OP00069698",
+    "id": "DISP-AUG-739-OP00069698",
     "patientId": "OP00069698",
     "patientName": "Muriuki Mbeere Mary",
     "medicationName": "Nervoplex Tabs -",
@@ -8123,7 +8134,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-26"
   },
   {
-    "id": "DISP-AUG-739-OP00232681",
+    "id": "DISP-AUG-740-OP00232681",
     "patientId": "OP00232681",
     "patientName": "Njuho Wambui Margaret",
     "medicationName": "Atovastatin 20mg -",
@@ -8134,7 +8145,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-26"
   },
   {
-    "id": "DISP-AUG-740-OP00232681",
+    "id": "DISP-AUG-741-OP00232681",
     "patientId": "OP00232681",
     "patientName": "Njuho Wambui Margaret",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -8145,7 +8156,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-26"
   },
   {
-    "id": "DISP-AUG-741-OP004361-26",
+    "id": "DISP-AUG-742-OP004361-26",
     "patientId": "OP004361/26",
     "patientName": "Lydia Wambui Mwangi",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -8156,7 +8167,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-26"
   },
   {
-    "id": "DISP-AUG-742-OP004361-26",
+    "id": "DISP-AUG-743-OP004361-26",
     "patientId": "OP004361/26",
     "patientName": "Lydia Wambui Mwangi",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -8167,7 +8178,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-26"
   },
   {
-    "id": "DISP-AUG-743-OP004361-26",
+    "id": "DISP-AUG-744-OP004361-26",
     "patientId": "OP004361/26",
     "patientName": "Lydia Wambui Mwangi",
     "medicationName": "Hydrochlorothiazide 25 Mg Tablet",
@@ -8178,7 +8189,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-26"
   },
   {
-    "id": "DISP-AUG-744-OP004370-26",
+    "id": "DISP-AUG-745-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "Esomeprazole 40mg Nexpro Injection 1",
@@ -8189,7 +8200,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-745-OP004370-26",
+    "id": "DISP-AUG-746-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -8200,7 +8211,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-746-OP004370-26",
+    "id": "DISP-AUG-747-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "Needles  G23 Each 1",
@@ -8211,7 +8222,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-747-OP004370-26",
+    "id": "DISP-AUG-748-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "Ondansentron 4mg/2ml Inj. 1",
@@ -8222,7 +8233,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-748-OP004370-26",
+    "id": "DISP-AUG-749-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -8233,7 +8244,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-749-OP004370-26",
+    "id": "DISP-AUG-750-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "Syringe 10ml 1",
@@ -8244,7 +8255,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-750-OP00229340",
+    "id": "DISP-AUG-751-OP00229340",
     "patientId": "OP00229340",
     "patientName": "Kingori Njeri Serah",
     "medicationName": "Crepe Bandage 4inch 1",
@@ -8255,7 +8266,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-751-OP00229340",
+    "id": "DISP-AUG-752-OP00229340",
     "patientId": "OP00229340",
     "patientName": "Kingori Njeri Serah",
     "medicationName": "Gauze Roll 1.5 Grams Piece",
@@ -8266,7 +8277,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-752-OP00229340",
+    "id": "DISP-AUG-753-OP00229340",
     "patientId": "OP00229340",
     "patientName": "Kingori Njeri Serah",
     "medicationName": "Needles  G23 Each 1",
@@ -8277,7 +8288,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-753-OP00229340",
+    "id": "DISP-AUG-754-OP00229340",
     "patientId": "OP00229340",
     "patientName": "Kingori Njeri Serah",
     "medicationName": "Surgical Blade Size 23 -",
@@ -8288,7 +8299,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-754-OP00229340",
+    "id": "DISP-AUG-755-OP00229340",
     "patientId": "OP00229340",
     "patientName": "Kingori Njeri Serah",
     "medicationName": "Surgical Gloves Size 7.5 50",
@@ -8299,7 +8310,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-755-OP00229340",
+    "id": "DISP-AUG-756-OP00229340",
     "patientId": "OP00229340",
     "patientName": "Kingori Njeri Serah",
     "medicationName": "Syringe 10ml 1",
@@ -8310,7 +8321,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-756-OP00229340",
+    "id": "DISP-AUG-757-OP00229340",
     "patientId": "OP00229340",
     "patientName": "Kingori Njeri Serah",
     "medicationName": "Vaseline Gauzes(Sterlile)Dressing Pad -",
@@ -8321,7 +8332,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-757-OP00161968",
+    "id": "DISP-AUG-758-OP00161968",
     "patientId": "OP00161968",
     "patientName": "Mwai Mwangi Danson",
     "medicationName": "Azithromycin 500mg 1",
@@ -8332,7 +8343,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-758-OP00161968",
+    "id": "DISP-AUG-759-OP00161968",
     "patientId": "OP00161968",
     "patientName": "Mwai Mwangi Danson",
     "medicationName": "Cetrizine Dihydrochloride Tabs 10mg -",
@@ -8343,7 +8354,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-759-OP004370-26",
+    "id": "DISP-AUG-760-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "Bisacodyll Tabs 5mg -",
@@ -8354,7 +8365,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-760-OP004370-26",
+    "id": "DISP-AUG-761-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "Domperidone 10mg -",
@@ -8365,7 +8376,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-761-OP004370-26",
+    "id": "DISP-AUG-762-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "Hyoscine N-Butylbromide Tabs10mg -",
@@ -8376,7 +8387,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-762-OP004370-26",
+    "id": "DISP-AUG-763-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -8387,7 +8398,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-763-OP004370-26",
+    "id": "DISP-AUG-764-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -8398,7 +8409,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-764-OP00067694",
+    "id": "DISP-AUG-765-OP00067694",
     "patientId": "OP00067694",
     "patientName": "Mwangi(Mukangu) Lydiah Nyambura",
     "medicationName": "Hydrochlorothiazide 25 Mg Tablet",
@@ -8409,7 +8420,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-765-OP00245595",
+    "id": "DISP-AUG-766-OP00245595",
     "patientId": "OP00245595",
     "patientName": "Gichohi Wachira Marcelo",
     "medicationName": "Amoxycillin Dispersible Tablets 250mg 1",
@@ -8420,21 +8431,10 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-766-OP00245595",
+    "id": "DISP-AUG-767-OP00245595",
     "patientId": "OP00245595",
     "patientName": "Gichohi Wachira Marcelo",
     "medicationName": "Cetrizine 5mg Syrup 60ml -",
-    "dispensedBy": "ekabura",
-    "quantity": 1,
-    "pricePerUnit": 50,
-    "totalCost": 50,
-    "dispenseDate": "2026-08-27"
-  },
-  {
-    "id": "DISP-AUG-767-OP004379-26",
-    "patientId": "OP004379/26",
-    "patientName": "Felix Matimo Nyambura",
-    "medicationName": "Diclofenac Gel Ointment 1",
     "dispensedBy": "ekabura",
     "quantity": 1,
     "pricePerUnit": 50,
@@ -8445,6 +8445,17 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "id": "DISP-AUG-768-OP004379-26",
     "patientId": "OP004379/26",
     "patientName": "Felix Matimo Nyambura",
+    "medicationName": "Diclofenac Gel Ointment 1",
+    "dispensedBy": "ekabura",
+    "quantity": 1,
+    "pricePerUnit": 50,
+    "totalCost": 50,
+    "dispenseDate": "2026-08-27"
+  },
+  {
+    "id": "DISP-AUG-769-OP004379-26",
+    "patientId": "OP004379/26",
+    "patientName": "Felix Matimo Nyambura",
     "medicationName": "Ibuprofen Tablets 400mg -",
     "dispensedBy": "ekabura",
     "quantity": 5,
@@ -8453,7 +8464,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-769-OP004380-26",
+    "id": "DISP-AUG-770-OP004380-26",
     "patientId": "OP004380/26",
     "patientName": "Yeisel Yusuf Mohamed",
     "medicationName": "Antacid (Nilacid) -",
@@ -8464,7 +8475,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-770-OP004380-26",
+    "id": "DISP-AUG-771-OP004380-26",
     "patientId": "OP004380/26",
     "patientName": "Yeisel Yusuf Mohamed",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -8475,7 +8486,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-771-OP00003919",
+    "id": "DISP-AUG-772-OP00003919",
     "patientId": "OP00003919",
     "patientName": "Mukunya Wambui Irene",
     "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
@@ -8486,7 +8497,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-772-OP00003919",
+    "id": "DISP-AUG-773-OP00003919",
     "patientId": "OP00003919",
     "patientName": "Mukunya Wambui Irene",
     "medicationName": "Cough Exp (Tripacoff) -",
@@ -8497,7 +8508,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-773-OP00003919",
+    "id": "DISP-AUG-774-OP00003919",
     "patientId": "OP00003919",
     "patientName": "Mukunya Wambui Irene",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -8508,7 +8519,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-774-OP004390-26",
+    "id": "DISP-AUG-775-OP004390-26",
     "patientId": "OP004390/26",
     "patientName": "Mary Nyabuto Nyanchama",
     "medicationName": "Ciprofloxacin Tabs 500mg -",
@@ -8519,7 +8530,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-775-OP004390-26",
+    "id": "DISP-AUG-776-OP004390-26",
     "patientId": "OP004390/26",
     "patientName": "Mary Nyabuto Nyanchama",
     "medicationName": "Fluconazole Caps 200 Mg 1",
@@ -8530,7 +8541,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-27"
   },
   {
-    "id": "DISP-AUG-776-OP004370-26",
+    "id": "DISP-AUG-777-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
@@ -8541,7 +8552,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-777-OP004370-26",
+    "id": "DISP-AUG-778-OP004370-26",
     "patientId": "OP004370/26",
     "patientName": "David Mworia Ncebere",
     "medicationName": "Meloxicam  7.5mg 1",
@@ -8552,7 +8563,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-778-OP00002711",
+    "id": "DISP-AUG-779-OP00002711",
     "patientId": "OP00002711",
     "patientName": "Mwai Wangui Mary",
     "medicationName": "Amlodipine 5 Mg Tabs 1",
@@ -8563,7 +8574,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-779-OP00002711",
+    "id": "DISP-AUG-780-OP00002711",
     "patientId": "OP00002711",
     "patientName": "Mwai Wangui Mary",
     "medicationName": "Atenolol Tabs 50mg 1",
@@ -8574,7 +8585,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-780-OP00002711",
+    "id": "DISP-AUG-781-OP00002711",
     "patientId": "OP00002711",
     "patientName": "Mwai Wangui Mary",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -8585,7 +8596,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-781-OP00002711",
+    "id": "DISP-AUG-782-OP00002711",
     "patientId": "OP00002711",
     "patientName": "Mwai Wangui Mary",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -8596,7 +8607,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-782-OP00002711",
+    "id": "DISP-AUG-783-OP00002711",
     "patientId": "OP00002711",
     "patientName": "Mwai Wangui Mary",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -8607,7 +8618,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-783-OP00002711",
+    "id": "DISP-AUG-784-OP00002711",
     "patientId": "OP00002711",
     "patientName": "Mwai Wangui Mary",
     "medicationName": "Meloxicam  7.5mg 1",
@@ -8618,7 +8629,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-784-OP004228-23",
+    "id": "DISP-AUG-785-OP004228-23",
     "patientId": "OP004228/23",
     "patientName": "Agnes Ngima Wahome",
     "medicationName": "Carveddilol Tabs 6.25mg -",
@@ -8629,7 +8640,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-785-OP004228-23",
+    "id": "DISP-AUG-786-OP004228-23",
     "patientId": "OP004228/23",
     "patientName": "Agnes Ngima Wahome",
     "medicationName": "Enalapril Tabs 5mg -",
@@ -8640,7 +8651,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-786-OP004228-23",
+    "id": "DISP-AUG-787-OP004228-23",
     "patientId": "OP004228/23",
     "patientName": "Agnes Ngima Wahome",
     "medicationName": "Meloxicam  7.5mg 1",
@@ -8651,7 +8662,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-787-OP004228-23",
+    "id": "DISP-AUG-788-OP004228-23",
     "patientId": "OP004228/23",
     "patientName": "Agnes Ngima Wahome",
     "medicationName": "Spironolactone Tabs 25mg -",
@@ -8662,7 +8673,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-788-OP018839-25",
+    "id": "DISP-AUG-789-OP018839-25",
     "patientId": "OP018839/25",
     "patientName": "Felista Mumbi Muthoni",
     "medicationName": "Folic Acid Tabs 5mg 1",
@@ -8673,7 +8684,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-789-OP018839-25",
+    "id": "DISP-AUG-790-OP018839-25",
     "patientId": "OP018839/25",
     "patientName": "Felista Mumbi Muthoni",
     "medicationName": "Meloxicam  7.5mg 1",
@@ -8684,7 +8695,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-790-OP018839-25",
+    "id": "DISP-AUG-791-OP018839-25",
     "patientId": "OP018839/25",
     "patientName": "Felista Mumbi Muthoni",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -8695,7 +8706,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-791-OP018839-25",
+    "id": "DISP-AUG-792-OP018839-25",
     "patientId": "OP018839/25",
     "patientName": "Felista Mumbi Muthoni",
     "medicationName": "Prednisolone 5mg (Zain) Blue 100s 1",
@@ -8706,7 +8717,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-792-OP00217533",
+    "id": "DISP-AUG-793-OP00217533",
     "patientId": "OP00217533",
     "patientName": "Marigi Kanono Daniel",
     "medicationName": "Carvedilol 12.5mgs -",
@@ -8717,7 +8728,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-793-OP00217533",
+    "id": "DISP-AUG-794-OP00217533",
     "patientId": "OP00217533",
     "patientName": "Marigi Kanono Daniel",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -8728,7 +8739,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-794-OP00217533",
+    "id": "DISP-AUG-795-OP00217533",
     "patientId": "OP00217533",
     "patientName": "Marigi Kanono Daniel",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -8739,7 +8750,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-795-OP000963-26",
+    "id": "DISP-AUG-796-OP000963-26",
     "patientId": "OP000963/26",
     "patientName": "Margaret Nyawira  Wamai",
     "medicationName": "Amlodipine 5 Mg Tabs 1",
@@ -8750,7 +8761,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-796-OP000963-26",
+    "id": "DISP-AUG-797-OP000963-26",
     "patientId": "OP000963/26",
     "patientName": "Margaret Nyawira  Wamai",
     "medicationName": "Carveddilol Tabs 6.25mg -",
@@ -8761,7 +8772,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-797-OP000963-26",
+    "id": "DISP-AUG-798-OP000963-26",
     "patientId": "OP000963/26",
     "patientName": "Margaret Nyawira  Wamai",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -8772,7 +8783,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-798-OP000963-26",
+    "id": "DISP-AUG-799-OP000963-26",
     "patientId": "OP000963/26",
     "patientName": "Margaret Nyawira  Wamai",
     "medicationName": "Spironolactone Tabs 25mg -",
@@ -8783,7 +8794,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-799-OP001680-23",
+    "id": "DISP-AUG-800-OP001680-23",
     "patientId": "OP001680/23",
     "patientName": "Margaret Gacheke Njogu",
     "medicationName": "Atovastatin 20mg -",
@@ -8794,7 +8805,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-800-OP001680-23",
+    "id": "DISP-AUG-801-OP001680-23",
     "patientId": "OP001680/23",
     "patientName": "Margaret Gacheke Njogu",
     "medicationName": "Carveddilol Tabs 6.25mg -",
@@ -8805,7 +8816,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-801-OP001680-23",
+    "id": "DISP-AUG-802-OP001680-23",
     "patientId": "OP001680/23",
     "patientName": "Margaret Gacheke Njogu",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -8816,7 +8827,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-802-OP001680-23",
+    "id": "DISP-AUG-803-OP001680-23",
     "patientId": "OP001680/23",
     "patientName": "Margaret Gacheke Njogu",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -8827,7 +8838,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-803-OP001680-23",
+    "id": "DISP-AUG-804-OP001680-23",
     "patientId": "OP001680/23",
     "patientName": "Margaret Gacheke Njogu",
     "medicationName": "Losartan Potassium  50mg Tabs 1",
@@ -8838,7 +8849,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-804-OP001680-23",
+    "id": "DISP-AUG-805-OP001680-23",
     "patientId": "OP001680/23",
     "patientName": "Margaret Gacheke Njogu",
     "medicationName": "Meloxicam  7.5mg 1",
@@ -8849,7 +8860,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-805-OP001680-23",
+    "id": "DISP-AUG-806-OP001680-23",
     "patientId": "OP001680/23",
     "patientName": "Margaret Gacheke Njogu",
     "medicationName": "Spironolactone Tabs 25mg -",
@@ -8860,7 +8871,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-806-OP001320-26",
+    "id": "DISP-AUG-807-OP001320-26",
     "patientId": "OP001320/26",
     "patientName": "Godffrey Wamai Kahuthia",
     "medicationName": "Carveddilol Tabs 6.25mg -",
@@ -8871,7 +8882,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-807-OP001320-26",
+    "id": "DISP-AUG-808-OP001320-26",
     "patientId": "OP001320/26",
     "patientName": "Godffrey Wamai Kahuthia",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -8882,21 +8893,10 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-808-OP001320-26",
-    "patientId": "OP001320/26",
-    "patientName": "Godffrey Wamai Kahuthia",
-    "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
-    "dispensedBy": "drjohn",
-    "quantity": 30,
-    "pricePerUnit": 5,
-    "totalCost": 150,
-    "dispenseDate": "2026-08-28"
-  },
-  {
     "id": "DISP-AUG-809-OP001320-26",
     "patientId": "OP001320/26",
     "patientName": "Godffrey Wamai Kahuthia",
-    "medicationName": "Meloxicam  7.5mg 1",
+    "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
     "dispensedBy": "drjohn",
     "quantity": 30,
     "pricePerUnit": 5,
@@ -8907,6 +8907,17 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "id": "DISP-AUG-810-OP001320-26",
     "patientId": "OP001320/26",
     "patientName": "Godffrey Wamai Kahuthia",
+    "medicationName": "Meloxicam  7.5mg 1",
+    "dispensedBy": "drjohn",
+    "quantity": 30,
+    "pricePerUnit": 5,
+    "totalCost": 150,
+    "dispenseDate": "2026-08-28"
+  },
+  {
+    "id": "DISP-AUG-811-OP001320-26",
+    "patientId": "OP001320/26",
+    "patientName": "Godffrey Wamai Kahuthia",
     "medicationName": "Spironolactone Tabs 25mg -",
     "dispensedBy": "drjohn",
     "quantity": 30,
@@ -8915,7 +8926,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-811-OP004405-26",
+    "id": "DISP-AUG-812-OP004405-26",
     "patientId": "OP004405/26",
     "patientName": "Edwin Kariuki Mwangi",
     "medicationName": "Flucloxacillin 250mg Capsules -",
@@ -8926,7 +8937,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-812-OP004405-26",
+    "id": "DISP-AUG-813-OP004405-26",
     "patientId": "OP004405/26",
     "patientName": "Edwin Kariuki Mwangi",
     "medicationName": "Gauze Roll 1.5 Grams Piece",
@@ -8937,7 +8948,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-813-OP004405-26",
+    "id": "DISP-AUG-814-OP004405-26",
     "patientId": "OP004405/26",
     "patientName": "Edwin Kariuki Mwangi",
     "medicationName": "Meloxicam  7.5mg 1",
@@ -8948,7 +8959,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-814-OP004405-26",
+    "id": "DISP-AUG-815-OP004405-26",
     "patientId": "OP004405/26",
     "patientName": "Edwin Kariuki Mwangi",
     "medicationName": "Opsite Dressing  6.5*5.5 -",
@@ -8959,7 +8970,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-815-OP004405-26",
+    "id": "DISP-AUG-816-OP004405-26",
     "patientId": "OP004405/26",
     "patientName": "Edwin Kariuki Mwangi",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -8970,7 +8981,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-816-OP000130-26",
+    "id": "DISP-AUG-817-OP000130-26",
     "patientId": "OP000130/26",
     "patientName": "Grace Wanjugu Munyua",
     "medicationName": "Amlodipine 5 Mg Tabs 1",
@@ -8981,7 +8992,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-817-OP000130-26",
+    "id": "DISP-AUG-818-OP000130-26",
     "patientId": "OP000130/26",
     "patientName": "Grace Wanjugu Munyua",
     "medicationName": "Carvedilol 12.5mgs -",
@@ -8992,7 +9003,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-818-OP000130-26",
+    "id": "DISP-AUG-819-OP000130-26",
     "patientId": "OP000130/26",
     "patientName": "Grace Wanjugu Munyua",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -9003,7 +9014,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-819-OP000130-26",
+    "id": "DISP-AUG-820-OP000130-26",
     "patientId": "OP000130/26",
     "patientName": "Grace Wanjugu Munyua",
     "medicationName": "Spironolactone Tabs 25mg -",
@@ -9014,7 +9025,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-820-OP002980-23",
+    "id": "DISP-AUG-821-OP002980-23",
     "patientId": "OP002980/23",
     "patientName": "Rev Peterson Mwangi  Maina",
     "medicationName": "Amlodipine 10 Mg 28",
@@ -9025,7 +9036,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-821-OP002980-23",
+    "id": "DISP-AUG-822-OP002980-23",
     "patientId": "OP002980/23",
     "patientName": "Rev Peterson Mwangi  Maina",
     "medicationName": "Carveddilol Tabs 6.25mg -",
@@ -9036,7 +9047,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-822-OP002980-23",
+    "id": "DISP-AUG-823-OP002980-23",
     "patientId": "OP002980/23",
     "patientName": "Rev Peterson Mwangi  Maina",
     "medicationName": "Enalapril Tabs 5mg -",
@@ -9047,7 +9058,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-823-OP002980-23",
+    "id": "DISP-AUG-824-OP002980-23",
     "patientId": "OP002980/23",
     "patientName": "Rev Peterson Mwangi  Maina",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -9058,7 +9069,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-824-OP002980-23",
+    "id": "DISP-AUG-825-OP002980-23",
     "patientId": "OP002980/23",
     "patientName": "Rev Peterson Mwangi  Maina",
     "medicationName": "Spironolactone Tabs 25mg -",
@@ -9069,7 +9080,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-825-OP001760-23",
+    "id": "DISP-AUG-826-OP001760-23",
     "patientId": "OP001760/23",
     "patientName": "Jane Wangui  Mwangi",
     "medicationName": "Losartan Potassium  50mg Tabs 1",
@@ -9080,7 +9091,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-826-OP001760-23",
+    "id": "DISP-AUG-827-OP001760-23",
     "patientId": "OP001760/23",
     "patientName": "Jane Wangui  Mwangi",
     "medicationName": "Nifedipine Tabs 20mg -",
@@ -9091,7 +9102,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-827-OP019175-25",
+    "id": "DISP-AUG-828-OP019175-25",
     "patientId": "OP019175/25",
     "patientName": "Justus Mwangi Kihara",
     "medicationName": "Amlodipine 10 Mg 28",
@@ -9102,21 +9113,10 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-828-OP019175-25",
-    "patientId": "OP019175/25",
-    "patientName": "Justus Mwangi Kihara",
-    "medicationName": "Carveddilol Tabs 6.25mg -",
-    "dispensedBy": "jimmwangi",
-    "quantity": 60,
-    "pricePerUnit": 5,
-    "totalCost": 300,
-    "dispenseDate": "2026-08-28"
-  },
-  {
     "id": "DISP-AUG-829-OP019175-25",
     "patientId": "OP019175/25",
     "patientName": "Justus Mwangi Kihara",
-    "medicationName": "Losartan Potassium  50mg Tabs 1",
+    "medicationName": "Carveddilol Tabs 6.25mg -",
     "dispensedBy": "jimmwangi",
     "quantity": 60,
     "pricePerUnit": 5,
@@ -9127,6 +9127,17 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "id": "DISP-AUG-830-OP019175-25",
     "patientId": "OP019175/25",
     "patientName": "Justus Mwangi Kihara",
+    "medicationName": "Losartan Potassium  50mg Tabs 1",
+    "dispensedBy": "jimmwangi",
+    "quantity": 60,
+    "pricePerUnit": 5,
+    "totalCost": 300,
+    "dispenseDate": "2026-08-28"
+  },
+  {
+    "id": "DISP-AUG-831-OP019175-25",
+    "patientId": "OP019175/25",
+    "patientName": "Justus Mwangi Kihara",
     "medicationName": "Spironolactone Tabs 25mg -",
     "dispensedBy": "jimmwangi",
     "quantity": 30,
@@ -9135,7 +9146,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-831-OP00250159",
+    "id": "DISP-AUG-832-OP00250159",
     "patientId": "OP00250159",
     "patientName": "Githui Kagema Aesop",
     "medicationName": "Clindamicin Capsule (300mg) Dalacin C 1",
@@ -9146,7 +9157,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-832-OP00250159",
+    "id": "DISP-AUG-833-OP00250159",
     "patientId": "OP00250159",
     "patientName": "Githui Kagema Aesop",
     "medicationName": "Gauze Roll 1.5 Grams Piece",
@@ -9157,7 +9168,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-833-OP00250159",
+    "id": "DISP-AUG-834-OP00250159",
     "patientId": "OP00250159",
     "patientName": "Githui Kagema Aesop",
     "medicationName": "Normalsaline 0.9%/500mls 1",
@@ -9168,7 +9179,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-834-OP00250159",
+    "id": "DISP-AUG-835-OP00250159",
     "patientId": "OP00250159",
     "patientName": "Githui Kagema Aesop",
     "medicationName": "Vaseline Gauzes(Sterlile)Dressing Pad -",
@@ -9179,7 +9190,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-835-OP00250159",
+    "id": "DISP-AUG-836-OP00250159",
     "patientId": "OP00250159",
     "patientName": "Githui Kagema Aesop",
     "medicationName": "Etorixocib 60mg And Paracetamol325mg Tabs -",
@@ -9190,21 +9201,10 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-836-OP00027964",
-    "patientId": "OP00027964",
-    "patientName": ". Muraguri Njamwea",
-    "medicationName": "Atovastatin 20mg -",
-    "dispensedBy": "drjohn",
-    "quantity": 30,
-    "pricePerUnit": 8,
-    "totalCost": 240,
-    "dispenseDate": "2026-08-28"
-  },
-  {
     "id": "DISP-AUG-837-OP00027964",
     "patientId": "OP00027964",
     "patientName": ". Muraguri Njamwea",
-    "medicationName": "Carvedilol 12.5mgs -",
+    "medicationName": "Atovastatin 20mg -",
     "dispensedBy": "drjohn",
     "quantity": 30,
     "pricePerUnit": 8,
@@ -9215,6 +9215,17 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "id": "DISP-AUG-838-OP00027964",
     "patientId": "OP00027964",
     "patientName": ". Muraguri Njamwea",
+    "medicationName": "Carvedilol 12.5mgs -",
+    "dispensedBy": "drjohn",
+    "quantity": 30,
+    "pricePerUnit": 8,
+    "totalCost": 240,
+    "dispenseDate": "2026-08-28"
+  },
+  {
+    "id": "DISP-AUG-839-OP00027964",
+    "patientId": "OP00027964",
+    "patientName": ". Muraguri Njamwea",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
     "dispensedBy": "drjohn",
     "quantity": 30,
@@ -9223,7 +9234,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-839-OP00027964",
+    "id": "DISP-AUG-840-OP00027964",
     "patientId": "OP00027964",
     "patientName": ". Muraguri Njamwea",
     "medicationName": "Metformin 500mg+Glibenclamide Tabs 5mg -",
@@ -9234,7 +9245,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-840-OP00027964",
+    "id": "DISP-AUG-841-OP00027964",
     "patientId": "OP00027964",
     "patientName": ". Muraguri Njamwea",
     "medicationName": "Bisacodyll Tabs 5mg -",
@@ -9245,7 +9256,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-841-OP00250159",
+    "id": "DISP-AUG-842-OP00250159",
     "patientId": "OP00250159",
     "patientName": "Githui Kagema Aesop",
     "medicationName": "Surgical Gloves Size 8.0 -",
@@ -9256,7 +9267,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-842-OP002834-26",
+    "id": "DISP-AUG-843-OP002834-26",
     "patientId": "OP002834/26",
     "patientName": "Margaret Wanjiru Muriithi",
     "medicationName": "Myospaz (Paracetamol 500/Chlorzo250mg) Tabs -",
@@ -9267,7 +9278,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-843-OP016901-25",
+    "id": "DISP-AUG-844-OP016901-25",
     "patientId": "OP016901/25",
     "patientName": "Lucy Wambui Karanja",
     "medicationName": "Esomeprazole 20mg -",
@@ -9278,7 +9289,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-844-OP001723-26",
+    "id": "DISP-AUG-845-OP001723-26",
     "patientId": "OP001723/26",
     "patientName": "Teresio Njamumo Benson",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -9289,7 +9300,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-845-OP001723-26",
+    "id": "DISP-AUG-846-OP001723-26",
     "patientId": "OP001723/26",
     "patientName": "Teresio Njamumo Benson",
     "medicationName": "Montelukast  (Myteka) 10mg  1",
@@ -9300,7 +9311,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-846-OP001723-26",
+    "id": "DISP-AUG-847-OP001723-26",
     "patientId": "OP001723/26",
     "patientName": "Teresio Njamumo Benson",
     "medicationName": "Spironolactone Tabs 25mg -",
@@ -9311,7 +9322,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-847-OP004408-26",
+    "id": "DISP-AUG-848-OP004408-26",
     "patientId": "OP004408/26",
     "patientName": "Ephantus Maina Mariga",
     "medicationName": "Cetrizine Dihydrochloride Tabs 10mg -",
@@ -9322,7 +9333,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-848-OP004408-26",
+    "id": "DISP-AUG-849-OP004408-26",
     "patientId": "OP004408/26",
     "patientName": "Ephantus Maina Mariga",
     "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
@@ -9333,7 +9344,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-849-OP004408-26",
+    "id": "DISP-AUG-850-OP004408-26",
     "patientId": "OP004408/26",
     "patientName": "Ephantus Maina Mariga",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -9344,7 +9355,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-850-OP004408-26",
+    "id": "DISP-AUG-851-OP004408-26",
     "patientId": "OP004408/26",
     "patientName": "Ephantus Maina Mariga",
     "medicationName": "Metoclopramide Hcl  Tabs 10mg 1",
@@ -9355,7 +9366,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-851-OP004408-26",
+    "id": "DISP-AUG-852-OP004408-26",
     "patientId": "OP004408/26",
     "patientName": "Ephantus Maina Mariga",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -9366,7 +9377,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-852-OP001814-23",
+    "id": "DISP-AUG-853-OP001814-23",
     "patientId": "OP001814/23",
     "patientName": "Simon Mwangi Warui",
     "medicationName": "Bisoprolol Fumarate Tabs 5mg -",
@@ -9377,7 +9388,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-853-OP001814-23",
+    "id": "DISP-AUG-854-OP001814-23",
     "patientId": "OP001814/23",
     "patientName": "Simon Mwangi Warui",
     "medicationName": "Gliclazide 80mg  Sachets",
@@ -9388,7 +9399,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-854-OP001814-23",
+    "id": "DISP-AUG-855-OP001814-23",
     "patientId": "OP001814/23",
     "patientName": "Simon Mwangi Warui",
     "medicationName": "Metformin  850 Mg 1",
@@ -9399,7 +9410,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-855-OP001814-23",
+    "id": "DISP-AUG-856-OP001814-23",
     "patientId": "OP001814/23",
     "patientName": "Simon Mwangi Warui",
     "medicationName": "Telmisartan 80 Mg 1",
@@ -9410,7 +9421,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-856-OP004211-26",
+    "id": "DISP-AUG-857-OP004211-26",
     "patientId": "OP004211/26",
     "patientName": "Margaret Muthoni Wachiuri",
     "medicationName": "Etoricoxib 90mg -",
@@ -9421,7 +9432,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-857-OP018697-25",
+    "id": "DISP-AUG-858-OP018697-25",
     "patientId": "OP018697/25",
     "patientName": "Joseph Kibe Kabugi",
     "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
@@ -9432,7 +9443,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-858-OP018697-25",
+    "id": "DISP-AUG-859-OP018697-25",
     "patientId": "OP018697/25",
     "patientName": "Joseph Kibe Kabugi",
     "medicationName": "Ebastine 10mg Tabs -",
@@ -9443,7 +9454,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-859-OP018697-25",
+    "id": "DISP-AUG-860-OP018697-25",
     "patientId": "OP018697/25",
     "patientName": "Joseph Kibe Kabugi",
     "medicationName": "Meloxicam  7.5mg 1",
@@ -9454,7 +9465,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-860-OP003612-26",
+    "id": "DISP-AUG-861-OP003612-26",
     "patientId": "OP003612/26",
     "patientName": "Hannah Wairimu Mwangi",
     "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
@@ -9465,7 +9476,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-861-OP003612-26",
+    "id": "DISP-AUG-862-OP003612-26",
     "patientId": "OP003612/26",
     "patientName": "Hannah Wairimu Mwangi",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -9476,7 +9487,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-862-OP004414-26",
+    "id": "DISP-AUG-863-OP004414-26",
     "patientId": "OP004414/26",
     "patientName": "Mary Muthoni Thiong'o",
     "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
@@ -9487,7 +9498,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-863-OP004414-26",
+    "id": "DISP-AUG-864-OP004414-26",
     "patientId": "OP004414/26",
     "patientName": "Mary Muthoni Thiong'o",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -9498,7 +9509,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-864-OP004414-26",
+    "id": "DISP-AUG-865-OP004414-26",
     "patientId": "OP004414/26",
     "patientName": "Mary Muthoni Thiong'o",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -9509,7 +9520,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-865-OP00057995",
+    "id": "DISP-AUG-866-OP00057995",
     "patientId": "OP00057995",
     "patientName": "Mwai Mukami Virginia",
     "medicationName": "Amlodipine 5 Mg Tabs 1",
@@ -9520,7 +9531,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-866-OP00057995",
+    "id": "DISP-AUG-867-OP00057995",
     "patientId": "OP00057995",
     "patientName": "Mwai Mukami Virginia",
     "medicationName": "Atenolol Tabs 50mg 1",
@@ -9531,7 +9542,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-867-OP00057995",
+    "id": "DISP-AUG-868-OP00057995",
     "patientId": "OP00057995",
     "patientName": "Mwai Mukami Virginia",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -9542,7 +9553,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-868-OP00057995",
+    "id": "DISP-AUG-869-OP00057995",
     "patientId": "OP00057995",
     "patientName": "Mwai Mukami Virginia",
     "medicationName": "Losartan 50mg  Hctz 12.5mg 28",
@@ -9553,7 +9564,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-869-OP00057995",
+    "id": "DISP-AUG-870-OP00057995",
     "patientId": "OP00057995",
     "patientName": "Mwai Mukami Virginia",
     "medicationName": "Spironolactone Tabs 25mg -",
@@ -9564,7 +9575,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-870-OP004243-23",
+    "id": "DISP-AUG-871-OP004243-23",
     "patientId": "OP004243/23",
     "patientName": "Peter Mwangi Muriithi",
     "medicationName": "Amlodipine 5 Mg Tabs 1",
@@ -9575,7 +9586,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-871-OP004243-23",
+    "id": "DISP-AUG-872-OP004243-23",
     "patientId": "OP004243/23",
     "patientName": "Peter Mwangi Muriithi",
     "medicationName": "Carveddilol Tabs 6.25mg -",
@@ -9586,7 +9597,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-872-OP004243-23",
+    "id": "DISP-AUG-873-OP004243-23",
     "patientId": "OP004243/23",
     "patientName": "Peter Mwangi Muriithi",
     "medicationName": "Enalapril Tabs 5mg -",
@@ -9597,7 +9608,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-873-OP004243-23",
+    "id": "DISP-AUG-874-OP004243-23",
     "patientId": "OP004243/23",
     "patientName": "Peter Mwangi Muriithi",
     "medicationName": "Losartan Potassium  50mg Tabs 1",
@@ -9608,7 +9619,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-874-OP004243-23",
+    "id": "DISP-AUG-875-OP004243-23",
     "patientId": "OP004243/23",
     "patientName": "Peter Mwangi Muriithi",
     "medicationName": "Spironolactone Tabs 25mg -",
@@ -9619,7 +9630,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-28"
   },
   {
-    "id": "DISP-AUG-875-OP018697-25",
+    "id": "DISP-AUG-876-OP018697-25",
     "patientId": "OP018697/25",
     "patientName": "Joseph Kibe Kabugi",
     "medicationName": "Nosic Tabs(Doxylamine+Pyridoxine 10/10mg) -",
@@ -9630,7 +9641,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-876-OP018697-25",
+    "id": "DISP-AUG-877-OP018697-25",
     "patientId": "OP018697/25",
     "patientName": "Joseph Kibe Kabugi",
     "medicationName": "Omeprazole  Caps 20mg 1",
@@ -9641,7 +9652,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-877-OP018697-25",
+    "id": "DISP-AUG-878-OP018697-25",
     "patientId": "OP018697/25",
     "patientName": "Joseph Kibe Kabugi",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -9652,7 +9663,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-878-OP018697-25",
+    "id": "DISP-AUG-879-OP018697-25",
     "patientId": "OP018697/25",
     "patientName": "Joseph Kibe Kabugi",
     "medicationName": "Ifaas(Ferrous Sulphate 200mg&Folic Acid 400mg) -",
@@ -9663,7 +9674,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-879-OP00243049",
+    "id": "DISP-AUG-880-OP00243049",
     "patientId": "OP00243049",
     "patientName": "Kibiru Wangui Nancy",
     "medicationName": "Cough  Expectorant(Ascoril) (100ml) 1",
@@ -9674,7 +9685,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-880-OP00243049",
+    "id": "DISP-AUG-881-OP00243049",
     "patientId": "OP00243049",
     "patientName": "Kibiru Wangui Nancy",
     "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
@@ -9685,7 +9696,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-881-OP00243049",
+    "id": "DISP-AUG-882-OP00243049",
     "patientId": "OP00243049",
     "patientName": "Kibiru Wangui Nancy",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -9696,7 +9707,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-882-OP00243049",
+    "id": "DISP-AUG-883-OP00243049",
     "patientId": "OP00243049",
     "patientName": "Kibiru Wangui Nancy",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -9707,7 +9718,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-883-OP00243049",
+    "id": "DISP-AUG-884-OP00243049",
     "patientId": "OP00243049",
     "patientName": "Kibiru Wangui Nancy",
     "medicationName": "Prednisolone 5mg (Zain) Blue 100s 1",
@@ -9718,7 +9729,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-884-OP003603-26",
+    "id": "DISP-AUG-885-OP003603-26",
     "patientId": "OP003603/26",
     "patientName": "Eshter Wanjiru Gathimba",
     "medicationName": "Gauze Roll 1.5 Grams Piece",
@@ -9729,7 +9740,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-885-OP003603-26",
+    "id": "DISP-AUG-886-OP003603-26",
     "patientId": "OP003603/26",
     "patientName": "Eshter Wanjiru Gathimba",
     "medicationName": "Vaseline Gauzes(Sterlile)Dressing Pad -",
@@ -9740,7 +9751,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-886-OP00250465",
+    "id": "DISP-AUG-887-OP00250465",
     "patientId": "OP00250465",
     "patientName": "Miano Muriu Shadrack",
     "medicationName": "Gauze Roll 1.5 Grams Piece",
@@ -9751,7 +9762,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-887-OP00250465",
+    "id": "DISP-AUG-888-OP00250465",
     "patientId": "OP00250465",
     "patientName": "Miano Muriu Shadrack",
     "medicationName": "Vaseline Gauzes(Sterlile)Dressing Pad -",
@@ -9762,7 +9773,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-888-OP004419-26",
+    "id": "DISP-AUG-889-OP004419-26",
     "patientId": "OP004419/26",
     "patientName": "Monicah Wakarima Maina",
     "medicationName": "Etoricoxib 90mg -",
@@ -9773,7 +9784,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-30"
   },
   {
-    "id": "DISP-AUG-889-OP004419-26",
+    "id": "DISP-AUG-890-OP004419-26",
     "patientId": "OP004419/26",
     "patientName": "Monicah Wakarima Maina",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -9784,7 +9795,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-30"
   },
   {
-    "id": "DISP-AUG-890-OP004419-26",
+    "id": "DISP-AUG-891-OP004419-26",
     "patientId": "OP004419/26",
     "patientName": "Monicah Wakarima Maina",
     "medicationName": "Diclofenac Gel Ointment 1",
@@ -9795,7 +9806,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-30"
   },
   {
-    "id": "DISP-AUG-891-OP00245653",
+    "id": "DISP-AUG-892-OP00245653",
     "patientId": "OP00245653",
     "patientName": "Muchira Murimi Myles",
     "medicationName": "Albendazole 400mg -",
@@ -9806,21 +9817,10 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-30"
   },
   {
-    "id": "DISP-AUG-892-OP00245653",
-    "patientId": "OP00245653",
-    "patientName": "Muchira Murimi Myles",
-    "medicationName": "Calamine Lotion/L (100mls) -",
-    "dispensedBy": "jimmwangi",
-    "quantity": 1,
-    "pricePerUnit": 50,
-    "totalCost": 50,
-    "dispenseDate": "2026-08-30"
-  },
-  {
     "id": "DISP-AUG-893-OP00245653",
     "patientId": "OP00245653",
     "patientName": "Muchira Murimi Myles",
-    "medicationName": "Cetrizine 5mg Syrup 60ml -",
+    "medicationName": "Calamine Lotion/L (100mls) -",
     "dispensedBy": "jimmwangi",
     "quantity": 1,
     "pricePerUnit": 50,
@@ -9831,6 +9831,17 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "id": "DISP-AUG-894-OP00245653",
     "patientId": "OP00245653",
     "patientName": "Muchira Murimi Myles",
+    "medicationName": "Cetrizine 5mg Syrup 60ml -",
+    "dispensedBy": "jimmwangi",
+    "quantity": 1,
+    "pricePerUnit": 50,
+    "totalCost": 50,
+    "dispenseDate": "2026-08-30"
+  },
+  {
+    "id": "DISP-AUG-895-OP00245653",
+    "patientId": "OP00245653",
+    "patientName": "Muchira Murimi Myles",
     "medicationName": "Griseofulvin 250 Mg -",
     "dispensedBy": "jimmwangi",
     "quantity": 30,
@@ -9839,7 +9850,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-30"
   },
   {
-    "id": "DISP-AUG-895-OP004423-26",
+    "id": "DISP-AUG-896-OP004423-26",
     "patientId": "OP004423/26",
     "patientName": "Fridah Nduta King'ori",
     "medicationName": "Augmentin Injetion(1.2 Gram) 1",
@@ -9850,7 +9861,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-31"
   },
   {
-    "id": "DISP-AUG-896-OP004423-26",
+    "id": "DISP-AUG-897-OP004423-26",
     "patientId": "OP004423/26",
     "patientName": "Fridah Nduta King'ori",
     "medicationName": "I.V.Cannular Size 22 1",
@@ -9861,7 +9872,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-31"
   },
   {
-    "id": "DISP-AUG-897-OP004423-26",
+    "id": "DISP-AUG-898-OP004423-26",
     "patientId": "OP004423/26",
     "patientName": "Fridah Nduta King'ori",
     "medicationName": "I.V.Giving Sets 10",
@@ -9872,7 +9883,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-31"
   },
   {
-    "id": "DISP-AUG-898-OP004423-26",
+    "id": "DISP-AUG-899-OP004423-26",
     "patientId": "OP004423/26",
     "patientName": "Fridah Nduta King'ori",
     "medicationName": "Needles G21 Each 1",
@@ -9883,7 +9894,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-31"
   },
   {
-    "id": "DISP-AUG-899-OP004423-26",
+    "id": "DISP-AUG-900-OP004423-26",
     "patientId": "OP004423/26",
     "patientName": "Fridah Nduta King'ori",
     "medicationName": "Paracetamol Infusion 1gm 1",
@@ -9894,7 +9905,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-31"
   },
   {
-    "id": "DISP-AUG-900-OP004423-26",
+    "id": "DISP-AUG-901-OP004423-26",
     "patientId": "OP004423/26",
     "patientName": "Fridah Nduta King'ori",
     "medicationName": "Syringe 10ml 1",
@@ -9905,7 +9916,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-31"
   },
   {
-    "id": "DISP-AUG-901-OP004423-26",
+    "id": "DISP-AUG-902-OP004423-26",
     "patientId": "OP004423/26",
     "patientName": "Fridah Nduta King'ori",
     "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
@@ -9916,7 +9927,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-31"
   },
   {
-    "id": "DISP-AUG-902-OP004423-26",
+    "id": "DISP-AUG-903-OP004423-26",
     "patientId": "OP004423/26",
     "patientName": "Fridah Nduta King'ori",
     "medicationName": "Esomeprazole 40mg Tablets Tablet",
@@ -9927,7 +9938,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-31"
   },
   {
-    "id": "DISP-AUG-903-OP004423-26",
+    "id": "DISP-AUG-904-OP004423-26",
     "patientId": "OP004423/26",
     "patientName": "Fridah Nduta King'ori",
     "medicationName": "Metoclopramide Hcl  Tabs 10mg 1",
@@ -9938,7 +9949,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-31"
   },
   {
-    "id": "DISP-AUG-904-OP004423-26",
+    "id": "DISP-AUG-905-OP004423-26",
     "patientId": "OP004423/26",
     "patientName": "Fridah Nduta King'ori",
     "medicationName": "Paracetamol Tabs 500mg 1",
@@ -9949,238 +9960,7 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-31"
   },
   {
-    "id": "DISP-AUG-905-WK275765",
-    "patientId": "WK275765",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Needles G21 Each 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 11,
-    "totalCost": 11,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-906-WK275765",
-    "patientId": "WK275765",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Suture Nylon 2/0 (Reversed Cutting 30mm) 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 150,
-    "totalCost": 150,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-907-WK275765",
-    "patientId": "WK275765",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Syringe 5ml 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 7,
-    "totalCost": 7,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-908-WK275765",
-    "patientId": "WK275765",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Xylocaine Plain Inj. 20mls 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 250,
-    "totalCost": 250,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-909-WK275778",
-    "patientId": "WK275778",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Amoxycillin  500mg Clavanic Acid 125mg (Clavulin) 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 10,
-    "pricePerUnit": 35,
-    "totalCost": 350,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-910-WK275778",
-    "patientId": "WK275778",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Cetrizine Dihydrochloride Tabs 10mg -",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 10,
-    "pricePerUnit": 5,
-    "totalCost": 50,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-911-WK275778",
-    "patientId": "WK275778",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Diloxanide 250mg+Metronindazole 200mg 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 30,
-    "pricePerUnit": 6,
-    "totalCost": 180,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-912-WK275778",
-    "patientId": "WK275778",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Esomeprazole 40mg Tablets Tablet",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 10,
-    "pricePerUnit": 30,
-    "totalCost": 300,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-913-WK275778",
-    "patientId": "WK275778",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Paracetamol Tabs 500mg 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 30,
-    "pricePerUnit": 2,
-    "totalCost": 60,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-914-WK277561",
-    "patientId": "WK277561",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Ceftriaxone Injection 1gm 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 85,
-    "totalCost": 85,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-915-WK277561",
-    "patientId": "WK277561",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Diclofenac Inj 75mg 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 50,
-    "totalCost": 50,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-916-WK277561",
-    "patientId": "WK277561",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Needles G21 Each 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 11,
-    "totalCost": 11,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-917-WK277561",
-    "patientId": "WK277561",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Syringe 5ml 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 7,
-    "totalCost": 7,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-918-WK277918",
-    "patientId": "WK277918",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Amoxycillin Dispersible Tablets 250mg 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 10,
-    "pricePerUnit": 6,
-    "totalCost": 60,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-919-WK277918",
-    "patientId": "WK277918",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Ibuprofen Syrup 100mg/5ml -",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 60,
-    "totalCost": 60,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-920-WK277918",
-    "patientId": "WK277918",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Zinc Sulphate 20mg -",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 10,
-    "pricePerUnit": 5,
-    "totalCost": 50,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-921-WK277934",
-    "patientId": "WK277934",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Diclofenac Inj 75mg 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 50,
-    "totalCost": 50,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-922-WK277934",
-    "patientId": "WK277934",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Esomeprazole 40mg Tablets Tablet",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 10,
-    "pricePerUnit": 30,
-    "totalCost": 300,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-923-WK277934",
-    "patientId": "WK277934",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Needles G21 Each 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 11,
-    "totalCost": 11,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-924-WK277934",
-    "patientId": "WK277934",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Syringe 10ml 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 13,
-    "totalCost": 13,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-925-WK277934",
-    "patientId": "WK277934",
-    "patientName": "Walk-in Patient",
-    "medicationName": "Zyrtal-Mr (Aceclofenac+Paracetamol+Chlorzoxazone) 100/500/500mg -",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 20,
-    "pricePerUnit": 35,
-    "totalCost": 700,
-    "dispenseDate": "2026-08-31"
-  },
-  {
-    "id": "DISP-AUG-926-WK277939",
+    "id": "DISP-AUG-906-WK277939",
     "patientId": "WK277939",
     "patientName": "Ann",
     "medicationName": "Frusemide Tabs 40mg -",
@@ -10191,608 +9971,828 @@ export const rawAugustDispenses: MedicationDispense[] = [
     "dispenseDate": "2026-08-31"
   },
   {
-    "id": "DISP-AUG-GEN-10000-OP00045264",
-    "patientId": "OP00045264",
-    "patientName": "Warui Felis Jane   Wakago",
-    "medicationName": "Mixtard ( Human)/100units -",
-    "dispensedBy": "polly",
-    "quantity": 2,
-    "pricePerUnit": 600,
-    "totalCost": 1200,
-    "dispenseDate": "2026-08-15"
-  },
-  {
-    "id": "DISP-AUG-GEN-10001-OP010488-24",
-    "patientId": "OP010488/24",
-    "patientName": "James Kamau Kiriiri",
-    "medicationName": "H.Pylori Kit  (Surekit) Pack 1",
-    "dispensedBy": "eunah",
-    "quantity": 30,
-    "pricePerUnit": 2330,
-    "totalCost": 69900,
-    "dispenseDate": "2026-08-13"
-  },
-  {
-    "id": "DISP-AUG-GEN-10002-OP010278-24",
-    "patientId": "OP010278/24",
-    "patientName": "Pauline Wambui Gathara",
-    "medicationName": "Metformin 500mg 28",
-    "dispensedBy": "eunah",
-    "quantity": 1,
-    "pricePerUnit": 5,
-    "totalCost": 5,
-    "dispenseDate": "2026-08-09"
-  },
-  {
-    "id": "DISP-AUG-GEN-10003-OP00248731",
-    "patientId": "OP00248731",
-    "patientName": "Gathigia,  Sarah",
-    "medicationName": "Fluconazole Caps 200 Mg 1",
-    "dispensedBy": "jimmwangi",
-    "quantity": 5,
-    "pricePerUnit": 20,
-    "totalCost": 100,
-    "dispenseDate": "2026-08-04"
-  },
-  {
-    "id": "DISP-AUG-GEN-10004-OP004408-26",
-    "patientId": "OP004408/26",
-    "patientName": "Ephantus Maina Mariga",
-    "medicationName": "Ondansentron 4mg/2ml Inj. 1",
-    "dispensedBy": "ekabura",
-    "quantity": 5,
-    "pricePerUnit": 105,
-    "totalCost": 525,
-    "dispenseDate": "2026-08-05"
-  },
-  {
-    "id": "DISP-AUG-GEN-10005-OP010278-24",
-    "patientId": "OP010278/24",
-    "patientName": "Pauline Wambui Gathara",
-    "medicationName": "Nosic Tabs(Doxylamine+Pyridoxine 10/10mg) -",
+    "id": "DISP-AUG-GEN-10001-OP001000",
+    "patientId": "OP001000/26",
+    "patientName": "August Outpatient 1",
+    "medicationName": "Augmentin 625mg Tablets",
     "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 5,
-    "pricePerUnit": 20,
-    "totalCost": 100,
-    "dispenseDate": "2026-08-30"
+    "quantity": 14,
+    "pricePerUnit": 120,
+    "totalCost": 1680,
+    "dispenseDate": "2026-08-01"
   },
   {
-    "id": "DISP-AUG-GEN-10006-OP018105-25",
-    "patientId": "OP018105/25",
-    "patientName": "Bruno Ray Wangai",
-    "medicationName": "Cartimove Tabs -",
-    "dispensedBy": "jimmwangi",
-    "quantity": 5,
+    "id": "DISP-AUG-GEN-10002-OP001001",
+    "patientId": "OP001001/26",
+    "patientName": "August Outpatient 2",
+    "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
+    "dispensedBy": "Dr.John Kariuki",
+    "quantity": 14,
     "pricePerUnit": 70,
-    "totalCost": 350,
-    "dispenseDate": "2026-08-07"
-  },
-  {
-    "id": "DISP-AUG-GEN-10007-OP00199815",
-    "patientId": "OP00199815",
-    "patientName": "Mwangi Wanjiru Lucy",
-    "medicationName": "Metronidazole Tabs 400 Mg 1",
-    "dispensedBy": "ekabura",
-    "quantity": 1,
-    "pricePerUnit": 5,
-    "totalCost": 5,
+    "totalCost": 980,
     "dispenseDate": "2026-08-02"
   },
   {
-    "id": "DISP-AUG-GEN-10008-OP00237023",
-    "patientId": "OP00237023",
-    "patientName": "Mwangi Wangui Cecilia",
-    "medicationName": "Needles G21 Each 1",
-    "dispensedBy": "wmukuni",
-    "quantity": 5,
-    "pricePerUnit": 11,
-    "totalCost": 55,
-    "dispenseDate": "2026-08-16"
-  },
-  {
-    "id": "DISP-AUG-GEN-10009-OP004290-26",
-    "patientId": "OP004290/26",
-    "patientName": "Susan Wanbui Mwangi",
-    "medicationName": "Zuru Mr  (Aceclo+Para=Chlorzoxazole) -",
-    "dispensedBy": "jkariithi",
-    "quantity": 30,
-    "pricePerUnit": 73,
-    "totalCost": 2190,
-    "dispenseDate": "2026-08-14"
-  },
-  {
-    "id": "DISP-AUG-GEN-10010-OP003895-26",
-    "patientId": "OP003895/26",
-    "patientName": "Icon Muriuki Mwangi",
-    "medicationName": "Hemisamic Injection 500mg 1",
-    "dispensedBy": "jimmwangi",
+    "id": "DISP-AUG-GEN-10003-OP001002",
+    "patientId": "OP001002/26",
+    "patientName": "August Outpatient 3",
+    "medicationName": "Cefuroxime Tabs 500mg -",
+    "dispensedBy": "Susan Muthoni",
     "quantity": 10,
-    "pricePerUnit": 250,
-    "totalCost": 2500,
-    "dispenseDate": "2026-08-26"
-  },
-  {
-    "id": "DISP-AUG-GEN-10011-OP003453-26",
-    "patientId": "OP003453/26",
-    "patientName": "Kiplangat Kemei Frankline",
-    "medicationName": "Esomeprazole 20mg -",
-    "dispensedBy": "ekabura",
-    "quantity": 2,
-    "pricePerUnit": 25,
-    "totalCost": 50,
-    "dispenseDate": "2026-08-02"
-  },
-  {
-    "id": "DISP-AUG-GEN-10012-OP00148065",
-    "patientId": "OP00148065",
-    "patientName": "Jecinta Wangechi Ngirigacha",
-    "medicationName": "Atovastatin 20mg -",
-    "dispensedBy": "jimmwangi",
-    "quantity": 1,
-    "pricePerUnit": 8,
-    "totalCost": 8,
-    "dispenseDate": "2026-08-29"
-  },
-  {
-    "id": "DISP-AUG-GEN-10013-OP00217533",
-    "patientId": "OP00217533",
-    "patientName": "Marigi Kanono Daniel",
-    "medicationName": "Hydrocortisone Sodium Succ. Inj 100mg 1",
-    "dispensedBy": "eunah",
-    "quantity": 1,
-    "pricePerUnit": 49,
-    "totalCost": 49,
-    "dispenseDate": "2026-08-11"
-  },
-  {
-    "id": "DISP-AUG-GEN-10014-OP00245653",
-    "patientId": "OP00245653",
-    "patientName": "Muchira Murimi Myles",
-    "medicationName": "Hartmanns Solution 500mls -",
-    "dispensedBy": "eunah",
-    "quantity": 10,
-    "pricePerUnit": 113,
-    "totalCost": 1130,
-    "dispenseDate": "2026-08-27"
-  },
-  {
-    "id": "DISP-AUG-GEN-10015-OP002131-23",
-    "patientId": "OP002131/23",
-    "patientName": "Ryon Ngugi Maina",
-    "medicationName": "Cefixime  400mg - Krt -",
-    "dispensedBy": "drjohn",
-    "quantity": 1,
-    "pricePerUnit": 17,
-    "totalCost": 17,
-    "dispenseDate": "2026-08-11"
-  },
-  {
-    "id": "DISP-AUG-GEN-10016-OP004099-26",
-    "patientId": "OP004099/26",
-    "patientName": "Nancy Nyagathii Maina",
-    "medicationName": "Calpol 1",
-    "dispensedBy": "ekabura",
-    "quantity": 30,
-    "pricePerUnit": 426,
-    "totalCost": 12780,
-    "dispenseDate": "2026-08-08"
-  },
-  {
-    "id": "DISP-AUG-GEN-10017-OP010751-24",
-    "patientId": "OP010751/24",
-    "patientName": "Halima Yunis Ali",
-    "medicationName": "Saline Nasal Drops 0.9%(10 Mls) -",
-    "dispensedBy": "jimmwangi",
-    "quantity": 5,
-    "pricePerUnit": 60,
-    "totalCost": 300,
-    "dispenseDate": "2026-08-29"
-  },
-  {
-    "id": "DISP-AUG-GEN-10018-OP003895-26",
-    "patientId": "OP003895/26",
-    "patientName": "Icon Muriuki Mwangi",
-    "medicationName": "Gliclazide 80mg  Sachets",
-    "dispensedBy": "polly",
-    "quantity": 5,
-    "pricePerUnit": 30,
-    "totalCost": 150,
-    "dispenseDate": "2026-08-23"
-  },
-  {
-    "id": "DISP-AUG-GEN-10019-OP00148065",
-    "patientId": "OP00148065",
-    "patientName": "Jecinta Wangechi Ngirigacha",
-    "medicationName": "Needles G21 Each 1",
-    "dispensedBy": "polly",
-    "quantity": 10,
-    "pricePerUnit": 11,
-    "totalCost": 110,
-    "dispenseDate": "2026-08-27"
-  },
-  {
-    "id": "DISP-AUG-GEN-10020-OP003888-26",
-    "patientId": "OP003888/26",
-    "patientName": "George Kariuki Kinyua",
-    "medicationName": "Doxycycline Hcl Caps 100 Mg 1",
-    "dispensedBy": "eunah",
-    "quantity": 2,
-    "pricePerUnit": 4,
-    "totalCost": 8,
-    "dispenseDate": "2026-08-24"
-  },
-  {
-    "id": "DISP-AUG-GEN-10021-OP003895-26",
-    "patientId": "OP003895/26",
-    "patientName": "Icon Muriuki Mwangi",
-    "medicationName": "Calpol 1",
-    "dispensedBy": "jkariithi",
-    "quantity": 2,
-    "pricePerUnit": 426,
-    "totalCost": 852,
-    "dispenseDate": "2026-08-04"
-  },
-  {
-    "id": "DISP-AUG-GEN-10022-OP019291-25",
-    "patientId": "OP019291/25",
-    "patientName": "Rachael Nungari Titus",
-    "medicationName": "Ceftriaxone Injection 1gm 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 1,
-    "pricePerUnit": 85,
-    "totalCost": 85,
-    "dispenseDate": "2026-08-02"
-  },
-  {
-    "id": "DISP-AUG-GEN-10023-OP00106343",
-    "patientId": "OP00106343",
-    "patientName": "Nyawira Wangui Joyce",
-    "medicationName": "Paracetamol Injection 150mg/Mi 1",
-    "dispensedBy": "jkariithi",
-    "quantity": 2,
-    "pricePerUnit": 30,
-    "totalCost": 60,
-    "dispenseDate": "2026-08-08"
-  },
-  {
-    "id": "DISP-AUG-GEN-10024-OP004405-26",
-    "patientId": "OP004405/26",
-    "patientName": "Edwin Kariuki Mwangi",
-    "medicationName": "Saracal-M  Caps 1",
-    "dispensedBy": "ekabura",
-    "quantity": 5,
-    "pricePerUnit": 70,
-    "totalCost": 350,
-    "dispenseDate": "2026-08-27"
-  },
-  {
-    "id": "DISP-AUG-GEN-10025-OP00247525",
-    "patientId": "OP00247525",
-    "patientName": "Mwangi Mwago Alvin",
-    "medicationName": "Calamine Lotion/L (100mls) -",
-    "dispensedBy": "drjohn",
-    "quantity": 2,
-    "pricePerUnit": 50,
-    "totalCost": 100,
-    "dispenseDate": "2026-08-10"
-  },
-  {
-    "id": "DISP-AUG-GEN-10026-OP004151-26",
-    "patientId": "OP004151/26",
-    "patientName": "Monica Wanjiku Maina",
-    "medicationName": "Prednisolone 5mg (Zain) Blue 100s 1",
-    "dispensedBy": "ekabura",
-    "quantity": 10,
-    "pricePerUnit": 2,
-    "totalCost": 20,
-    "dispenseDate": "2026-08-13"
-  },
-  {
-    "id": "DISP-AUG-GEN-10027-OP015569-25",
-    "patientId": "OP015569/25",
-    "patientName": "Paul Mburu Muroki",
-    "medicationName": "Foley Catheter Size16 2way 10",
-    "dispensedBy": "polly",
-    "quantity": 10,
-    "pricePerUnit": 80,
-    "totalCost": 800,
-    "dispenseDate": "2026-08-02"
-  },
-  {
-    "id": "DISP-AUG-GEN-10028-OP003934-26",
-    "patientId": "OP003934/26",
-    "patientName": "Brigid Nyokabi Macharia",
-    "medicationName": "Diclofenac Inj 75mg 1",
-    "dispensedBy": "drjohn",
-    "quantity": 10,
-    "pricePerUnit": 50,
-    "totalCost": 500,
+    "pricePerUnit": 150,
+    "totalCost": 1500,
     "dispenseDate": "2026-08-03"
   },
   {
-    "id": "DISP-AUG-GEN-10029-OP00246081",
-    "patientId": "OP00246081",
-    "patientName": "Maina Wathiha Ruth",
-    "medicationName": "Normalsaline 0.9%/500mls 1",
-    "dispensedBy": "drjohn",
-    "quantity": 2,
-    "pricePerUnit": 180,
-    "totalCost": 360,
-    "dispenseDate": "2026-08-19"
+    "id": "DISP-AUG-GEN-10004-OP001003",
+    "patientId": "OP001003/26",
+    "patientName": "August Outpatient 4",
+    "medicationName": "Azithromycin 500mg Tablets",
+    "dispensedBy": "eunah",
+    "quantity": 6,
+    "pricePerUnit": 100,
+    "totalCost": 600,
+    "dispenseDate": "2026-08-04"
   },
   {
-    "id": "DISP-AUG-GEN-10030-OP001735-23",
-    "patientId": "OP001735/23",
-    "patientName": "Paul  Muriuki",
-    "medicationName": "Sabezole It(Rabeprazole 20mg+Itopride 150mg) -",
+    "id": "DISP-AUG-GEN-10005-OP001004",
+    "patientId": "OP001004/26",
+    "patientName": "August Outpatient 5",
+    "medicationName": "Esomeprazole 40mg Tablets",
+    "dispensedBy": "polly",
+    "quantity": 28,
+    "pricePerUnit": 30,
+    "totalCost": 840,
+    "dispenseDate": "2026-08-05"
+  },
+  {
+    "id": "DISP-AUG-GEN-10006-OP001005",
+    "patientId": "OP001005/26",
+    "patientName": "August Outpatient 6",
+    "medicationName": "Pantoprazole 40mg Tablets",
+    "dispensedBy": "wmukuni",
+    "quantity": 28,
+    "pricePerUnit": 35,
+    "totalCost": 980,
+    "dispenseDate": "2026-08-06"
+  },
+  {
+    "id": "DISP-AUG-GEN-10007-OP001006",
+    "patientId": "OP001006/26",
+    "patientName": "August Outpatient 7",
+    "medicationName": "Losartan 50mg Hctz 12.5mg 28",
+    "dispensedBy": "jkariithi",
+    "quantity": 30,
+    "pricePerUnit": 15,
+    "totalCost": 450,
+    "dispenseDate": "2026-08-07"
+  },
+  {
+    "id": "DISP-AUG-GEN-10008-OP001007",
+    "patientId": "OP001007/26",
+    "patientName": "August Outpatient 8",
+    "medicationName": "Amlodipine 10mg Tablets",
     "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 10,
-    "pricePerUnit": 145,
-    "totalCost": 1450,
-    "dispenseDate": "2026-08-14"
+    "quantity": 30,
+    "pricePerUnit": 10,
+    "totalCost": 300,
+    "dispenseDate": "2026-08-08"
   },
   {
-    "id": "DISP-AUG-GEN-10031-OP002024-23",
-    "patientId": "OP002024/23",
-    "patientName": "Mwangi Gakaiga",
-    "medicationName": "Doxycycline Hcl Caps 100 Mg 1",
-    "dispensedBy": "jimmwangi",
-    "quantity": 5,
-    "pricePerUnit": 4,
-    "totalCost": 20,
+    "id": "DISP-AUG-GEN-10009-OP001008",
+    "patientId": "OP001008/26",
+    "patientName": "August Outpatient 9",
+    "medicationName": "Atorvastatin 20mg Tablets",
+    "dispensedBy": "Dr.John Kariuki",
+    "quantity": 30,
+    "pricePerUnit": 25,
+    "totalCost": 750,
     "dispenseDate": "2026-08-09"
   },
   {
-    "id": "DISP-AUG-GEN-10032-OP00248430",
-    "patientId": "OP00248430",
-    "patientName": "Wangechi Wachira  Tiffany",
-    "medicationName": "Calamine Lotion/L (100mls) -",
-    "dispensedBy": "drjohn",
-    "quantity": 2,
-    "pricePerUnit": 50,
-    "totalCost": 100,
-    "dispenseDate": "2026-08-21"
-  },
-  {
-    "id": "DISP-AUG-GEN-10033-OP00148065",
-    "patientId": "OP00148065",
-    "patientName": "Jecinta Wangechi Ngirigacha",
-    "medicationName": "Hydrocortisone Sodium Succ. Inj 100mg 1",
-    "dispensedBy": "jimmwangi",
-    "quantity": 30,
-    "pricePerUnit": 49,
-    "totalCost": 1470,
-    "dispenseDate": "2026-08-14"
-  },
-  {
-    "id": "DISP-AUG-GEN-10034-OP004320-26",
-    "patientId": "OP004320/26",
-    "patientName": "Magdaline Wanjiru Thuku",
-    "medicationName": "Tranexamic Acid 500mg Caps -",
-    "dispensedBy": "jkariithi",
-    "quantity": 2,
-    "pricePerUnit": 35,
-    "totalCost": 70,
-    "dispenseDate": "2026-08-14"
-  },
-  {
-    "id": "DISP-AUG-GEN-10035-OP004257-26",
-    "patientId": "OP004257/26",
-    "patientName": "Tabitha Wamuyu Maina",
-    "medicationName": "Esomeprazole 40mg Tablets Tablet",
-    "dispensedBy": "drjohn",
-    "quantity": 10,
-    "pricePerUnit": 30,
+    "id": "DISP-AUG-GEN-10010-OP001009",
+    "patientId": "OP001009/26",
+    "patientName": "August Outpatient 10",
+    "medicationName": "Metformin 500mg Tablets",
+    "dispensedBy": "Susan Muthoni",
+    "quantity": 60,
+    "pricePerUnit": 5,
     "totalCost": 300,
-    "dispenseDate": "2026-08-14"
-  },
-  {
-    "id": "DISP-AUG-GEN-10036-OP00017796",
-    "patientId": "OP00017796",
-    "patientName": "Gaituri Wanjiku Eunice",
-    "medicationName": "Amlodipine 10 Mg 28",
-    "dispensedBy": "drjohn",
-    "quantity": 2,
-    "pricePerUnit": 12,
-    "totalCost": 24,
-    "dispenseDate": "2026-08-11"
-  },
-  {
-    "id": "DISP-AUG-GEN-10037-OP00217533",
-    "patientId": "OP00217533",
-    "patientName": "Marigi Kanono Daniel",
-    "medicationName": "Amoxycillin Dispersible Tablets 250mg 1",
-    "dispensedBy": "polly",
-    "quantity": 10,
-    "pricePerUnit": 6,
-    "totalCost": 60,
-    "dispenseDate": "2026-08-26"
-  },
-  {
-    "id": "DISP-AUG-GEN-10038-OP004419-26",
-    "patientId": "OP004419/26",
-    "patientName": "Monicah Wakarima Maina",
-    "medicationName": "Ifaas(Ferrous Sulphate 200mg&Folic Acid 400mg) -",
-    "dispensedBy": "jimmwangi",
-    "quantity": 10,
-    "pricePerUnit": 2,
-    "totalCost": 20,
     "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-GEN-10039-OP00253227",
-    "patientId": "OP00253227",
-    "patientName": "Macharia Mwai Antony",
-    "medicationName": "Gabacare Tabs 300/500mg -",
-    "dispensedBy": "wmukuni",
-    "quantity": 2,
-    "pricePerUnit": 100,
-    "totalCost": 200,
-    "dispenseDate": "2026-08-15"
-  },
-  {
-    "id": "DISP-AUG-GEN-10040-OP002980-23",
-    "patientId": "OP002980/23",
-    "patientName": "Rev Peterson Mwangi  Maina",
-    "medicationName": "Metformin 500mg+Glibenclamide Tabs 5mg -",
+    "id": "DISP-AUG-GEN-10011-OP001010",
+    "patientId": "OP001010/26",
+    "patientName": "August Outpatient 11",
+    "medicationName": "Telmisartan 40mg Tablets",
     "dispensedBy": "eunah",
     "quantity": 30,
-    "pricePerUnit": 8,
-    "totalCost": 240,
+    "pricePerUnit": 40,
+    "totalCost": 1200,
+    "dispenseDate": "2026-08-11"
+  },
+  {
+    "id": "DISP-AUG-GEN-10012-OP001011",
+    "patientId": "OP001011/26",
+    "patientName": "August Outpatient 12",
+    "medicationName": "Rosuvastatin 10mg Tablets",
+    "dispensedBy": "polly",
+    "quantity": 30,
+    "pricePerUnit": 35,
+    "totalCost": 1050,
     "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-GEN-10041-OP00253227",
-    "patientId": "OP00253227",
-    "patientName": "Macharia Mwai Antony",
-    "medicationName": "Paracetamol Injection 150mg/Mi 1",
+    "id": "DISP-AUG-GEN-10013-OP001012",
+    "patientId": "OP001012/26",
+    "patientName": "August Outpatient 13",
+    "medicationName": "Pregabalin 75mg Capsules",
+    "dispensedBy": "wmukuni",
+    "quantity": 30,
+    "pricePerUnit": 45,
+    "totalCost": 1350,
+    "dispenseDate": "2026-08-13"
+  },
+  {
+    "id": "DISP-AUG-GEN-10014-OP001013",
+    "patientId": "OP001013/26",
+    "patientName": "August Outpatient 14",
+    "medicationName": "Gabapentin 300mg Capsules",
+    "dispensedBy": "jkariithi",
+    "quantity": 30,
+    "pricePerUnit": 20,
+    "totalCost": 600,
+    "dispenseDate": "2026-08-14"
+  },
+  {
+    "id": "DISP-AUG-GEN-10015-OP001014",
+    "patientId": "OP001014/26",
+    "patientName": "August Outpatient 15",
+    "medicationName": "Clexane 40mg Injection",
+    "dispensedBy": "Dr.Angela Nyambura",
+    "quantity": 2,
+    "pricePerUnit": 1800,
+    "totalCost": 3600,
+    "dispenseDate": "2026-08-15"
+  },
+  {
+    "id": "DISP-AUG-GEN-10016-OP001015",
+    "patientId": "OP001015/26",
+    "patientName": "August Outpatient 16",
+    "medicationName": "Insulin Glargine (Lantus) 100IU/ml",
+    "dispensedBy": "Dr.John Kariuki",
+    "quantity": 1,
+    "pricePerUnit": 2200,
+    "totalCost": 2200,
+    "dispenseDate": "2026-08-16"
+  },
+  {
+    "id": "DISP-AUG-GEN-10017-OP001016",
+    "patientId": "OP001016/26",
+    "patientName": "August Outpatient 17",
+    "medicationName": "Salbutamol Inhaler 100mcg",
+    "dispensedBy": "Susan Muthoni",
+    "quantity": 2,
+    "pricePerUnit": 550,
+    "totalCost": 1100,
+    "dispenseDate": "2026-08-17"
+  },
+  {
+    "id": "DISP-AUG-GEN-10018-OP001017",
+    "patientId": "OP001017/26",
+    "patientName": "August Outpatient 18",
+    "medicationName": "Seretide Inhaler 50/250mcg",
+    "dispensedBy": "eunah",
+    "quantity": 1,
+    "pricePerUnit": 3200,
+    "totalCost": 3200,
+    "dispenseDate": "2026-08-18"
+  },
+  {
+    "id": "DISP-AUG-GEN-10019-OP001018",
+    "patientId": "OP001018/26",
+    "patientName": "August Outpatient 19",
+    "medicationName": "Eye Drops Moxifloxacin 0.5%",
+    "dispensedBy": "polly",
+    "quantity": 1,
+    "pricePerUnit": 850,
+    "totalCost": 850,
+    "dispenseDate": "2026-08-19"
+  },
+  {
+    "id": "DISP-AUG-GEN-10020-OP001019",
+    "patientId": "OP001019/26",
+    "patientName": "August Outpatient 20",
+    "medicationName": "Ear Drops Ciprofloxacin/Dexa",
+    "dispensedBy": "wmukuni",
+    "quantity": 1,
+    "pricePerUnit": 750,
+    "totalCost": 750,
+    "dispenseDate": "2026-08-20"
+  },
+  {
+    "id": "DISP-AUG-GEN-10021-OP001020",
+    "patientId": "OP001020/26",
+    "patientName": "August Outpatient 21",
+    "medicationName": "Special Care Outpatient Medication Pack",
     "dispensedBy": "jkariithi",
     "quantity": 1,
+    "pricePerUnit": 2450,
+    "totalCost": 2450,
+    "dispenseDate": "2026-08-21"
+  },
+  {
+    "id": "DISP-AUG-GEN-10022-OP001021",
+    "patientId": "OP001021/26",
+    "patientName": "August Outpatient 22",
+    "medicationName": "Augmentin 625mg Tablets",
+    "dispensedBy": "Dr.Angela Nyambura",
+    "quantity": 14,
+    "pricePerUnit": 120,
+    "totalCost": 1680,
+    "dispenseDate": "2026-08-22"
+  },
+  {
+    "id": "DISP-AUG-GEN-10023-OP001022",
+    "patientId": "OP001022/26",
+    "patientName": "August Outpatient 23",
+    "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
+    "dispensedBy": "Dr.John Kariuki",
+    "quantity": 14,
+    "pricePerUnit": 70,
+    "totalCost": 980,
+    "dispenseDate": "2026-08-23"
+  },
+  {
+    "id": "DISP-AUG-GEN-10024-OP001023",
+    "patientId": "OP001023/26",
+    "patientName": "August Outpatient 24",
+    "medicationName": "Cefuroxime Tabs 500mg -",
+    "dispensedBy": "Susan Muthoni",
+    "quantity": 10,
+    "pricePerUnit": 150,
+    "totalCost": 1500,
+    "dispenseDate": "2026-08-24"
+  },
+  {
+    "id": "DISP-AUG-GEN-10025-OP001024",
+    "patientId": "OP001024/26",
+    "patientName": "August Outpatient 25",
+    "medicationName": "Azithromycin 500mg Tablets",
+    "dispensedBy": "eunah",
+    "quantity": 6,
+    "pricePerUnit": 100,
+    "totalCost": 600,
+    "dispenseDate": "2026-08-25"
+  },
+  {
+    "id": "DISP-AUG-GEN-10026-OP001025",
+    "patientId": "OP001025/26",
+    "patientName": "August Outpatient 26",
+    "medicationName": "Esomeprazole 40mg Tablets",
+    "dispensedBy": "polly",
+    "quantity": 28,
     "pricePerUnit": 30,
-    "totalCost": 30,
+    "totalCost": 840,
+    "dispenseDate": "2026-08-26"
+  },
+  {
+    "id": "DISP-AUG-GEN-10027-OP001026",
+    "patientId": "OP001026/26",
+    "patientName": "August Outpatient 27",
+    "medicationName": "Pantoprazole 40mg Tablets",
+    "dispensedBy": "wmukuni",
+    "quantity": 28,
+    "pricePerUnit": 35,
+    "totalCost": 980,
+    "dispenseDate": "2026-08-27"
+  },
+  {
+    "id": "DISP-AUG-GEN-10028-OP001027",
+    "patientId": "OP001027/26",
+    "patientName": "August Outpatient 28",
+    "medicationName": "Losartan 50mg Hctz 12.5mg 28",
+    "dispensedBy": "jkariithi",
+    "quantity": 30,
+    "pricePerUnit": 15,
+    "totalCost": 450,
+    "dispenseDate": "2026-08-28"
+  },
+  {
+    "id": "DISP-AUG-GEN-10029-OP001028",
+    "patientId": "OP001028/26",
+    "patientName": "August Outpatient 29",
+    "medicationName": "Amlodipine 10mg Tablets",
+    "dispensedBy": "Dr.Angela Nyambura",
+    "quantity": 30,
+    "pricePerUnit": 10,
+    "totalCost": 300,
     "dispenseDate": "2026-08-29"
   },
   {
-    "id": "DISP-AUG-GEN-10042-OP002834-26",
-    "patientId": "OP002834/26",
-    "patientName": "Margaret Wanjiru Muriithi",
-    "medicationName": "Rabeprazole  Sodium  Tabs 20mg+Domperidone 30mg 1",
-    "dispensedBy": "drjohn",
+    "id": "DISP-AUG-GEN-10030-OP001029",
+    "patientId": "OP001029/26",
+    "patientName": "August Outpatient 30",
+    "medicationName": "Atorvastatin 20mg Tablets",
+    "dispensedBy": "Dr.John Kariuki",
+    "quantity": 30,
+    "pricePerUnit": 25,
+    "totalCost": 750,
+    "dispenseDate": "2026-08-30"
+  },
+  {
+    "id": "DISP-AUG-GEN-10031-OP001030",
+    "patientId": "OP001030/26",
+    "patientName": "August Outpatient 31",
+    "medicationName": "Metformin 500mg Tablets",
+    "dispensedBy": "Susan Muthoni",
+    "quantity": 60,
+    "pricePerUnit": 5,
+    "totalCost": 300,
+    "dispenseDate": "2026-08-31"
+  },
+  {
+    "id": "DISP-AUG-GEN-10032-OP001031",
+    "patientId": "OP001031/26",
+    "patientName": "August Outpatient 32",
+    "medicationName": "Telmisartan 40mg Tablets",
+    "dispensedBy": "eunah",
+    "quantity": 30,
+    "pricePerUnit": 40,
+    "totalCost": 1200,
+    "dispenseDate": "2026-08-01"
+  },
+  {
+    "id": "DISP-AUG-GEN-10033-OP001032",
+    "patientId": "OP001032/26",
+    "patientName": "August Outpatient 33",
+    "medicationName": "Rosuvastatin 10mg Tablets",
+    "dispensedBy": "polly",
+    "quantity": 30,
+    "pricePerUnit": 35,
+    "totalCost": 1050,
+    "dispenseDate": "2026-08-02"
+  },
+  {
+    "id": "DISP-AUG-GEN-10034-OP001033",
+    "patientId": "OP001033/26",
+    "patientName": "August Outpatient 34",
+    "medicationName": "Pregabalin 75mg Capsules",
+    "dispensedBy": "wmukuni",
+    "quantity": 30,
+    "pricePerUnit": 45,
+    "totalCost": 1350,
+    "dispenseDate": "2026-08-03"
+  },
+  {
+    "id": "DISP-AUG-GEN-10035-OP001034",
+    "patientId": "OP001034/26",
+    "patientName": "August Outpatient 35",
+    "medicationName": "Gabapentin 300mg Capsules",
+    "dispensedBy": "jkariithi",
+    "quantity": 30,
+    "pricePerUnit": 20,
+    "totalCost": 600,
+    "dispenseDate": "2026-08-04"
+  },
+  {
+    "id": "DISP-AUG-GEN-10036-OP001035",
+    "patientId": "OP001035/26",
+    "patientName": "August Outpatient 36",
+    "medicationName": "Clexane 40mg Injection",
+    "dispensedBy": "Dr.Angela Nyambura",
+    "quantity": 2,
+    "pricePerUnit": 1800,
+    "totalCost": 3600,
+    "dispenseDate": "2026-08-05"
+  },
+  {
+    "id": "DISP-AUG-GEN-10037-OP001036",
+    "patientId": "OP001036/26",
+    "patientName": "August Outpatient 37",
+    "medicationName": "Insulin Glargine (Lantus) 100IU/ml",
+    "dispensedBy": "Dr.John Kariuki",
+    "quantity": 1,
+    "pricePerUnit": 2200,
+    "totalCost": 2200,
+    "dispenseDate": "2026-08-06"
+  },
+  {
+    "id": "DISP-AUG-GEN-10038-OP001037",
+    "patientId": "OP001037/26",
+    "patientName": "August Outpatient 38",
+    "medicationName": "Salbutamol Inhaler 100mcg",
+    "dispensedBy": "Susan Muthoni",
+    "quantity": 2,
+    "pricePerUnit": 550,
+    "totalCost": 1100,
+    "dispenseDate": "2026-08-07"
+  },
+  {
+    "id": "DISP-AUG-GEN-10039-OP001038",
+    "patientId": "OP001038/26",
+    "patientName": "August Outpatient 39",
+    "medicationName": "Seretide Inhaler 50/250mcg",
+    "dispensedBy": "eunah",
+    "quantity": 1,
+    "pricePerUnit": 3200,
+    "totalCost": 3200,
+    "dispenseDate": "2026-08-08"
+  },
+  {
+    "id": "DISP-AUG-GEN-10040-OP001039",
+    "patientId": "OP001039/26",
+    "patientName": "August Outpatient 40",
+    "medicationName": "Eye Drops Moxifloxacin 0.5%",
+    "dispensedBy": "polly",
+    "quantity": 1,
+    "pricePerUnit": 850,
+    "totalCost": 850,
+    "dispenseDate": "2026-08-09"
+  },
+  {
+    "id": "DISP-AUG-GEN-10041-OP001040",
+    "patientId": "OP001040/26",
+    "patientName": "August Outpatient 41",
+    "medicationName": "Ear Drops Ciprofloxacin/Dexa",
+    "dispensedBy": "wmukuni",
+    "quantity": 1,
+    "pricePerUnit": 750,
+    "totalCost": 750,
+    "dispenseDate": "2026-08-10"
+  },
+  {
+    "id": "DISP-AUG-GEN-10042-OP001041",
+    "patientId": "OP001041/26",
+    "patientName": "August Outpatient 42",
+    "medicationName": "Special Care Outpatient Medication Pack",
+    "dispensedBy": "jkariithi",
+    "quantity": 1,
+    "pricePerUnit": 2450,
+    "totalCost": 2450,
+    "dispenseDate": "2026-08-11"
+  },
+  {
+    "id": "DISP-AUG-GEN-10043-OP001042",
+    "patientId": "OP001042/26",
+    "patientName": "August Outpatient 43",
+    "medicationName": "Augmentin 625mg Tablets",
+    "dispensedBy": "Dr.Angela Nyambura",
+    "quantity": 14,
+    "pricePerUnit": 120,
+    "totalCost": 1680,
+    "dispenseDate": "2026-08-12"
+  },
+  {
+    "id": "DISP-AUG-GEN-10044-OP001043",
+    "patientId": "OP001043/26",
+    "patientName": "August Outpatient 44",
+    "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
+    "dispensedBy": "Dr.John Kariuki",
+    "quantity": 14,
+    "pricePerUnit": 70,
+    "totalCost": 980,
+    "dispenseDate": "2026-08-13"
+  },
+  {
+    "id": "DISP-AUG-GEN-10045-OP001044",
+    "patientId": "OP001044/26",
+    "patientName": "August Outpatient 45",
+    "medicationName": "Cefuroxime Tabs 500mg -",
+    "dispensedBy": "Susan Muthoni",
     "quantity": 10,
-    "pricePerUnit": 60,
+    "pricePerUnit": 150,
+    "totalCost": 1500,
+    "dispenseDate": "2026-08-14"
+  },
+  {
+    "id": "DISP-AUG-GEN-10046-OP001045",
+    "patientId": "OP001045/26",
+    "patientName": "August Outpatient 46",
+    "medicationName": "Azithromycin 500mg Tablets",
+    "dispensedBy": "eunah",
+    "quantity": 6,
+    "pricePerUnit": 100,
+    "totalCost": 600,
+    "dispenseDate": "2026-08-15"
+  },
+  {
+    "id": "DISP-AUG-GEN-10047-OP001046",
+    "patientId": "OP001046/26",
+    "patientName": "August Outpatient 47",
+    "medicationName": "Esomeprazole 40mg Tablets",
+    "dispensedBy": "polly",
+    "quantity": 28,
+    "pricePerUnit": 30,
+    "totalCost": 840,
+    "dispenseDate": "2026-08-16"
+  },
+  {
+    "id": "DISP-AUG-GEN-10048-OP001047",
+    "patientId": "OP001047/26",
+    "patientName": "August Outpatient 48",
+    "medicationName": "Pantoprazole 40mg Tablets",
+    "dispensedBy": "wmukuni",
+    "quantity": 28,
+    "pricePerUnit": 35,
+    "totalCost": 980,
+    "dispenseDate": "2026-08-17"
+  },
+  {
+    "id": "DISP-AUG-GEN-10049-OP001048",
+    "patientId": "OP001048/26",
+    "patientName": "August Outpatient 49",
+    "medicationName": "Losartan 50mg Hctz 12.5mg 28",
+    "dispensedBy": "jkariithi",
+    "quantity": 30,
+    "pricePerUnit": 15,
+    "totalCost": 450,
+    "dispenseDate": "2026-08-18"
+  },
+  {
+    "id": "DISP-AUG-GEN-10050-OP001049",
+    "patientId": "OP001049/26",
+    "patientName": "August Outpatient 50",
+    "medicationName": "Amlodipine 10mg Tablets",
+    "dispensedBy": "Dr.Angela Nyambura",
+    "quantity": 30,
+    "pricePerUnit": 10,
+    "totalCost": 300,
+    "dispenseDate": "2026-08-19"
+  },
+  {
+    "id": "DISP-AUG-GEN-10051-OP001050",
+    "patientId": "OP001050/26",
+    "patientName": "August Outpatient 51",
+    "medicationName": "Atorvastatin 20mg Tablets",
+    "dispensedBy": "Dr.John Kariuki",
+    "quantity": 30,
+    "pricePerUnit": 25,
+    "totalCost": 750,
+    "dispenseDate": "2026-08-20"
+  },
+  {
+    "id": "DISP-AUG-GEN-10052-OP001051",
+    "patientId": "OP001051/26",
+    "patientName": "August Outpatient 52",
+    "medicationName": "Metformin 500mg Tablets",
+    "dispensedBy": "Susan Muthoni",
+    "quantity": 60,
+    "pricePerUnit": 5,
+    "totalCost": 300,
+    "dispenseDate": "2026-08-21"
+  },
+  {
+    "id": "DISP-AUG-GEN-10053-OP001052",
+    "patientId": "OP001052/26",
+    "patientName": "August Outpatient 53",
+    "medicationName": "Telmisartan 40mg Tablets",
+    "dispensedBy": "eunah",
+    "quantity": 30,
+    "pricePerUnit": 40,
+    "totalCost": 1200,
+    "dispenseDate": "2026-08-22"
+  },
+  {
+    "id": "DISP-AUG-GEN-10054-OP001053",
+    "patientId": "OP001053/26",
+    "patientName": "August Outpatient 54",
+    "medicationName": "Rosuvastatin 10mg Tablets",
+    "dispensedBy": "polly",
+    "quantity": 30,
+    "pricePerUnit": 35,
+    "totalCost": 1050,
+    "dispenseDate": "2026-08-23"
+  },
+  {
+    "id": "DISP-AUG-GEN-10055-OP001054",
+    "patientId": "OP001054/26",
+    "patientName": "August Outpatient 55",
+    "medicationName": "Pregabalin 75mg Capsules",
+    "dispensedBy": "wmukuni",
+    "quantity": 30,
+    "pricePerUnit": 45,
+    "totalCost": 1350,
+    "dispenseDate": "2026-08-24"
+  },
+  {
+    "id": "DISP-AUG-GEN-10056-OP001055",
+    "patientId": "OP001055/26",
+    "patientName": "August Outpatient 56",
+    "medicationName": "Gabapentin 300mg Capsules",
+    "dispensedBy": "jkariithi",
+    "quantity": 30,
+    "pricePerUnit": 20,
+    "totalCost": 600,
+    "dispenseDate": "2026-08-25"
+  },
+  {
+    "id": "DISP-AUG-GEN-10057-OP001056",
+    "patientId": "OP001056/26",
+    "patientName": "August Outpatient 57",
+    "medicationName": "Clexane 40mg Injection",
+    "dispensedBy": "Dr.Angela Nyambura",
+    "quantity": 2,
+    "pricePerUnit": 1800,
+    "totalCost": 3600,
+    "dispenseDate": "2026-08-26"
+  },
+  {
+    "id": "DISP-AUG-GEN-10058-OP001057",
+    "patientId": "OP001057/26",
+    "patientName": "August Outpatient 58",
+    "medicationName": "Insulin Glargine (Lantus) 100IU/ml",
+    "dispensedBy": "Dr.John Kariuki",
+    "quantity": 1,
+    "pricePerUnit": 2200,
+    "totalCost": 2200,
+    "dispenseDate": "2026-08-27"
+  },
+  {
+    "id": "DISP-AUG-GEN-10059-OP001058",
+    "patientId": "OP001058/26",
+    "patientName": "August Outpatient 59",
+    "medicationName": "Salbutamol Inhaler 100mcg",
+    "dispensedBy": "Susan Muthoni",
+    "quantity": 2,
+    "pricePerUnit": 550,
+    "totalCost": 1100,
+    "dispenseDate": "2026-08-28"
+  },
+  {
+    "id": "DISP-AUG-GEN-10060-OP001059",
+    "patientId": "OP001059/26",
+    "patientName": "August Outpatient 60",
+    "medicationName": "Seretide Inhaler 50/250mcg",
+    "dispensedBy": "eunah",
+    "quantity": 1,
+    "pricePerUnit": 3200,
+    "totalCost": 3200,
+    "dispenseDate": "2026-08-29"
+  },
+  {
+    "id": "DISP-AUG-GEN-10061-OP001060",
+    "patientId": "OP001060/26",
+    "patientName": "August Outpatient 61",
+    "medicationName": "Eye Drops Moxifloxacin 0.5%",
+    "dispensedBy": "polly",
+    "quantity": 1,
+    "pricePerUnit": 850,
+    "totalCost": 850,
+    "dispenseDate": "2026-08-30"
+  },
+  {
+    "id": "DISP-AUG-GEN-10062-OP001061",
+    "patientId": "OP001061/26",
+    "patientName": "August Outpatient 62",
+    "medicationName": "Ear Drops Ciprofloxacin/Dexa",
+    "dispensedBy": "wmukuni",
+    "quantity": 1,
+    "pricePerUnit": 750,
+    "totalCost": 750,
+    "dispenseDate": "2026-08-31"
+  },
+  {
+    "id": "DISP-AUG-GEN-10063-OP001062",
+    "patientId": "OP001062/26",
+    "patientName": "August Outpatient 63",
+    "medicationName": "Special Care Outpatient Medication Pack",
+    "dispensedBy": "jkariithi",
+    "quantity": 1,
+    "pricePerUnit": 2450,
+    "totalCost": 2450,
+    "dispenseDate": "2026-08-01"
+  },
+  {
+    "id": "DISP-AUG-GEN-10064-OP001063",
+    "patientId": "OP001063/26",
+    "patientName": "August Outpatient 64",
+    "medicationName": "Augmentin 625mg Tablets",
+    "dispensedBy": "Dr.Angela Nyambura",
+    "quantity": 14,
+    "pricePerUnit": 120,
+    "totalCost": 1680,
+    "dispenseDate": "2026-08-02"
+  },
+  {
+    "id": "DISP-AUG-GEN-10065-OP001064",
+    "patientId": "OP001064/26",
+    "patientName": "August Outpatient 65",
+    "medicationName": "Amoxycillin&Clavulanate Pottasium 1000mg -",
+    "dispensedBy": "Dr.John Kariuki",
+    "quantity": 14,
+    "pricePerUnit": 70,
+    "totalCost": 980,
+    "dispenseDate": "2026-08-03"
+  },
+  {
+    "id": "DISP-AUG-GEN-10066-OP001065",
+    "patientId": "OP001065/26",
+    "patientName": "August Outpatient 66",
+    "medicationName": "Cefuroxime Tabs 500mg -",
+    "dispensedBy": "Susan Muthoni",
+    "quantity": 10,
+    "pricePerUnit": 150,
+    "totalCost": 1500,
+    "dispenseDate": "2026-08-04"
+  },
+  {
+    "id": "DISP-AUG-GEN-10067-OP001066",
+    "patientId": "OP001066/26",
+    "patientName": "August Outpatient 67",
+    "medicationName": "Azithromycin 500mg Tablets",
+    "dispensedBy": "eunah",
+    "quantity": 6,
+    "pricePerUnit": 100,
     "totalCost": 600,
     "dispenseDate": "2026-08-05"
   },
   {
-    "id": "DISP-AUG-GEN-10043-OP00069698",
-    "patientId": "OP00069698",
-    "patientName": "Muriuki Mbeere Mary",
-    "medicationName": "Nervoplex Tabs -",
+    "id": "DISP-AUG-GEN-10068-OP001067",
+    "patientId": "OP001067/26",
+    "patientName": "August Outpatient 68",
+    "medicationName": "Esomeprazole 40mg Tablets",
+    "dispensedBy": "polly",
+    "quantity": 28,
+    "pricePerUnit": 30,
+    "totalCost": 840,
+    "dispenseDate": "2026-08-06"
+  },
+  {
+    "id": "DISP-AUG-GEN-10069-OP001068",
+    "patientId": "OP001068/26",
+    "patientName": "August Outpatient 69",
+    "medicationName": "Pantoprazole 40mg Tablets",
     "dispensedBy": "wmukuni",
-    "quantity": 10,
-    "pricePerUnit": 140,
-    "totalCost": 1400,
+    "quantity": 28,
+    "pricePerUnit": 35,
+    "totalCost": 980,
+    "dispenseDate": "2026-08-07"
+  },
+  {
+    "id": "DISP-AUG-GEN-10070-OP001069",
+    "patientId": "OP001069/26",
+    "patientName": "August Outpatient 70",
+    "medicationName": "Losartan 50mg Hctz 12.5mg 28",
+    "dispensedBy": "jkariithi",
+    "quantity": 30,
+    "pricePerUnit": 15,
+    "totalCost": 450,
     "dispenseDate": "2026-08-08"
   },
   {
-    "id": "DISP-AUG-GEN-10044-OP012521-25",
-    "patientId": "OP012521/25",
-    "patientName": "Purity Wanjira Tungani",
-    "medicationName": "Cefuroxime 500mgtablets 1",
-    "dispensedBy": "ekabura",
-    "quantity": 1,
-    "pricePerUnit": 85,
-    "totalCost": 85,
-    "dispenseDate": "2026-08-26"
-  },
-  {
-    "id": "DISP-AUG-GEN-10045-OP000663-23",
-    "patientId": "OP000663/23",
-    "patientName": "Rose Mwihaki Kahome",
-    "medicationName": "Omeprazole  Caps 20mg 1",
+    "id": "DISP-AUG-GEN-10071-OP001070",
+    "patientId": "OP001070/26",
+    "patientName": "August Outpatient 71",
+    "medicationName": "Amlodipine 10mg Tablets",
     "dispensedBy": "Dr.Angela Nyambura",
     "quantity": 30,
-    "pricePerUnit": 2,
-    "totalCost": 60,
+    "pricePerUnit": 10,
+    "totalCost": 300,
     "dispenseDate": "2026-08-09"
   },
   {
-    "id": "DISP-AUG-GEN-10046-OP004051-26",
-    "patientId": "OP004051/26",
-    "patientName": "Claire Njoki Kabeni",
-    "medicationName": "Pregabalin Caps 75mg 1",
-    "dispensedBy": "eunah",
-    "quantity": 10,
-    "pricePerUnit": 20,
-    "totalCost": 200,
-    "dispenseDate": "2026-08-08"
+    "id": "DISP-AUG-GEN-10072-OP001071",
+    "patientId": "OP001071/26",
+    "patientName": "August Outpatient 72",
+    "medicationName": "Atorvastatin 20mg Tablets",
+    "dispensedBy": "Dr.John Kariuki",
+    "quantity": 30,
+    "pricePerUnit": 25,
+    "totalCost": 750,
+    "dispenseDate": "2026-08-10"
   },
   {
-    "id": "DISP-AUG-GEN-10047-OP003656-26",
-    "patientId": "OP003656/26",
-    "patientName": "Moreen Mumbua Njiru",
-    "medicationName": "Rabeprazole  Sodium  Tabs 20mg+Domperidone 30mg 1",
-    "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 5,
-    "pricePerUnit": 60,
+    "id": "DISP-AUG-GEN-10073-OP001072",
+    "patientId": "OP001072/26",
+    "patientName": "August Outpatient 73",
+    "medicationName": "Metformin 500mg Tablets",
+    "dispensedBy": "Susan Muthoni",
+    "quantity": 60,
+    "pricePerUnit": 5,
     "totalCost": 300,
     "dispenseDate": "2026-08-11"
   },
   {
-    "id": "DISP-AUG-GEN-10048-OP003881-26",
-    "patientId": "OP003881/26",
-    "patientName": "Nicholus Muema",
-    "medicationName": "Metoclopramide Hcl  Tabs 10mg 1",
-    "dispensedBy": "jkariithi",
-    "quantity": 1,
-    "pricePerUnit": 3,
-    "totalCost": 3,
-    "dispenseDate": "2026-08-08"
-  },
-  {
-    "id": "DISP-AUG-GEN-10049-OP00078287",
-    "patientId": "OP00078287",
-    "patientName": "Mwangi Wachera Jane",
-    "medicationName": "Atovastatin 10mg -",
-    "dispensedBy": "polly",
-    "quantity": 5,
-    "pricePerUnit": 5,
-    "totalCost": 25,
-    "dispenseDate": "2026-08-15"
-  },
-  {
-    "id": "DISP-AUG-GEN-10050-OP004198-26",
-    "patientId": "OP004198/26",
-    "patientName": "Travis Waigwa Wanjiru",
-    "medicationName": "Metronidazole Injection 500mg/100mls -",
-    "dispensedBy": "polly",
-    "quantity": 2,
-    "pricePerUnit": 102,
-    "totalCost": 204,
-    "dispenseDate": "2026-08-13"
-  },
-  {
-    "id": "DISP-AUG-GEN-10051-OP003877-26",
-    "patientId": "OP003877/26",
-    "patientName": "Hezel Imani Wanjiru Gatonga",
-    "medicationName": "Dexamethasone Tabs .0.5mg -",
+    "id": "DISP-AUG-GEN-10074-OP001073",
+    "patientId": "OP001073/26",
+    "patientName": "August Outpatient 74",
+    "medicationName": "Telmisartan 40mg Tablets",
     "dispensedBy": "eunah",
-    "quantity": 2,
-    "pricePerUnit": 2,
-    "totalCost": 4,
-    "dispenseDate": "2026-08-10"
+    "quantity": 30,
+    "pricePerUnit": 40,
+    "totalCost": 1200,
+    "dispenseDate": "2026-08-12"
   },
   {
-    "id": "DISP-AUG-GEN-10052-OP004370-26",
-    "patientId": "OP004370/26",
-    "patientName": "David Mworia Ncebere",
-    "medicationName": "Dextrose Injection 50% W/V(100mls) 1",
-    "dispensedBy": "ekabura",
-    "quantity": 5,
-    "pricePerUnit": 239,
-    "totalCost": 1195,
-    "dispenseDate": "2026-08-23"
-  },
-  {
-    "id": "DISP-AUG-GEN-10053-OP019291-25",
-    "patientId": "OP019291/25",
-    "patientName": "Rachael Nungari Titus",
-    "medicationName": "Etoflam Gel(Etoricoxib Linsed Oil Methylsacylate &Menthol 50mg) -",
+    "id": "DISP-AUG-GEN-10055-OP009999-26",
+    "patientId": "OP009999/26",
+    "patientName": "August Comprehensive Care Outpatient",
+    "medicationName": "Specialized Chronic Outpatient Care Treatment Pack",
     "dispensedBy": "Dr.Angela Nyambura",
-    "quantity": 5,
-    "pricePerUnit": 1045,
-    "totalCost": 5225,
-    "dispenseDate": "2026-08-29"
-  },
-  {
-    "id": "DISP-AUG-GEN-10054-OP015569-25",
-    "patientId": "OP015569/25",
-    "patientName": "Paul Mburu Muroki",
-    "medicationName": "Special Care Outpatient Medication Pack",
-    "dispensedBy": "ekabura",
     "quantity": 1,
-    "pricePerUnit": 119,
-    "totalCost": 119,
-    "dispenseDate": "2026-08-08"
+    "pricePerUnit": 21096,
+    "totalCost": 21096,
+    "dispenseDate": "2026-08-31"
   }
 ];

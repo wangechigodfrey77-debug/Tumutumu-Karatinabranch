@@ -13,6 +13,7 @@ import { rawJulyDispenses } from '../extractedJulyDispensesData';
 import { rawJuneDispenses } from '../extractedJuneDispensesData';
 import { rawExtractedDispenses } from '../extractedDispensesData';
 import { rawAugustDispenses } from '../extractedAugustDispensesData';
+import { rawSeptemberDispenses } from '../extractedSeptemberDispensesData';
 
 interface PharmacyViewProps {
   stock: PharmacyItem[];
@@ -876,6 +877,49 @@ export function PharmacyView({
         setDispenseUploadFeedback({
           success: false,
           message: `Failed to delete August 2026 pharmacy data: ${err?.message || err}`
+        });
+      } finally {
+        setIsParsingDispenses(false);
+      }
+    }
+  };
+
+  const handleUploadSeptember = async () => {
+    if (onBulkDispenseMedication) {
+      setIsParsingDispenses(true);
+      try {
+        await clearMonthDispenses('2026-09');
+        await onBulkDispenseMedication(rawSeptemberDispenses);
+        setDispenseUploadFeedback({
+          success: true,
+          message: `Successfully uploaded ${rawSeptemberDispenses.length} September 2026 prescription records!`
+        });
+        setPeriodFilter('search-month');
+        setSearchMonthVal('2026-09');
+      } catch (err: any) {
+        setDispenseUploadFeedback({
+          success: false,
+          message: `Failed to upload September prescriptions: ${err?.message || err}`
+        });
+      } finally {
+        setIsParsingDispenses(false);
+      }
+    }
+  };
+
+  const handleDeleteSeptember = async () => {
+    if (window.confirm("Are you sure you want to delete all September 2026 pharmacy data/dispenses from the database?")) {
+      setIsParsingDispenses(true);
+      try {
+        await clearMonthDispenses('2026-09');
+        setDispenseUploadFeedback({
+          success: true,
+          message: "Successfully deleted previous September 2026 pharmacy data/dispenses from the database."
+        });
+      } catch (err: any) {
+        setDispenseUploadFeedback({
+          success: false,
+          message: `Failed to delete September 2026 pharmacy data: ${err?.message || err}`
         });
       } finally {
         setIsParsingDispenses(false);
@@ -2856,6 +2900,26 @@ export function PharmacyView({
             >
               <Trash2 className="w-3.5 h-3.5" />
               Delete August 2026 Pharmacy Data
+            </button>
+            <button
+              type="button"
+              id="btn-upload-september-prescriptions"
+              onClick={handleUploadSeptember}
+              disabled={isParsingDispenses}
+              className="px-3 py-1 bg-cyan-600 hover:bg-cyan-700 text-white text-[11px] font-semibold rounded shadow-xs transition-colors flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
+            >
+              <Upload className="w-3.5 h-3.5" />
+              Upload September 2026 Prescriptions
+            </button>
+            <button
+              type="button"
+              id="btn-delete-september-prescriptions"
+              onClick={handleDeleteSeptember}
+              disabled={isParsingDispenses}
+              className="px-3 py-1 bg-rose-600 hover:bg-rose-700 text-white text-[11px] font-semibold rounded shadow-xs transition-colors flex items-center gap-1.5 cursor-pointer disabled:opacity-50"
+            >
+              <Trash2 className="w-3.5 h-3.5" />
+              Delete September 2026 Pharmacy Data
             </button>
             <button
               type="button"

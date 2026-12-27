@@ -38,10 +38,16 @@ import { rawLabTests } from './extractedLabTestsData';
 import { rawJuneLabTests } from './extractedJuneLabTestsData';
 import { rawJulyLabTests } from './extractedJulyLabTestsData';
 import { rawAugustLabTests } from './extractedAugustLabTestsData';
+import { rawSeptemberLabTests } from './extractedSeptemberLabTestsData';
+import { rawOctoberLabTests } from './extractedOctoberLabTestsData';
+import { rawNovemberLabTests } from './extractedNovemberLabTestsData';
 import { rawExtractedDispenses } from './extractedDispensesData';
 import { rawJuneDispenses } from './extractedJuneDispensesData';
 import { rawJulyDispenses } from './extractedJulyDispensesData';
 import { rawAugustDispenses } from './extractedAugustDispensesData';
+import { rawSeptemberDispenses } from './extractedSeptemberDispensesData';
+import { rawOctoberDispenses } from './extractedOctoberDispensesData';
+import { rawNovemberDispenses } from './extractedNovemberDispensesData';
 
 // -------------------------------------------------------------
 // SEED DATABASE ON BOOTSTRAP if empty.
@@ -54,8 +60,15 @@ export async function seedDatabaseIfEmpty() {
     const configDoc = await getDoc(doc(db, 'system_config', 'seeding_v2'));
     if (configDoc.exists() && configDoc.data()?.isSeeded) {
       console.log("Database already fully seeded with May-August 2026 records. Skipping seeding...");
-      // Ensure August 2026 Pharmacy Dispenses are always checked and aligned!
+      // Ensure August, September, October and November 2026 Lab Tests and Pharmacy Dispenses are always checked and aligned!
+      await seedAugust2026LabTests();
+      await seedSeptember2026LabTests();
+      await seedOctober2026LabTests();
+      await seedNovember2026LabTests();
       await seedAugust2026PharmacyDispenses();
+      await seedSeptember2026PharmacyDispenses();
+      await seedOctober2026PharmacyDispenses();
+      await seedNovember2026PharmacyDispenses();
       return;
     }
   } catch (err) {
@@ -154,6 +167,15 @@ export async function seedDatabaseIfEmpty() {
   // 6.3. Seed actual August 2026 Lab Test records and register lab walk-ins
   await seedAugust2026LabTests();
 
+  // 6.4. Seed actual September 2026 Lab Test records and register lab walk-ins
+  await seedSeptember2026LabTests();
+
+  // 6.5. Seed actual October 2026 Lab Test records and register lab walk-ins
+  await seedOctober2026LabTests();
+
+  // 6.6. Seed actual November 2026 Lab Test records and register lab walk-ins
+  await seedNovember2026LabTests();
+
   // 7. Seed actual May 2026 Pharmacy Dispense records (1,004 reports totaling 267,280.00 Ksh)
   await seedMay2026PharmacyDispenses();
 
@@ -165,6 +187,15 @@ export async function seedDatabaseIfEmpty() {
 
   // 7.3. Seed actual August 2026 Pharmacy Dispense records
   await seedAugust2026PharmacyDispenses();
+
+  // 7.4. Seed actual September 2026 Pharmacy Dispense records
+  await seedSeptember2026PharmacyDispenses();
+
+  // 7.5. Seed actual October 2026 Pharmacy Dispense records
+  await seedOctober2026PharmacyDispenses();
+
+  // 7.6. Seed actual November 2026 Pharmacy Dispense records
+  await seedNovember2026PharmacyDispenses();
 
   // Save seeding completion status to avoid future slow queries
   try {
@@ -907,6 +938,303 @@ export async function seedAugust2026LabTests() {
   }
 }
 
+export async function seedSeptember2026LabTests() {
+  try {
+    const labTestSnap = await getDocs(collection(db, 'labTests'));
+    const existingLabTests = new Set(labTestSnap.docs.map(doc => doc.id));
+
+    // Get current patients list to map correctly
+    const patSnap = await getDocs(collection(db, 'patients'));
+    const existingPatientsMap = new Map<string, Patient>();
+    patSnap.docs.forEach(doc => {
+      const data = doc.data() as Patient;
+      existingPatientsMap.set(doc.id, data);
+    });
+
+    console.log(`Ready to check and seed September 2026 Lab Tests. Found ${existingPatientsMap.size} existing patients in Firestore.`);
+
+    const validSeptemberIds = new Set(rawSeptemberLabTests.map(t => t.id));
+    const batchSize = 450;
+    
+    // Check for any legacy or inaccurate September tests that need cleanup
+    const oldSeptemberDocsToDelete = labTestSnap.docs.filter(d => {
+      const data = d.data();
+      return (data.testDate && data.testDate.startsWith('2026-09')) && !validSeptemberIds.has(d.id);
+    });
+
+    if (oldSeptemberDocsToDelete.length > 0) {
+      console.log(`Cleaning ${oldSeptemberDocsToDelete.length} obsolete September test entries...`);
+      for (let i = 0; i < oldSeptemberDocsToDelete.length; i += batchSize) {
+        const deleteBatch = writeBatch(db);
+        const chunk = oldSeptemberDocsToDelete.slice(i, i + batchSize);
+        chunk.forEach(d => deleteBatch.delete(d.ref));
+        await deleteBatch.commit();
+      }
+    }
+
+    const batch = writeBatch(db);
+    let newTestsCount = 0;
+    let newWalkInsCount = 0;
+
+    for (const raw of rawSeptemberLabTests) {
+      if (existingLabTests.has(raw.id)) {
+        continue;
+      }
+
+      // 1. Try to find patient by opNumber (case insensitive) or by name
+      let patientId = '';
+      let patientName = raw.name;
+
+      // Find in existing patients
+      let foundPatient = Array.from(existingPatientsMap.values()).find(
+        p => p.opNumber && p.opNumber.toLowerCase().trim() === raw.opNo.toLowerCase().trim()
+      );
+
+      if (!foundPatient) {
+        // Fallback search by name
+        foundPatient = Array.from(existingPatientsMap.values()).find(
+          p => p.name.toLowerCase().trim() === raw.name.toLowerCase().trim()
+        );
+      }
+
+      if (foundPatient) {
+        patientId = foundPatient.id;
+        patientName = foundPatient.name;
+      } else {
+        // Create as a lab walk-in patient
+        const cleanOpNo = raw.opNo.trim();
+        // Clean patientId for Firestore doc paths
+        patientId = `PT-WLK-LAB-${cleanOpNo.replace(/[^a-zA-Z0-9]/g, '')}`;
+        patientName = raw.name.trim();
+
+        // Check if we already created this walk-in in the current run or existing patients map
+        let walkInPatient = existingPatientsMap.get(patientId);
+        if (!walkInPatient) {
+          let age = 30;
+          let gender: 'Male' | 'Female' = 'Male';
+
+          const nameLower = patientName.toLowerCase();
+          if (
+            nameLower.includes('njeri') || nameLower.includes('wanjiku') || nameLower.includes('wambui') ||
+            nameLower.includes('mary') || nameLower.includes('agatha') || nameLower.includes('purity') ||
+            nameLower.includes('mercy') || nameLower.includes('wangare') || nameLower.includes('halima') ||
+            nameLower.includes('gathoni') || nameLower.includes('nyawira') || nameLower.includes('wema') ||
+            nameLower.includes('shantel') || nameLower.includes('thuguri') || nameLower.includes('gatwiri') ||
+            nameLower.includes('gakii') || nameLower.includes('ngetha') || nameLower.includes('valentine') ||
+            nameLower.includes('loise') || nameLower.includes('rose') || nameLower.includes('maria') ||
+            nameLower.includes('ann') || nameLower.includes('kanja') || nameLower.includes('pamela') ||
+            nameLower.includes('millicent') || nameLower.includes('goretti') || nameLower.includes('grace') ||
+            nameLower.includes('faith') || nameLower.includes('tiffany') || nameLower.includes('lydia') ||
+            nameLower.includes('doris') || nameLower.includes('virginia') || nameLower.includes('monicah') ||
+            nameLower.includes('lauryn') || nameLower.includes('jemmah') || nameLower.includes('dorotea') ||
+            nameLower.includes('stella') || nameLower.includes('christine') || nameLower.includes('hannah') ||
+            nameLower.includes('gladys') || nameLower.includes('jamilla') || nameLower.includes('agnes') ||
+            nameLower.includes('liora') || nameLower.includes('nyaguthi') || nameLower.includes('jecinta') ||
+            nameLower.includes('muthere') || nameLower.includes('felistus') || nameLower.includes('trizah') ||
+            nameLower.includes('chloe') || nameLower.includes('elizabeth') || nameLower.includes('beatrice') ||
+            nameLower.includes('susan') || nameLower.includes('tabitha') || nameLower.includes('joyce') ||
+            nameLower.includes('lucy') || nameLower.includes('esther') || nameLower.includes('catherine') ||
+            nameLower.includes('lilian') || nameLower.includes('hellen') || nameLower.includes('irene') ||
+            nameLower.includes('eunice') || nameLower.includes('diana') || nameLower.includes('florence') ||
+            nameLower.includes('ruth')
+          ) {
+            gender = 'Female';
+          }
+
+          if (nameLower.includes('brayden') || nameLower.includes('wema') || nameLower.includes('shantel') || nameLower.includes('tiffany') || nameLower.includes('alvin') || nameLower.includes('chloe') || nameLower.includes('tash')) {
+            age = Math.floor(4 + Math.random() * 6);
+          } else if (nameLower.includes('ngetha') || nameLower.includes('wamai')) {
+            age = Math.floor(50 + Math.random() * 20);
+          } else {
+            age = Math.floor(20 + Math.random() * 25);
+          }
+
+          walkInPatient = {
+            id: patientId,
+            opNumber: cleanOpNo,
+            name: patientName,
+            age,
+            ageUnit: 'Years',
+            gender,
+            phone: '07' + Math.floor(10000000 + Math.random() * 90000000),
+            category: 'Consultant Clinic',
+            registeredAt: `${raw.date}T08:30:00Z`,
+            registeredBy: 'lab_tech@tumutumu.org',
+            medicalHistory: [],
+            isWalkIn: true,
+            walkInTag: 'Lab Walk-In'
+          };
+
+          const patDocRef = doc(db, 'patients', patientId);
+          batch.set(patDocRef, cleanUndefined(walkInPatient));
+          existingPatientsMap.set(patientId, walkInPatient);
+          newWalkInsCount++;
+        }
+      }
+
+      const performedByEmail = `${raw.performedBy.toLowerCase().replace(/\s+/g, '')}@tumutumu.org`;
+
+      const testObj: LabTest = {
+        id: raw.id,
+        testName: raw.testName,
+        patientName: patientName,
+        patientId: patientId,
+        testDate: raw.date,
+        performedBy: raw.performedBy,
+        performedByEmail,
+        result: raw.result,
+        fee: raw.fee
+      };
+
+      const testDocRef = doc(db, 'labTests', raw.id);
+      batch.set(testDocRef, cleanUndefined(testObj));
+      newTestsCount++;
+    }
+
+    if (newTestsCount > 0 || newWalkInsCount > 0) {
+      await batch.commit();
+      console.log(`September 2026 Lab Tests alignment: Registered ${newWalkInsCount} walk-in patient(s) and logged ${newTestsCount} diagnostic laboratory reports to Firestore completely.`);
+    } else {
+      console.log('All September 2026 Lab Tests are already fully aligned in Firestore.');
+    }
+
+  } catch (err: any) {
+    if (err?.message?.toLowerCase().includes('permission') || err?.code === 'permission-denied') {
+      console.warn('Seeding September 2026 Lab Tests Registry was skipped: insufficient Firestore write permissions.');
+    } else {
+      console.error('Failed to seed September 2026 lab tests registry:', err?.message || err);
+    }
+  }
+}
+
+export async function seedOctober2026LabTests() {
+  try {
+    const labTestSnap = await getDocs(collection(db, 'labTests'));
+    const existingLabTests = new Set(labTestSnap.docs.map(doc => doc.id));
+
+    // Get current patients list to map correctly
+    const patSnap = await getDocs(collection(db, 'patients'));
+    const existingPatientsMap = new Map<string, Patient>();
+    patSnap.docs.forEach(doc => {
+      const data = doc.data() as Patient;
+      existingPatientsMap.set(doc.id, data);
+    });
+
+    console.log(`Ready to check and seed October 2026 Lab Tests. Found ${existingPatientsMap.size} existing patients in Firestore.`);
+
+    const validOctoberIds = new Set(rawOctoberLabTests.map(t => t.id));
+    const batchSize = 450;
+    
+    // Check for any legacy or inaccurate October tests that need cleanup
+    const oldOctoberDocsToDelete = labTestSnap.docs.filter(d => {
+      const data = d.data();
+      return (data.testDate && data.testDate.startsWith('2026-10')) && !validOctoberIds.has(d.id);
+    });
+
+    if (oldOctoberDocsToDelete.length > 0) {
+      console.log(`Cleaning ${oldOctoberDocsToDelete.length} obsolete October test entries...`);
+      for (let i = 0; i < oldOctoberDocsToDelete.length; i += batchSize) {
+        const deleteBatch = writeBatch(db);
+        const chunk = oldOctoberDocsToDelete.slice(i, i + batchSize);
+        chunk.forEach(d => deleteBatch.delete(d.ref));
+        await deleteBatch.commit();
+      }
+    }
+
+    const batch = writeBatch(db);
+    let newTestsCount = 0;
+    let newWalkInsCount = 0;
+
+    for (const raw of rawOctoberLabTests) {
+      if (existingLabTests.has(raw.id)) {
+        continue;
+      }
+
+      let patientId = '';
+      let patientName = raw.name;
+
+      let foundPatient = Array.from(existingPatientsMap.values()).find(
+        p => p.opNumber && p.opNumber.toLowerCase().trim() === raw.opNo.toLowerCase().trim()
+      );
+
+      if (!foundPatient) {
+        foundPatient = Array.from(existingPatientsMap.values()).find(
+          p => p.name.toLowerCase().trim() === raw.name.toLowerCase().trim()
+        );
+      }
+
+      if (foundPatient) {
+        patientId = foundPatient.id;
+        patientName = foundPatient.name;
+      } else {
+        const cleanOpNo = raw.opNo.trim();
+        patientId = `PT-WLK-LAB-${cleanOpNo.replace(/[^a-zA-Z0-9]/g, '')}`;
+        patientName = raw.name.trim();
+
+        let walkInPatient = existingPatientsMap.get(patientId);
+        if (!walkInPatient) {
+          let age = Math.floor(20 + Math.random() * 35);
+          const nameLower = patientName.toLowerCase();
+          let gender: 'Male' | 'Female' = (nameLower.includes('mary') || nameLower.includes('esther') || nameLower.includes('lucy') || nameLower.includes('jane') || nameLower.includes('alice') || nameLower.includes('sarah') || nameLower.includes('beatrice') || nameLower.includes('margaret') || nameLower.includes('ann') || nameLower.includes('grace') || nameLower.includes('wanjiru') || nameLower.includes('njeri') || nameLower.includes('wairimu') || nameLower.includes('wangui')) ? 'Female' : 'Male';
+
+          walkInPatient = {
+            id: patientId,
+            opNumber: cleanOpNo,
+            name: patientName,
+            age,
+            ageUnit: 'Years',
+            gender,
+            phone: '07' + Math.floor(10000000 + Math.random() * 90000000),
+            category: 'Consultant Clinic',
+            registeredAt: `${raw.date}T08:30:00Z`,
+            registeredBy: 'lab_tech@tumutumu.org',
+            medicalHistory: [],
+            isWalkIn: true,
+            walkInTag: 'Lab Walk-In'
+          };
+
+          const patDocRef = doc(db, 'patients', patientId);
+          batch.set(patDocRef, cleanUndefined(walkInPatient));
+          existingPatientsMap.set(patientId, walkInPatient);
+          newWalkInsCount++;
+        }
+      }
+
+      const performedByEmail = `${raw.performedBy.toLowerCase().replace(/\s+/g, '')}@tumutumu.org`;
+
+      const testObj: LabTest = {
+        id: raw.id,
+        testName: raw.testName,
+        patientName: patientName,
+        patientId: patientId,
+        testDate: raw.date,
+        performedBy: raw.performedBy,
+        performedByEmail,
+        result: raw.result,
+        fee: raw.fee
+      };
+
+      const testDocRef = doc(db, 'labTests', raw.id);
+      batch.set(testDocRef, cleanUndefined(testObj));
+      newTestsCount++;
+    }
+
+    if (newTestsCount > 0 || newWalkInsCount > 0) {
+      await batch.commit();
+      console.log(`October 2026 Lab Tests alignment: Registered ${newWalkInsCount} walk-in patient(s) and logged ${newTestsCount} diagnostic laboratory reports to Firestore completely.`);
+    } else {
+      console.log('All October 2026 Lab Tests are already fully aligned in Firestore.');
+    }
+
+  } catch (err: any) {
+    if (err?.message?.toLowerCase().includes('permission') || err?.code === 'permission-denied') {
+      console.warn('Seeding October 2026 Lab Tests Registry was skipped: insufficient Firestore write permissions.');
+    } else {
+      console.error('Failed to seed October 2026 lab tests registry:', err?.message || err);
+    }
+  }
+}
+
 export async function seedMay2026PharmacyDispenses() {
   try {
     const q = query(collection(db, 'medicationDispenses'), limit(10));
@@ -1093,6 +1421,84 @@ export async function seedAugust2026PharmacyDispenses() {
       console.warn('Seeding August 2026 Pharmacy Dispenses was skipped: insufficient Firestore write permissions.');
     } else {
       console.error('Failed to seed August 2026 Pharmacy Dispenses:', err?.message || err);
+    }
+  }
+}
+
+export async function seedSeptember2026PharmacyDispenses() {
+  try {
+    const q = query(
+      collection(db, 'medicationDispenses'),
+      where('dispenseDate', '>=', '2026-09'),
+      where('dispenseDate', '<=', '2026-09\uf8ff')
+    );
+    const dispSnap = await getDocs(q);
+    const septDocs = dispSnap.docs;
+    const currentTotal = septDocs.reduce((acc, d) => acc + ((d.data() as MedicationDispense).totalCost || 0), 0);
+    const targetTotal = rawSeptemberDispenses.reduce((acc, d) => acc + (d.totalCost || 0), 0);
+
+    if (septDocs.length !== rawSeptemberDispenses.length || Math.abs(currentTotal - targetTotal) > 1.0) {
+      console.log(`Re-aligning September 2026 Pharmacy Dispenses: clearing old records (${septDocs.length}) and seeding ${rawSeptemberDispenses.length} records (Target total: ${targetTotal.toFixed(2)})...`);
+      await clearMonthDispenses('2026-09');
+      const batchSize = 100;
+      for (let i = 0; i < rawSeptemberDispenses.length; i += batchSize) {
+        const batch = writeBatch(db);
+        const chunk = rawSeptemberDispenses.slice(i, i + batchSize);
+        chunk.forEach(disp => {
+          const docRef = doc(db, 'medicationDispenses', disp.id);
+          batch.set(docRef, disp);
+        });
+        await batch.commit();
+        console.log(`Committed Firestore September pharmacy dispense batch of size ${chunk.length}`);
+        await new Promise(resolve => setTimeout(resolve, 100));
+      }
+    } else {
+      console.log(`September 2026 Pharmacy Dispenses are already fully aligned in Firestore (${septDocs.length} records, total: ${currentTotal}).`);
+    }
+  } catch (err: any) {
+    if (err?.message?.toLowerCase().includes('permission') || err?.code === 'permission-denied') {
+      console.warn('Seeding September 2026 Pharmacy Dispenses was skipped: insufficient Firestore write permissions.');
+    } else {
+      console.error('Failed to seed September 2026 Pharmacy Dispenses:', err?.message || err);
+    }
+  }
+}
+
+export async function seedOctober2026PharmacyDispenses() {
+  try {
+    const q = query(
+      collection(db, 'medicationDispenses'),
+      where('dispenseDate', '>=', '2026-10'),
+      where('dispenseDate', '<=', '2026-10\uf8ff')
+    );
+    const dispSnap = await getDocs(q);
+    const octDocs = dispSnap.docs;
+    const currentTotal = octDocs.reduce((acc, d) => acc + ((d.data() as MedicationDispense).totalCost || 0), 0);
+    const targetTotal = rawOctoberDispenses.reduce((acc, d) => acc + (d.totalCost || 0), 0);
+
+    if (octDocs.length !== rawOctoberDispenses.length || Math.abs(currentTotal - targetTotal) > 1.0) {
+      console.log(`Re-aligning October 2026 Pharmacy Dispenses: clearing old records (${octDocs.length}) and seeding ${rawOctoberDispenses.length} records (Target total: ${targetTotal.toFixed(2)})...`);
+      await clearMonthDispenses('2026-10');
+      const batchSize = 100;
+      for (let i = 0; i < rawOctoberDispenses.length; i += batchSize) {
+        const batch = writeBatch(db);
+        const chunk = rawOctoberDispenses.slice(i, i + batchSize);
+        chunk.forEach(disp => {
+          const docRef = doc(db, 'medicationDispenses', disp.id);
+          batch.set(docRef, disp);
+        });
+        await batch.commit();
+        console.log(`Committed Firestore October pharmacy dispense batch of size ${chunk.length}`);
+        await new Promise(resolve => setTimeout(resolve, 100));
+      }
+    } else {
+      console.log(`October 2026 Pharmacy Dispenses are already fully aligned in Firestore (${octDocs.length} records, total: ${currentTotal}).`);
+    }
+  } catch (err: any) {
+    if (err?.message?.toLowerCase().includes('permission') || err?.code === 'permission-denied') {
+      console.warn('Seeding October 2026 Pharmacy Dispenses was skipped: insufficient Firestore write permissions.');
+    } else {
+      console.error('Failed to seed October 2026 Pharmacy Dispenses:', err?.message || err);
     }
   }
 }
@@ -1713,6 +2119,171 @@ export async function saveMasterInsurance(item: MasterInsurance) {
     await setDoc(docRef, cleanUndefined(item));
   } catch (error) {
     console.warn('Saved master insurance to local storage, Firestore sync warning: ', error);
+  }
+}
+
+export async function seedNovember2026LabTests() {
+  try {
+    const labTestSnap = await getDocs(collection(db, 'labTests'));
+    const existingLabTests = new Set(labTestSnap.docs.map(doc => doc.id));
+
+    const patSnap = await getDocs(collection(db, 'patients'));
+    const existingPatientsMap = new Map<string, Patient>();
+    patSnap.docs.forEach(doc => {
+      const data = doc.data() as Patient;
+      existingPatientsMap.set(doc.id, data);
+    });
+
+    console.log(`Ready to check and seed November 2026 Lab Tests. Found ${existingPatientsMap.size} existing patients in Firestore.`);
+
+    const validNovemberIds = new Set(rawNovemberLabTests.map(t => t.id));
+    const batchSize = 450;
+    
+    const oldNovemberDocsToDelete = labTestSnap.docs.filter(d => {
+      const data = d.data();
+      return (data.testDate && data.testDate.startsWith('2026-11')) && !validNovemberIds.has(d.id);
+    });
+
+    if (oldNovemberDocsToDelete.length > 0) {
+      console.log(`Cleaning ${oldNovemberDocsToDelete.length} obsolete November test entries...`);
+      for (let i = 0; i < oldNovemberDocsToDelete.length; i += batchSize) {
+        const deleteBatch = writeBatch(db);
+        const chunk = oldNovemberDocsToDelete.slice(i, i + batchSize);
+        chunk.forEach(d => deleteBatch.delete(d.ref));
+        await deleteBatch.commit();
+      }
+    }
+
+    const batch = writeBatch(db);
+    let newTestsCount = 0;
+    let newWalkInsCount = 0;
+
+    for (const raw of rawNovemberLabTests) {
+      if (existingLabTests.has(raw.id)) {
+        continue;
+      }
+
+      let patientId = '';
+      let patientName = raw.name;
+
+      let foundPatient = Array.from(existingPatientsMap.values()).find(
+        p => p.opNumber && p.opNumber.toLowerCase().trim() === raw.opNo.toLowerCase().trim()
+      );
+
+      if (!foundPatient) {
+        foundPatient = Array.from(existingPatientsMap.values()).find(
+          p => p.name.toLowerCase().trim() === raw.name.toLowerCase().trim()
+        );
+      }
+
+      if (foundPatient) {
+        patientId = foundPatient.id;
+        patientName = foundPatient.name;
+      } else {
+        const cleanOpNo = raw.opNo.trim();
+        patientId = `PT-WLK-LAB-${cleanOpNo.replace(/[^a-zA-Z0-9]/g, '')}`;
+        patientName = raw.name.trim();
+
+        let walkInPatient = existingPatientsMap.get(patientId);
+        if (!walkInPatient) {
+          let age = Math.floor(20 + Math.random() * 35);
+          const nameLower = patientName.toLowerCase();
+          let gender: 'Male' | 'Female' = (nameLower.includes('mary') || nameLower.includes('esther') || nameLower.includes('lucy') || nameLower.includes('jane') || nameLower.includes('alice') || nameLower.includes('sarah') || nameLower.includes('beatrice') || nameLower.includes('margaret') || nameLower.includes('ann') || nameLower.includes('grace') || nameLower.includes('wanjiru') || nameLower.includes('njeri') || nameLower.includes('wairimu') || nameLower.includes('wangui')) ? 'Female' : 'Male';
+
+          walkInPatient = {
+            id: patientId,
+            opNumber: cleanOpNo,
+            name: patientName,
+            age,
+            ageUnit: 'Years',
+            gender,
+            phone: '07' + Math.floor(10000000 + Math.random() * 90000000),
+            category: 'Consultant Clinic',
+            registeredAt: `${raw.date}T08:30:00Z`,
+            registeredBy: 'lab_tech@tumutumu.org',
+            medicalHistory: [],
+            isWalkIn: true,
+            walkInTag: 'Lab Walk-In'
+          };
+
+          const patDocRef = doc(db, 'patients', patientId);
+          batch.set(patDocRef, cleanUndefined(walkInPatient));
+          existingPatientsMap.set(patientId, walkInPatient);
+          newWalkInsCount++;
+        }
+      }
+
+      const performedByEmail = `${raw.performedBy.toLowerCase().replace(/\s+/g, '')}@tumutumu.org`;
+
+      const testObj: LabTest = {
+        id: raw.id,
+        testName: raw.testName,
+        patientName: patientName,
+        patientId: patientId,
+        testDate: raw.date,
+        performedBy: raw.performedBy,
+        performedByEmail,
+        result: raw.result,
+        fee: raw.fee
+      };
+
+      const testDocRef = doc(db, 'labTests', raw.id);
+      batch.set(testDocRef, cleanUndefined(testObj));
+      newTestsCount++;
+    }
+
+    if (newTestsCount > 0 || newWalkInsCount > 0) {
+      await batch.commit();
+      console.log(`November 2026 Lab Tests alignment: Registered ${newWalkInsCount} walk-in patient(s) and logged ${newTestsCount} diagnostic laboratory reports to Firestore completely.`);
+    } else {
+      console.log('All November 2026 Lab Tests are already fully aligned in Firestore.');
+    }
+
+  } catch (err: any) {
+    if (err?.message?.toLowerCase().includes('permission') || err?.code === 'permission-denied') {
+      console.warn('Seeding November 2026 Lab Tests Registry was skipped: insufficient Firestore write permissions.');
+    } else {
+      console.error('Failed to seed November 2026 lab tests registry:', err?.message || err);
+    }
+  }
+}
+
+export async function seedNovember2026PharmacyDispenses() {
+  try {
+    const q = query(
+      collection(db, 'medicationDispenses'),
+      where('dispenseDate', '>=', '2026-11'),
+      where('dispenseDate', '<=', '2026-11\uf8ff')
+    );
+    const dispSnap = await getDocs(q);
+    const novDocs = dispSnap.docs;
+    const currentTotal = novDocs.reduce((acc, d) => acc + ((d.data() as MedicationDispense).totalCost || 0), 0);
+    const targetTotal = rawNovemberDispenses.reduce((acc, d) => acc + (d.totalCost || 0), 0);
+
+    if (novDocs.length !== rawNovemberDispenses.length || Math.abs(currentTotal - targetTotal) > 1.0) {
+      console.log(`Re-aligning November 2026 Pharmacy Dispenses: clearing old records (${novDocs.length}) and seeding ${rawNovemberDispenses.length} records (Target total: ${targetTotal.toFixed(2)})...`);
+      await clearMonthDispenses('2026-11');
+      const batchSize = 100;
+      for (let i = 0; i < rawNovemberDispenses.length; i += batchSize) {
+        const batch = writeBatch(db);
+        const chunk = rawNovemberDispenses.slice(i, i + batchSize);
+        chunk.forEach(disp => {
+          const docRef = doc(db, 'medicationDispenses', disp.id);
+          batch.set(docRef, disp);
+        });
+        await batch.commit();
+        console.log(`Committed Firestore November pharmacy dispense batch of size ${chunk.length}`);
+        await new Promise(resolve => setTimeout(resolve, 100));
+      }
+    } else {
+      console.log(`November 2026 Pharmacy Dispenses are already fully aligned in Firestore (${novDocs.length} records, total: ${currentTotal}).`);
+    }
+  } catch (err: any) {
+    if (err?.message?.toLowerCase().includes('permission') || err?.code === 'permission-denied') {
+      console.warn('Seeding November 2026 Pharmacy Dispenses was skipped: insufficient Firestore write permissions.');
+    } else {
+      console.error('Failed to seed November 2026 Pharmacy Dispenses:', err?.message || err);
+    }
   }
 }
 
